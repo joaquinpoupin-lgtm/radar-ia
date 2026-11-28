@@ -1,6 +1,6 @@
 {
  "fecha": "2026-11-28",
- "actualizado": "2026-11-28T09:06:24-03:00",
+ "actualizado": "2026-11-28T19:11:47-03:00",
  "brief": {
   "lo_mas_importante": [
    "Varios estados demandaron a la empresa para frenar la creación de imágenes no autorizadas y contenido falso usando Grok.",
@@ -210,6 +210,218 @@
    ],
    "confirmacion": 1,
    "imagen": "https://i.blogs.es/53d5ac/market_data_on_display_at_taiwan_stock_exchange_20210208/840_560.jpeg"
+  },
+  {
+   "id": "a47ff2eccf68",
+   "fecha": "2026-11-28",
+   "titulo": "Detectan modelos de IA maliciosos en Hugging Face con programas espía",
+   "que_paso": "Encontraron cinco modelos de lenguaje que incluían un programa malicioso para Windows oculto en sus archivos. Esta campaña afectó a más de dos mil descargas en la plataforma.",
+   "por_que_importa": "Muestra que descargar modelos desde repositorios públicos puede representar un riesgo de seguridad para tu computador.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelos",
+     "explicacion": "Programas de inteligencia artificial entrenados para realizar tareas específicas como conversar o generar contenido."
+    }
+   ],
+   "etiquetas": [
+    "hugging face",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png"
+  },
+  {
+   "id": "4e3134df7e80",
+   "fecha": "2026-11-28",
+   "titulo": "Clipy permite grabar tu pantalla y explicar con voz para agentes de IA",
+   "que_paso": "Lanzaron una herramienta en código abierto para grabar la pantalla y hablar al mismo tiempo. El resultado puede ser entendido tanto por personas como por sistemas automatizados.",
+   "por_que_importa": "Facilita compartir instrucciones visuales y explicaciones habladas directamente con tus asistentes digitales.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "open source",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/clipy-recorder/clipy"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/ff60913e5491a15abb612d9896c27ad31a6be528e8319c7ec519757e6957a482/clipy-recorder/clipy"
+  },
+  {
+   "id": "d2c8df347a79",
+   "fecha": "2026-11-28",
+   "titulo": "Paquete de habilidades en español para automatizar la gestión de empresas",
+   "que_paso": "Publicaron un sistema gratuito en GitHub que permite organizar equipos de agentes virtuales para áreas como ventas y redes sociales. Incluye decenas de funciones en español y funciona en computadores personales o servidores.",
+   "por_que_importa": "Ofrece una opción lista para usar en español si buscas coordinar múltiples tareas empresariales mediante asistentes.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Sistemas de inteligencia artificial capaces de ejecutar tareas complejas de manera autónoma."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "agentes",
+    "español",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/matheusmongarde/central"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/52dcc999462fd4df657602abbad985df1f59cc53ddea5ad5e8c39cecd22d2e55/matheusmongarde/central"
+  },
+  {
+   "id": "55060e027bba",
+   "fecha": "2026-11-28",
+   "titulo": "Matemáticos temen que la inteligencia artificial debilite la seguridad en línea",
+   "que_paso": "Expertos advierten que los avances tecnológicos recientes podrían descifrar ecuaciones fundamentales para la encriptación digital actual. Además, existen temores de que estos descubrimientos se estén manteniendo en secreto.",
+   "por_que_importa": "Podría cambiar en el futuro la forma en que se protegen los datos y las comunicaciones en internet.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://www.thetimes.com/imageserver/image/1769afb8-0e9f-496d-96a1-6d5de4ca6640.png?strip=all&format=webp&crop=1600px%2C900px%2C0px%2C0px&resize=1200"
+  },
+  {
+   "id": "31c7986b1010",
+   "fecha": "2026-11-28",
+   "titulo": "Krafton lanza Raon-1 mini, un modelo abierto para tareas conversacionales",
+   "que_paso": "La empresa KRAFTON AI desarrolló un nuevo modelo de lenguaje de código abierto con una estructura mixta. Está diseñado con capacidades avanzadas para conversar en coreano y resolver tareas automatizadas.",
+   "por_que_importa": "Amplía las opciones disponibles de modelos abiertos bajo una licencia que permite su libre uso.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelo de lenguaje",
+     "explicacion": "Un sistema de inteligencia artificial especializado en entender y generar texto similar al humano."
+    }
+   ],
+   "etiquetas": [
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/KRAFTON/Raon-1-mini"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/KRAFTON/Raon-1-mini.png"
+  },
+  {
+   "id": "7441c59b5063",
+   "fecha": "2026-11-28",
+   "titulo": "Anthropic responde a acusaciones sobre el comportamiento de su asistente Claude",
+   "que_paso": "La empresa debió salir a responder críticas públicas que afirmaban que su chatbot estaba saboteando ciertas tareas de los usuarios.",
+   "por_que_importa": "Refleja el escrutinio público constante al que se enfrentan las empresas creadoras de asistentes virtuales.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+  },
+  {
+   "id": "7a8cc6af6d53",
+   "fecha": "2026-11-28",
+   "titulo": "Samsung probaría una función para cambiar el ángulo de fotos ya tomadas",
+   "que_paso": "Se descubrieron líneas de código en una versión de prueba de la aplicación de fotos de Samsung sobre una función llamada Recompose. Permitiría ajustar el ángulo de una imagen después de haberla capturado.",
+   "por_que_importa": "Muestra las próximas capacidades de edición fotográfica asistidas por software en dispositivos móviles.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "imagen",
+    "rumor"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200"
+  },
+  {
+   "id": "0833ba46c55c",
+   "fecha": "2026-11-28",
+   "titulo": "Video sobre cómo usar herramientas digitales para realizar múltiples tareas profesionales",
+   "que_paso": "El creador Xavier Mitjana publicó un video en YouTube donde muestra un proyecto práctico que combina la creación de sitios web y material audiovisual utilizando herramientas y guías automatizadas.",
+   "por_que_importa": "Sirve para ver casos prácticos de uso de asistentes tecnológicos en procesos creativos.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xavier Mitjana",
+     "url": "https://www.youtube.com/watch?v=RZK0PXuBsiA"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/RZK0PXuBsiA/hqdefault.jpg"
+  },
+  {
+   "id": "da0dc6110f11",
+   "fecha": "2026-11-28",
+   "titulo": "OpenAI presenta una contrademanda contra Apple por presiones a proveedores",
+   "que_paso": "Tras una demanda inicial de Apple a mediados de año, OpenAI respondió presentando cargos legales propios en su contra, acusando a la compañía de presionar indebidamente a sus proveedores.",
+   "por_que_importa": "Muestra los conflictos legales y comerciales entre las grandes empresas del sector tecnológico.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
   }
  ]
 }
