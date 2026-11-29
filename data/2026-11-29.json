@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-11-29",
+ "actualizado": "2026-11-29T09:20:14-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Detectaron cinco modelos de IA maliciosos en la plataforma Hugging Face que incluían un programa espía para Windows y afectaron a más de dos mil descargas.",
+   "Matemáticos advierten que los avances tecnológicos recientes podrían descifrar ecuaciones fundamentales para la encriptación digital y debilitar la seguridad en línea.",
+   "Lanzaron un sistema gratuito para Claude que añade iconos y banners generados por Limora AI, permitiendo automatizar la mejora estética de proyectos."
+  ],
+  "ids": [
+   "be5385e90aa3",
+   "1c25eb2fea1e",
+   "a6b67a429717",
+   "3f9d7022b2a9",
+   "71c7aad5f1d4",
+   "3973f080fe72",
+   "a47ff2eccf68",
+   "4e3134df7e80",
+   "d2c8df347a79",
+   "55060e027bba"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "be5385e90aa3",
+   "fecha": "2026-11-29",
+   "titulo": "Aplicaciones nativas que puedes modificar en tiempo real pidiéndoselo a una inteligencia artificial",
+   "que_paso": "Un proyecto permite que los usuarios rediseñen aplicaciones directamente mientras funcionan, solo usando instrucciones en lenguaje natural. El sistema interpreta la solicitud para cambiar la interfaz sobre la marcha.",
+   "por_que_importa": "Muestra una forma distinta de interactuar con el software, donde el usuario puede moldear la herramienta según sus necesidades del momento.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "código",
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://github.com/RiccardoSottini/AffrescoUI"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/2022afd7f907bfdac06c1c93620be6cc3f4611428289744d57ced85ec49c77f5/RiccardoSottini/AffrescoUI"
+  },
+  {
+   "id": "1c25eb2fea1e",
+   "fecha": "2026-11-29",
+   "titulo": "Herramienta de control de versiones para proyectos de video hechos con agentes",
+   "que_paso": "Lanzaron un sistema para llevar el control de cambios en proyectos audiovisuales creados mediante agentes de programación. Está desarrollado en lenguaje Go.",
+   "por_que_importa": "Facilita organizar y revisar las modificaciones en creaciones de video automatizadas.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Go",
+     "explicacion": "Un lenguaje de programación creado por Google."
+    }
+   ],
+   "etiquetas": [
+    "video",
+    "programación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/agentnativeinc/v2"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/90469d7e77eccb163ead77e186b1087ade320e1838465056f91a85d0d9e466db/agentnativeinc/v2"
+  },
+  {
+   "id": "a6b67a429717",
+   "fecha": "2026-11-29",
+   "titulo": "Nueva skill gratuita para mejorar proyectos con iconos y banners generados",
+   "que_paso": "Publicaron una herramienta gratuita para Claude que pule proyectos visuales y añade iconos y banners creados por Limora AI. Además, genera un video para comparar el antes y el después.",
+   "por_que_importa": "Permite automatizar la mejora estética de proyectos directamente dentro de Claude.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude",
+     "explicacion": "Un asistente de inteligencia artificial desarrollado por la empresa Anthropic."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "imagen",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/Logiaweb/limora-unslop"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/7c21dc3ec42eae14e9dc2d59cf5641d5407c783ff323e67afc829c319ef078f5/Logiaweb/limora-unslop"
+  },
+  {
+   "id": "3f9d7022b2a9",
+   "fecha": "2026-11-29",
+   "titulo": "Actualizan modelo open source para diseño e imágenes",
+   "que_paso": "Lanzaron una nueva versión de un modelo de código abierto enfocado en la creación de imágenes y diseño. La actualización mejora la composición compleja, la iluminación y la generación de textos dentro de las gráficas.",
+   "por_que_importa": "Ofrece una opción gratuita para generar recursos visuales orientados a comercio electrónico y diseño de interfaces.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "imagen",
+    "open source",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ming-Image-0.2-Design.png"
+  },
+  {
+   "id": "71c7aad5f1d4",
+   "fecha": "2026-11-29",
+   "titulo": "Los modelos de texto actuales generan ilustraciones y diseños útiles mediante código",
+   "que_paso": "Los modelos de lenguaje recientes muestran mayor capacidad para el razonamiento visual y el diseño creativo. Al pedirles que generen elementos visuales mediante código, es posible obtener resultados editables.",
+   "por_que_importa": "Permite obtener gráficos personalizados y ajustables directamente desde herramientas de texto.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "imagen",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "3973f080fe72",
+   "fecha": "2026-11-29",
+   "titulo": "Sakana AI busca fortalecer la competitividad industrial de Japón con modelos locales",
+   "que_paso": "El director ejecutivo de la empresa Sakana AI señaló que el desarrollo de modelos propios va más allá de la seguridad nacional. Su objetivo es impulsar la competitividad de la industria en Japón.",
+   "por_que_importa": "Muestra cómo las empresas tecnológicas regionales buscan crear alternativas adaptadas a sus propios mercados.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "sakana ai",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+  }
+ ]
+}
