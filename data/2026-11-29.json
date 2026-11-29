@@ -1,6 +1,6 @@
 {
  "fecha": "2026-11-29",
- "actualizado": "2026-11-29T09:20:14-03:00",
+ "actualizado": "2026-11-29T19:13:04-03:00",
  "brief": {
   "lo_mas_importante": [
    "Detectaron cinco modelos de IA maliciosos en la plataforma Hugging Face que incluían un programa espía para Windows y afectaron a más de dos mil descargas.",
@@ -166,6 +166,214 @@
    ],
    "confirmacion": 1,
    "imagen": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+  },
+  {
+   "id": "df7354f9899b",
+   "fecha": "2026-11-29",
+   "titulo": "Preocupación en Reddit por el riesgo de perder cuentas de Google al usar Gemini",
+   "que_paso": "Un usuario de Hacker News expresa su temor de que un bloqueo en su cuenta de Google arruine su vida diaria. Lleva veinte años usando Gmail y le preocupa que usar Gemini afecte su acceso personal y laboral.",
+   "por_que_importa": "Muestra el temor de algunos usuarios a depender de una sola cuenta para herramientas de inteligencia artificial y servicios esenciales.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "gemini",
+    "google",
+    "privacidad",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg"
+  },
+  {
+   "id": "00d9fb80f81b",
+   "fecha": "2026-11-29",
+   "titulo": "Casos judiciales en EE. UU. rastrean millones en chips de Nvidia enviados a China",
+   "que_paso": "Cuatro casos federales revelan el uso de empresas fantasma y documentos falsos para desviar casi mil millones de dólares en chips y servidores de Nvidia hacia China.",
+   "por_que_importa": "Evidencia los intentos ilegales de eludir restricciones comerciales para llevar tecnología avanzada de inteligencia artificial a otros países.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "chips",
+     "explicacion": "Circuitos integrados avanzados que sirven como el motor físico para procesar tareas complejas de inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "nvidia",
+    "chips",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://ailately.com/articles/chip-smuggling-route-to-china/opengraph-image?29d01c70ad841a73"
+  },
+  {
+   "id": "2fa5b8ed1ab2",
+   "fecha": "2026-11-29",
+   "titulo": "Autores demandan a Nvidia por usar supuestamente libros pirateados para entrenar IA",
+   "que_paso": "Un grupo de escritores presentó una demanda contra Nvidia. Acusan a la empresa de descargar libros piratas de bibliotecas clandestinas y compartirlos con socios comerciales como Adobe.",
+   "por_que_importa": "Suma una nueva disputa legal sobre los derechos de autor y el origen de los materiales utilizados en la industria tecnológica.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "nvidia",
+    "adobe",
+    "leyes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://torrentfreak.com/images/matrix-fea.jpg"
+  },
+  {
+   "id": "7ce034abcd2f",
+   "fecha": "2026-11-29",
+   "titulo": "Herramienta detecta código malicioso en archivos de modelos de lenguaje",
+   "que_paso": "Un proyecto de código abierto permite revisar archivos de modelos de lenguaje para encontrar virus ocultos y configuraciones peligrosas sin necesidad de ejecutarlos. También crea copias limpias.",
+   "por_que_importa": "Ofrece una forma de revisar la seguridad de los archivos descargados antes de usarlos en el computador.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelos de lenguaje",
+     "explicacion": "Sistemas de inteligencia artificial entrenados para entender y generar texto parecido al humano."
+    }
+   ],
+   "etiquetas": [
+    "hugging face",
+    "seguridad",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/Root0ne/gguf-radar"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/e44d133f1da3181f98cf68a557f6ef6a28ab636599bf390d7a636f6318c7d8d5/Root0ne/gguf-radar"
+  },
+  {
+   "id": "e9c2bf36ed91",
+   "fecha": "2026-11-29",
+   "titulo": "Lanzan conjunto de habilidades para validar y construir archivos en Claude Code",
+   "que_paso": "Publican un paquete de instrucciones y herramientas comunitarias para validar, corregir y crear archivos de configuración orientados a asistentes de programación y agentes como Claude Code y Cursor.",
+   "por_que_importa": "Facilita la creación de extensiones para quienes desarrollan software con asistentes de inteligencia artificial, aunque al ser de la comunidad conviene revisar su contenido antes de instalarlo.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude Code",
+     "explicacion": "Una herramienta de Anthropic para que los desarrolladores escriban y gestionen código usando inteligencia artificial directamente desde la terminal."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "agentes",
+    "programación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/skillland-io/skills"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/ca62299952d153ebd89f7416b08fcb85aedd21ba1b1849b01a16d04696b07e62/skillland-io/skills"
+  },
+  {
+   "id": "a3ebe55713a1",
+   "fecha": "2026-11-29",
+   "titulo": "El INE español estrena servidor oficial para conectar agentes de inteligencia artificial",
+   "que_paso": "El Instituto Nacional de Estadística de España habilitó un servidor oficial para que cualquier persona pueda conectar asistentes de inteligencia artificial a sus bases de datos públicas y consultar información rápidamente.",
+   "por_que_importa": "Permite consultar datos públicos oficiales de manera mucho más directa usando agentes de inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Sistemas de inteligencia artificial capaces de ejecutar tareas de forma autónoma siguiendo instrucciones."
+    }
+   ],
+   "etiquetas": [
+    "agentes",
+    "español"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/3477b5/portada-ine-mcp/840_560.jpeg"
+  },
+  {
+   "id": "bb44245f7f58",
+   "fecha": "2026-11-29",
+   "titulo": "Jensen Huang testificará esta semana ante el Congreso de Estados Unidos",
+   "que_paso": "El líder de Nvidia tiene programadas audiencias y sesiones a puertas cerradas con diferentes comités del Congreso estadounidense durante esta semana.",
+   "por_que_importa": "Muestra el creciente escrutinio político que enfrentan los principales actores de la industria de la inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "nvidia",
+    "leyes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200"
+  },
+  {
+   "id": "e5394f4b718f",
+   "fecha": "2026-11-29",
+   "titulo": "Video repasa novedades y conceptos clave sobre las versiones recientes de Claude",
+   "que_paso": "El creador de contenido Xavier Mitjana publica un video explicativo en YouTube con marcas de tiempo para repasar diferentes conceptos y novedades relacionados con Claude.",
+   "por_que_importa": "Sirve como guía en español para conocer funciones y características recientes de la herramienta de Anthropic.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude",
+     "explicacion": "Asistente de inteligencia artificial desarrollado por la empresa Anthropic."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "español"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xavier Mitjana",
+     "url": "https://www.youtube.com/watch?v=ih1YLZH716Y"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/ih1YLZH716Y/hqdefault.jpg"
   }
  ]
 }
