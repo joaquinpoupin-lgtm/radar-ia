@@ -1,0 +1,164 @@
+{
+ "fecha": "2026-12-01",
+ "actualizado": "2026-12-01T02:58:18-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Google sumó un control que permite decidir si tu historial de búsqueda, Maps y Compras se utiliza o no para entrenar sus modelos de inteligencia artificial.",
+   "El Allen Institute for AI lanzó Olmicro, una familia de modelos de inteligencia artificial compactos y abiertos disponibles para su uso libre en Hugging Face.",
+   "IBM Granite presentó una nueva versión de sus modelos enfocados en procesar, leer y convertir documentos complejos de forma automatizada."
+  ],
+  "ids": [
+   "edc6d3799d60",
+   "0e3bf56e0ae9",
+   "a034944dd9a6",
+   "4dbb5820bd85",
+   "7d9b2122caf5",
+   "56ed04547c65"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "0e3bf56e0ae9",
+   "fecha": "2026-12-01",
+   "titulo": "Evaluación de los hallazgos de Anthropic sobre criptografía basada en redes",
+   "que_paso": "El Grupo de Revisión de Incidentes Criptográficos emitió una declaración sobre los recientes descubrimientos de Anthropic en criptografía de redes. La discusión se centra en las implicancias de estos resultados matemáticos.",
+   "por_que_importa": "Permite conocer cómo la comunidad especializada analiza los avances en seguridad vinculados a la inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "criptografía basada en redes",
+     "explicacion": "Una rama de la matemática y la seguridad informática que se usa para crear sistemas de cifrado complejos."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://cirg.org/statements/1/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "a034944dd9a6",
+   "fecha": "2026-12-01",
+   "titulo": "Filtran título de un artículo sobre algoritmos cuánticos de Anthropic",
+   "que_paso": "Se filtró en internet el título de un documento de investigación de Anthropic. Trata sobre algoritmos cuánticos para estructuras matemáticas específicas.",
+   "por_que_importa": "Anticipa las áreas de investigación avanzada en matemáticas y computación en las que trabaja la empresa.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "rumor",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://twitter.com/justalexoki/status/2127397764250456277"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://pbs.twimg.com/media/HYYI_KBXMAAvcAq?format=webp&name=large"
+  },
+  {
+   "id": "4dbb5820bd85",
+   "fecha": "2026-12-01",
+   "titulo": "Lanzan Olmicro, modelos híbridos pequeños y abiertos",
+   "que_paso": "El Allen Institute for AI (Ai2) presentó Olmicro, una familia de modelos compactos y eficientes desarrollados de forma abierta. Están disponibles en Hugging Face.",
+   "por_que_importa": "Ofrece alternativas de modelos pequeños que se pueden utilizar y estudiar libremente.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "hugging face",
+    "open source",
+    "modelo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/allenai/olmicro"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png"
+  },
+  {
+   "id": "edc6d3799d60",
+   "fecha": "2026-12-01",
+   "titulo": "Google añade un control para evitar el entrenamiento de IA con datos personales",
+   "que_paso": "Google implementó una nueva configuración que permite rechazar el uso del historial para entrenar modelos de IA. Esta opción se puede activar manteniendo el historial de Búsqueda, Maps y Compras.",
+   "por_que_importa": "Permite decidir si tus datos personales se usan o no para mejorar los sistemas de inteligencia artificial de Google.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "privacidad",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png"
+  },
+  {
+   "id": "7d9b2122caf5",
+   "fecha": "2026-12-01",
+   "titulo": "IBM Granite Docling V2: modelos compactos para convertir documentos",
+   "que_paso": "IBM Granite lanzó una nueva versión de sus modelos de visión y lenguaje enfocados en procesar y convertir documentos de manera integrada. Están publicados en Hugging Face.",
+   "por_que_importa": "Facilita la conversión y lectura automatizada de documentos complejos usando modelos compactos.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "hugging face",
+    "ibm",
+    "documento"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png"
+  },
+  {
+   "id": "56ed04547c65",
+   "fecha": "2026-12-01",
+   "titulo": "Netomi integra la tecnología de OpenAI para experiencias de atención empresarial",
+   "que_paso": "Netomi implementó las capacidades avanzadas de OpenAI en su plataforma Agentic Digital Experience Studio. Esto permite a las marcas personalizar la interacción digital de cada cliente.",
+   "por_que_importa": "Muestra cómo las empresas utilizan los modelos avanzados de OpenAI para automatizar la atención al cliente.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "agentes",
+    "empresa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/netomi-2026"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill"
+  }
+ ]
+}
