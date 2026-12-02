@@ -1,0 +1,255 @@
+{
+ "fecha": "2026-12-02",
+ "actualizado": "2026-12-02T04:08:13-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "OpenAI y AWS ampliaron su alianza empresarial para reforzar la ciberseguridad y facilitar el uso de inteligencia artificial en las compañías.",
+   "DeepMind lanzó CellGemma, un modelo que estima cómo reaccionan las células humanas ante posibles terapias para acelerar la investigación contra el cáncer.",
+   "La empresa alemana Hetzner lanzó una interfaz de programación compatible con OpenAI para alojar modelos de inteligencia artificial dentro de Europa."
+  ],
+  "ids": [
+   "61444d911f5b",
+   "00d0ad161b5f",
+   "8ce253a3f85c",
+   "32f300015a90",
+   "574d73863e27",
+   "6c1f442dff00",
+   "df7978377c0c",
+   "799ef6f3056a"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "61444d911f5b",
+   "fecha": "2026-12-02",
+   "titulo": "Claude paga más por pausas largas que GPT",
+   "que_paso": "En 30 días de uso, Claude perdió 15,2 % de facturación por pausas de 5 a 30 minutos. GPT solo perdió 0,8 %.",
+   "por_que_importa": "Muestra que interrumpir a Claude es mucho más costoso que a GPT.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "prompt cache",
+     "explicacion": "Memoria que guarda respuestas para evitar volver a generar el mismo contenido."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "costo",
+    "pausas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png"
+  },
+  {
+   "id": "00d0ad161b5f",
+   "fecha": "2026-12-02",
+   "titulo": "Hetzner lanza API compatible con OpenAI para modelos europeos",
+   "que_paso": "La empresa alemana ofrece una API que permite usar modelos como GLM, Kolibri y BGE M3 con precios transparentes por token. El servicio está alojado en la UE.",
+   "por_que_importa": "Permite a usuarios europeos ejecutar IA sin pasar por proveedores estadounidenses.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "API",
+     "explicacion": "Interfaz que permite a programas comunicarse con otro software."
+    },
+    {
+     "termino": "token",
+     "explicacion": "Unidad de texto que el modelo procesa; se cobra por cada uno."
+    }
+   ],
+   "etiquetas": [
+    "hetzner",
+    "api",
+    "modelo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.hetzner.com/ai/inference-api/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "8ce253a3f85c",
+   "fecha": "2026-12-02",
+   "titulo": "DR Tulu 2: agente de investigación profundo de código abierto",
+   "que_paso": "Ai2 presentó DR Tulu 2, un agente entrenado en entornos simulados diversos para realizar tareas de investigación.",
+   "por_que_importa": "Ofrece una base libre para crear agentes que aprendan de múltiples escenarios.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agente",
+     "explicacion": "Programa que actúa de forma autónoma para cumplir un objetivo."
+    }
+   ],
+   "etiquetas": [
+    "ai2",
+    "agente",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png"
+  },
+  {
+   "id": "32f300015a90",
+   "fecha": "2026-12-02",
+   "titulo": "CellGemma predice respuestas celulares a tratamientos contra el cáncer",
+   "que_paso": "DeepMind lanzó CellGemma, un modelo que estima cómo reaccionan células humanas a posibles terapias. Ayuda a priorizar candidatos en investigación.",
+   "por_que_importa": "Acelera la fase inicial de desarrollo de fármacos al reducir experimentos físicos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelo",
+     "explicacion": "Sistema de IA entrenado para hacer predicciones a partir de datos."
+    }
+   ],
+   "etiquetas": [
+    "deepmind",
+    "cancer",
+    "ciencia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png"
+  },
+  {
+   "id": "574d73863e27",
+   "fecha": "2026-12-02",
+   "titulo": "OpenAI y AWS amplían su alianza para empresas",
+   "que_paso": "Las dos compañías anunciaron una expansión de su colaboración, enfocada en reforzar la ciberseguridad y facilitar la puesta en producción de IA.",
+   "por_que_importa": "Facilita a compañías chilenas usar IA con mayor seguridad y soporte empresarial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "ciberseguridad",
+     "explicacion": "Protección de sistemas y datos contra ataques digitales."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "aws",
+    "empresa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "6c1f442dff00",
+   "fecha": "2026-12-02",
+   "titulo": "Google Antigravity ayuda a curar datos científicos y citar fuentes",
+   "que_paso": "DeepMind introdujo herramientas que convierten artículos científicos en conjuntos de datos estructurados y verifican citas.",
+   "por_que_importa": "Mejora la fiabilidad de la información que usan los modelos de IA.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "curación de datos",
+     "explicacion": "Proceso de organizar y limpiar datos para que sean útiles."
+    }
+   ],
+   "etiquetas": [
+    "deepmind",
+    "datos",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w1200-h630-n-nu-rw"
+  },
+  {
+   "id": "df7978377c0c",
+   "fecha": "2026-12-02",
+   "titulo": "Voxtral Transcribe 3 mejora la transcripción en tiempo real",
+   "que_paso": "El nuevo modelo de Mistral AI alcanza el estado del arte en transcripción y diarización, soportando más de 50 idiomas y ofreciendo resultados rápidos.",
+   "por_que_importa": "Permite a usuarios chilenos obtener subtítulos precisos al instante.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "diarización",
+     "explicacion": "Identificación de quién habla en una grabación."
+    }
+   ],
+   "etiquetas": [
+    "mistral",
+    "transcripcion",
+    "idiomas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Mistral AI",
+     "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
+  },
+  {
+   "id": "799ef6f3056a",
+   "fecha": "2026-12-02",
+   "titulo": "Clara: gestión de proyectos para equipos que usan agentes de código",
+   "que_paso": "El proyecto open source ofrece un tablero en Markdown dentro del repositorio y una CLI/web para coordinar tareas de desarrollo con agentes de IA.",
+   "por_que_importa": "Simplifica organizar proyectos que dependen de asistentes de programación.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "CLI",
+     "explicacion": "Interfaz de línea de comandos para ejecutar comandos."
+    },
+    {
+     "termino": "agentes de código",
+     "explicacion": "Modelos de IA que generan o revisan código automáticamente."
+    }
+   ],
+   "etiquetas": [
+    "clara",
+    "gestion",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/sherwinvishesh/clara"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/c5e6a4644407ef0133110f775a37c7acaa3c545c3ba2c7e4916ed52960c4c194/sherwinvishesh/clara"
+  }
+ ]
+}
