@@ -1,0 +1,172 @@
+{
+ "fecha": "2026-12-03",
+ "actualizado": "2026-12-03T08:52:45-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Grandes tecnológicas como Amazon, Google y OpenAI respaldaron el llamado de Estados Unidos para adoptar estándares de seguridad frente a futuras computadoras cuánticas.",
+   "Mistral AI lanzó herramientas para incorporar marcas de agua en textos generados por inteligencia artificial y mejoró los sistemas para detectarlos.",
+   "Un artículo en Hacker News planteó que Anthropic y OpenAI deberían hacer públicos sus modelos internos más avanzados para lograr mayor transparencia."
+  ],
+  "ids": [
+   "5c2ffaef248a",
+   "076a2847d436",
+   "feefa8d8203e",
+   "dad086d7c4cb",
+   "f2921a416040",
+   "94e1925493f4"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "076a2847d436",
+   "fecha": "2026-12-03",
+   "titulo": "Piden que Anthropic y OpenAI compartan sus modelos internos",
+   "que_paso": "Un artículo en Hacker News plantea que Anthropic y OpenAI deberían liberar y hacer públicos sus modelos internos más avanzados. Se argumenta que esto permitiría mayor transparencia en el desarrollo de la tecnología.",
+   "por_que_importa": "Muestra el debate actual sobre la apertura y la transparencia que exigen los usuarios a las empresas líderes.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "openai",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif"
+  },
+  {
+   "id": "5c2ffaef248a",
+   "fecha": "2026-12-03",
+   "titulo": "Grandes tecnológicas respaldan nuevos estándares de ciberseguridad",
+   "que_paso": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI y otras empresas apoyan el llamado de Estados Unidos para adoptar estándares de criptografía seguros frente a futuras computadoras cuánticas.",
+   "por_que_importa": "Indica un esfuerzo conjunto de la industria para proteger los sistemas de comunicaciones a futuro.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "criptografía",
+     "explicacion": "Técnicas para proteger la información y que solo pueda ser leída por quien corresponde."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "openai",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Anthropic",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+  },
+  {
+   "id": "feefa8d8203e",
+   "fecha": "2026-12-03",
+   "titulo": "Mistral AI presenta marcas de agua y detectores de texto",
+   "que_paso": "Mistral AI lanzó herramientas para marcar textos generados por inteligencia artificial sin alterar su calidad. También mejoró los sistemas para detectar dichos contenidos.",
+   "por_que_importa": "Facilita identificar cuándo un texto fue creado por una máquina.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "marcas de agua",
+     "explicacion": "Señales ocultas en el contenido digital para identificar su origen."
+    }
+   ],
+   "etiquetas": [
+    "mistral ai",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Mistral AI",
+     "url": "https://mistral.ai/news/keyrings-textorca-watermark"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
+  },
+  {
+   "id": "dad086d7c4cb",
+   "fecha": "2026-12-03",
+   "titulo": "Agentes administrados de Claude llegan a Amazon Bedrock",
+   "que_paso": "Ya se encuentra disponible en vista previa pública la herramienta para crear y desplegar agentes de Claude usando los controles de seguridad de Amazon Web Services.",
+   "por_que_importa": "Permite a las empresas usar las capacidades de Claude bajo sus normas internas de seguridad.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "vista previa pública",
+     "explicacion": "Versión en pruebas abierta para que cualquier usuario pueda probarla antes de su lanzamiento final."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og"
+  },
+  {
+   "id": "f2921a416040",
+   "fecha": "2026-12-03",
+   "titulo": "OpenAI analiza cómo las empresas usan sus modelos avanzados",
+   "que_paso": "El área de investigación económica de OpenAI analizó cómo crece el uso de sus modelos de razonamiento avanzado en el trabajo. El estudio revisa cómo varía su aplicación según los diferentes roles laborales.",
+   "por_que_importa": "Da contexto sobre cómo distintas profesiones están incorporando la inteligencia artificial en sus tareas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "94e1925493f4",
+   "fecha": "2026-12-03",
+   "titulo": "Caso de uso de herramientas de OpenAI en una empresa",
+   "que_paso": "Un directivo de la organización Leave a Nest comparte cómo usa herramientas de OpenAI en Slack para gestionar solicitudes y revisar documentos.",
+   "por_que_importa": "Muestra ejemplos prácticos de cómo los directivos integran la inteligencia artificial en la comunicación diaria.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/leave-a-nest"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill"
+  }
+ ]
+}
