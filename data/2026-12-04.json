@@ -1,0 +1,215 @@
+{
+ "fecha": "2026-12-04",
+ "actualizado": "2026-12-04T05:46:15-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Intuit y OpenAI crearon NightFalcon, una herramienta para automatizar investigaciones de ciberseguridad combinando contexto de negocios.",
+   "El Instituto Ai2 publicó Molmo 3, un modelo abierto que ofrece capacidades de comprensión visual, de lenguaje y tridimensional.",
+   "Mistral AI presentó un modelo capaz de predecir trayectorias de choques de vehículos completos en segundos."
+  ],
+  "ids": [
+   "e6feb77fd1b3",
+   "6adc200fb4c4",
+   "68bf163bbab6",
+   "dd8a18a033fe",
+   "36c7f1e7a273",
+   "c794660dc50f",
+   "cf4c73d79350",
+   "62820b412c11"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "e6feb77fd1b3",
+   "fecha": "2026-12-04",
+   "titulo": "Mistral AI lanza un modelo para simular choques de vehículos",
+   "que_paso": "Mistral AI presentó Mistral Crash Dynamics. Permite predecir trayectorias de choques de vehículos completos en segundos con alta precisión.",
+   "por_que_importa": "Muestra cómo los modelos especializados se aplican a la ingeniería y la física vehicular.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "mistral ai",
+    "simulación",
+    "vehículos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Mistral AI",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png"
+  },
+  {
+   "id": "6adc200fb4c4",
+   "fecha": "2026-12-04",
+   "titulo": "Ingeniero deja gran tecnológica para crear software con agentes",
+   "que_paso": "Un usuario de Hacker News cuenta que dejó su empleo en abril para desarrollar un motor físico de ingeniería en solitario. Usó agentes de codificación durante más de mil sesiones.",
+   "por_que_importa": "Ilustra cómo una persona sola puede desarrollar proyectos complejos de software usando herramientas de IA.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Programas de IA capaces de ejecutar tareas complejas de forma autónoma siguiendo instrucciones."
+    }
+   ],
+   "etiquetas": [
+    "programación",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://drawsolve.com/blog/building-with-ai"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "68bf163bbab6",
+   "fecha": "2026-12-04",
+   "titulo": "Ejecutan modelo grande de DeepSeek en una sola tarjeta gráfica",
+   "que_paso": "Un proyecto en Hacker News muestra la ejecución del modelo DeepSeek-v4.1-Flash de 748 mil millones de parámetros en un solo computador con una tarjeta gráfica RTX 4090.",
+   "por_que_importa": "Permite ver avances en la ejecución local de modelos de lenguaje masivos con hardware accesible.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "parámetros",
+     "explicacion": "Valores internos de un modelo de IA que determinan su capacidad de procesamiento y aprendizaje."
+    }
+   ],
+   "etiquetas": [
+    "deepseek",
+    "hardware"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3"
+  },
+  {
+   "id": "dd8a18a033fe",
+   "fecha": "2026-12-04",
+   "titulo": "Analizan el uso de tecnologías de IA en decisiones militares",
+   "que_paso": "Una publicación en Hacker News examina casos ficticios sobre cómo los ejércitos delegan decisiones de vida o muerte en tecnologías automatizadas.",
+   "por_que_importa": "Plantea debates éticos y de seguridad sobre el uso de la IA en contextos críticos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "ética"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://ai-killchain.airwars.org"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://ai-killchain.airwars.org/images/small-og-image.png"
+  },
+  {
+   "id": "36c7f1e7a273",
+   "fecha": "2026-12-04",
+   "titulo": "Google añade instrucciones a mitad de conversación en la API de Gemini",
+   "que_paso": "Google lanzó una vista previa que permite cambiar las instrucciones y herramientas durante una conversación activa en su API.",
+   "por_que_importa": "Ofrece mayor flexibilidad a quienes desarrollan aplicaciones conectadas a Gemini.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "API",
+     "explicacion": "Interfaz que permite que distintos programas de software se comuniquen entre sí."
+    }
+   ],
+   "etiquetas": [
+    "gemini",
+    "desarrollo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png"
+  },
+  {
+   "id": "c794660dc50f",
+   "fecha": "2026-12-04",
+   "titulo": "Hugging Face presenta Molmo 3 con comprensión tridimensional",
+   "que_paso": "El Instituto Ai2 publicó en Hugging Face el modelo Molmo 3, un sistema visual y de lenguaje abierto con capacidades de comprensión en 3D.",
+   "por_que_importa": "Amplía las opciones de modelos abiertos que entienden tanto texto como imágenes y espacios tridimensionales.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "hugging face",
+    "imagen",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/allenai/molmo3"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
+  },
+  {
+   "id": "cf4c73d79350",
+   "fecha": "2026-12-04",
+   "titulo": "Intuit y OpenAI desarrollan NightFalcon para seguridad informática",
+   "que_paso": "Intuit y OpenAI crearon NightFalcon, una herramienta que combina el contexto de negocios con capacidades de ciberseguridad para automatizar investigaciones.",
+   "por_que_importa": "Ayuda a automatizar la detección y solución de incidentes complejos en flujos de trabajo empresariales.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/intuit"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "62820b412c11",
+   "fecha": "2026-12-04",
+   "titulo": "Google comparte tendencias y comandos para Gemini en festividades",
+   "que_paso": "Google publicó tres tendencias navideñas y ejemplos de comandos para utilizar en Gemini durante las celebraciones.",
+   "por_que_importa": "Entrega ideas prácticas para aprovechar el asistente en tareas cotidianas de temporada.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "gemini"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.width-1300.png"
+  }
+ ]
+}
