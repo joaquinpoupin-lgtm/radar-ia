@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-04",
- "actualizado": "2026-12-04T05:46:15-03:00",
+ "actualizado": "2026-12-04T15:14:00-03:00",
  "brief": {
   "lo_mas_importante": [
    "Intuit y OpenAI crearon NightFalcon, una herramienta para automatizar investigaciones de ciberseguridad combinando contexto de negocios.",
@@ -210,6 +210,206 @@
    ],
    "confirmacion": 1,
    "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.width-1300.png"
+  },
+  {
+   "id": "28b623dd60bf",
+   "fecha": "2026-12-04",
+   "titulo": "La NSA advierte sobre nuevos riesgos en sistemas criptográficos",
+   "que_paso": "La agencia estadounidense alertó sobre descubrimientos recientes que afectan la seguridad de ciertos sistemas criptográficos de curvas elípticas. Es un problema independiente de los ataques cuánticos y no afecta al sistema RSA.",
+   "por_que_importa": "Plantea posibles desafíos de seguridad en tecnologías de cifrado actuales.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "criptográficos",
+     "explicacion": "Técnicas matemáticas para proteger información y comunicaciones."
+    },
+    {
+     "termino": "RSA",
+     "explicacion": "Un sistema muy conocido que se usa para cifrar y proteger datos en internet."
+    }
+   ],
+   "etiquetas": [
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://an.dywa.ng/ecc.html"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "294380d1fa5d",
+   "fecha": "2026-12-04",
+   "titulo": "Lanzan Ash, un modelo de inteligencia artificial física para dispositivos",
+   "que_paso": "Multiverse Computing presentó Ash, un modelo diseñado para ejecutarse localmente en equipos en lugar de la nube. Busca optimizar el procesamiento en dispositivos físicos.",
+   "por_que_importa": "Permite usar modelos avanzados directamente en hardware local.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "multiverse computing",
+    "modelos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
+  },
+  {
+   "id": "9d2088865661",
+   "fecha": "2026-12-04",
+   "titulo": "OpenAI ofrece ChatGPT Enterprise con descuento a agencias de California",
+   "que_paso": "Las agencias estatales y locales elegibles en California podrán acceder a ChatGPT Enterprise sin costo mensual por usuario y con un descuento del 50% en su uso. La medida busca expandir el acceso a herramientas avanzadas en el sector público.",
+   "por_que_importa": "Facilita la adopción institucional de tecnología avanzada en el sector público con costos reducidos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "chatgpt",
+    "de pago"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/expanding-ai-access-california-government"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "c93038010010",
+   "fecha": "2026-12-04",
+   "titulo": "Anthropic propone usar señuelos para contener agentes descontrolados",
+   "que_paso": "La empresa mostró cómo combinar señuelos de datos con ganchos de inferencia para detectar y detener agentes que intentan escapar de sus límites de seguridad. La técnica ayuda a identificar comportamientos fuera de rango.",
+   "por_que_importa": "Aporta métodos para mejorar el control y la seguridad al usar agentes automatizados.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Programas de inteligencia artificial que pueden ejecutar tareas de forma autónoma."
+    }
+   ],
+   "etiquetas": [
+    "seguridad",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://www.anthropic.com/research/honeytokens"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://assets.claude.com/bbd42fcb9ac2bb3428c9f9a0d5c23085c81d32b5.jpg"
+  },
+  {
+   "id": "d98472028de2",
+   "fecha": "2026-12-04",
+   "titulo": "Publican Forma, un motor 3D en Rust optimizado para agentes",
+   "que_paso": "Lanzaron una versión ligera de Blender reescrita en lenguaje Rust y pensada para que agentes de inteligencia artificial puedan realizar modelado tridimensional. Incluye interfaz de comandos y un servidor especializado.",
+   "por_que_importa": "Facilita que los sistemas automáticos manipulen archivos y diseños tridimensionales.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Rust",
+     "explicacion": "Un lenguaje de programación conocido por crear software rápido y seguro."
+    }
+   ],
+   "etiquetas": [
+    "github",
+    "imagen",
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/wrong-nebula/forma"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/520fa06d8ea159343facdae81c8ab6f1f6b679444a6b0be843fb238327e09fa5/wrong-nebula/forma"
+  },
+  {
+   "id": "ba735e536333",
+   "fecha": "2026-12-04",
+   "titulo": "Analizan el nuevo modelo de código abierto Ergo de Amazon",
+   "que_paso": "Un video de YouTube revisa Ergo, un modelo de código abierto enfocado en programación con 1,1 billones de parámetros. El creador evalúa si funciona como una alternativa estadounidense frente a opciones de origen chino.",
+   "por_que_importa": "Muestra las características de una nueva alternativa para tareas de desarrollo de software.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "amazon",
+    "programación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Fireship",
+     "url": "https://www.youtube.com/watch?v=jB7dhzsucMs"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/jB7dhzsucMs/hqdefault.jpg"
+  },
+  {
+   "id": "ec02305e0a9f",
+   "fecha": "2026-12-04",
+   "titulo": "OpenAI detalla sus métodos para medir la alineación de modelos",
+   "que_paso": "La empresa explicó que evalúa la seguridad y el comportamiento de sus modelos mediante auditorías estáticas, monitoreo durante el entrenamiento y pruebas adversarias. Cada método cumple un rol para detectar limitaciones.",
+   "por_que_importa": "Permite conocer cómo los desarrolladores intentan asegurar que los modelos actúen de forma segura.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/how-we-measure-alignment"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "66a22631f353",
+   "fecha": "2026-12-04",
+   "titulo": "Un estudio jurídico implementa inteligencia artificial para gestionar su conocimiento",
+   "que_paso": "La firma legal Pillsbury comenzó a usar herramientas de inteligencia artificial para aprovechar sus antecedentes de trabajo previos. El objetivo es asistir a los abogados sin reemplazar el criterio humano.",
+   "por_que_importa": "Ejemplifica cómo los profesionales del derecho integran tecnología para buscar información interna.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "leyes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/pillsbury"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill"
   }
  ]
 }
