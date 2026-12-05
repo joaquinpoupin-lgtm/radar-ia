@@ -1,0 +1,188 @@
+{
+ "fecha": "2026-12-05",
+ "actualizado": "2026-12-05T09:23:38-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "YouTube anunció que no pagará las canciones hechas con inteligencia artificial utilizando los fondos de las suscripciones de los usuarios.",
+   "Bill Gates advirtió que la inteligencia artificial puede ser utilizada en ciberataques contra sectores críticos como bancos y hospitales.",
+   "OpenAI ofrecerá ChatGPT Enterprise con un descuento del 50% en su uso a las agencias estatales y locales elegibles en California."
+  ],
+  "ids": [
+   "6359d7780e5a",
+   "af40a9a2324c",
+   "6de22cc0ea3a",
+   "1e5325519b7f",
+   "4fd2d2650533",
+   "3506ef0e8ad2",
+   "2c4e5c581b11",
+   "28b623dd60bf",
+   "294380d1fa5d",
+   "9d2088865661"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "6359d7780e5a",
+   "fecha": "2026-12-05",
+   "titulo": "Un paper matemático de OpenAI resolvió un problema complejo sin que nadie lo notara",
+   "que_paso": "Un artículo sobre matemáticas creado por OpenAI contenía la solución a un problema muy difícil en ciencias de la computación. El descubrimiento muestra que nadie dentro de la empresa se dio cuenta de lo que había logrado el modelo.",
+   "por_que_importa": "Muestra que los modelos de IA pueden lograr avances científicos complejos por su cuenta, aunque a veces sus creadores no entiendan cómo lo hicieron.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "investigación",
+    "matemáticas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg"
+  },
+  {
+   "id": "af40a9a2324c",
+   "fecha": "2026-12-05",
+   "titulo": "Herramienta gratuita para buscar y detectar cámaras de seguridad con IA local",
+   "que_paso": "Lanzaron una herramienta gratuita y de código abierto para UniFi Protect que permite buscar eventos y detectar cámaras de terceros usando modelos locales en texto plano. Utiliza el lenguaje Python y está pensada para laboratorios caseros y asistentes del hogar.",
+   "por_que_importa": "Permite gestionar cámaras de seguridad en casa usando búsquedas simples en texto y modelos locales.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "código abierto",
+    "gratis",
+    "seguridad",
+    "python"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/seeARMS/keystone"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/8139515e5d7a7b1c3b6fc7c9442a860caf81ec9ad9108810fa9f6ab0c46bd3f7/seeARMS/keystone"
+  },
+  {
+   "id": "6de22cc0ea3a",
+   "fecha": "2026-12-05",
+   "titulo": "Skill para Claude Code que ayuda a limpiar teléfonos Android y revisar privacidad en iPhone",
+   "que_paso": "Crearon una skill comunitaria para Claude Code que funciona como un técnico de teléfonos. Permite eliminar aplicaciones innecesarias de Android sin requerir permisos especiales y revisa la privacidad en iPhone tras pedir autorización al usuario.",
+   "por_que_importa": "Facilita la limpieza y revisión de privacidad en celulares directamente mediante comandos guiados por IA.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "skill",
+     "explicacion": "Paquete de instrucciones que le enseña a un agente de IA a realizar una tarea específica."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "android",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/Mingo07-dev/Clean_your_phone"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/65d48764a45d712e467530c9df8740f16e2ca32f510feabccc12530943f9535e/Mingo07-dev/Clean_your_phone"
+  },
+  {
+   "id": "1e5325519b7f",
+   "fecha": "2026-12-05",
+   "titulo": "Bill Gates advierte que la IA puede generar graves ciberataques en bancos y hospitales",
+   "que_paso": "El cofundador de Microsoft advirtió que la inteligencia artificial puede ser utilizada en ciberataques constantes contra sectores críticos como bancos y hospitales. Señaló que solucionar este problema de seguridad tomará cinco años de trabajo.",
+   "por_que_importa": "Advierte sobre los riesgos de seguridad y ciberataques impulsados por IA en servicios esenciales.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "ciberataques"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/6ee13d/retrato-editorial-con-fondo-windows-texturizado/840_560.jpeg"
+  },
+  {
+   "id": "4fd2d2650533",
+   "fecha": "2026-12-05",
+   "titulo": "Video sobre afirmaciones de Martin Shkreli acerca de P=BQP y la postura de OpenAI",
+   "que_paso": "Un video analiza las declaraciones de Martin Shkreli sobre un supuesto avance científico y la posterior negativa de OpenAI. También menciona supuestas advertencias de la agencia estadounidense NSA sobre investigación en criptografía.",
+   "por_que_importa": "Muestra discusiones y rumores recientes de la industria sobre investigaciones avanzadas en tecnología y seguridad.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "rumor"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Wes Roth",
+     "url": "https://www.youtube.com/watch?v=uM1_BbokF6Y"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/uM1_BbokF6Y/hqdefault.jpg"
+  },
+  {
+   "id": "3506ef0e8ad2",
+   "fecha": "2026-12-05",
+   "titulo": "YouTube dejará de pagar con suscripciones a la música creada con inteligencia artificial",
+   "que_paso": "YouTube anunció tres nuevas medidas frente al contenido musical creado con inteligencia artificial. Entre las decisiones destaca que no pagará las canciones hechas con IA utilizando los fondos de las suscripciones de los usuarios.",
+   "por_que_importa": "Cambia las reglas de monetización para los creadores de contenido musical generado por inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "música",
+    "youtube",
+    "de pago"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/2574b2/boton-de-youtube-en-sinfonia-digital/840_560.jpeg"
+  },
+  {
+   "id": "2c4e5c581b11",
+   "fecha": "2026-12-05",
+   "titulo": "Estudio muestra que los países que más usan inteligencia artificial son los que más le temen",
+   "que_paso": "Un análisis gráfico sobre la adopción global de la tecnología revela una paradoja. Los países que hacen un mayor uso de la inteligencia artificial son también aquellos que muestran un mayor temor hacia sus riesgos.",
+   "por_que_importa": "Refleja cómo la percepción pública y el miedo a los riesgos de la IA crecen a medida que se usa más en la vida diaria.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/32fef9/iaaaa/840_560.jpeg"
+  }
+ ]
+}
