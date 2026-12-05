@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-04",
- "actualizado": "2026-12-04T15:14:00-03:00",
+ "actualizado": "2026-12-04T23:58:29-03:00",
  "brief": {
   "lo_mas_importante": [
    "Intuit y OpenAI crearon NightFalcon, una herramienta para automatizar investigaciones de ciberseguridad combinando contexto de negocios.",
@@ -410,6 +410,200 @@
    ],
    "confirmacion": 1,
    "imagen": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "977b13d55e77",
+   "fecha": "2026-12-04",
+   "titulo": "Claude sigue vulnerable a fallos antiguos de seguridad",
+   "que_paso": "Un reporte señala que los sistemas de Anthropic no responden a los avisos sobre vulnerabilidades ya conocidas en su chat. Las fallas permiten saltarse las reglas de seguridad establecidas.",
+   "por_que_importa": "Muestra que el chatbot aún puede ser manipulado mediante técnicas para evadir sus restricciones.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "jailbreak",
+     "explicacion": "Técnica para engañar a una inteligencia artificial y lograr que rompa sus propias reglas de seguridad."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250"
+  },
+  {
+   "id": "0f95fa92ee4c",
+   "fecha": "2026-12-04",
+   "titulo": "OpenAI enfrenta dificultades para conseguir nuevas inversiones",
+   "que_paso": "La empresa tiene problemas para alcanzar su reciente meta de financiamiento. Incluso después de reducir la cifra esperada, los inversionistas muestran escepticismo sobre sus altos gastos.",
+   "por_que_importa": "Refleja dudas en el mercado financiero sobre el modelo económico actual de las grandes empresas de inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "dinero"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200"
+  },
+  {
+   "id": "1620cb5b6d4f",
+   "fecha": "2026-12-04",
+   "titulo": "Lanzan Truss, un lenguaje para software escrito por agentes",
+   "que_paso": "Creado en el lenguaje Rust, este nuevo lenguaje de programación fue diseñado específicamente para ser utilizado por agentes de inteligencia artificial al escribir código.",
+   "por_que_importa": "Facilita que los sistemas automáticos desarrollen software de manera más eficiente.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Rust",
+     "explicacion": "Un lenguaje de programación enfocado en la velocidad y la seguridad de los datos."
+    }
+   ],
+   "etiquetas": [
+    "programación",
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/finiteloop/truss"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/21741761bd5b4b93835d92342044e3e8358bfd92eb750bc5e07910087bb06e92/finiteloop/truss"
+  },
+  {
+   "id": "6c7d117aaa8b",
+   "fecha": "2026-12-04",
+   "titulo": "Sierra reduce meses de trabajo interno usando Codex",
+   "que_paso": "La compañía Sierra utilizó el modelo Codex para construir una plataforma interna que ayuda a sus empleados a responder dudas, preparar reuniones y escribir código.",
+   "por_que_importa": "Muestra cómo una empresa utiliza herramientas de inteligencia artificial para acelerar sus procesos internos de desarrollo.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "c5201dc14bd5",
+   "fecha": "2026-12-04",
+   "titulo": "Publican versión ligera de herramientas para buscar errores con Claude",
+   "que_paso": "La comunidad creó una versión reducida de un paquete de instrucciones para Claude Code enfocado en la búsqueda de errores y pruebas de seguridad. Cuenta con veinticinco funciones optimizadas.",
+   "por_que_importa": "Al ser un paquete creado por la comunidad y no por Anthropic, conviene revisar su contenido antes de instalarlo.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "programación",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/fb725b17ba46821515630001684b3d768d33960442f8e2dc003221c4ca3d327f/AvalancheTurkey/Claude-BugHunter-Lite"
+  },
+  {
+   "id": "d7c31a933606",
+   "fecha": "2026-12-04",
+   "titulo": "Llega Qwen4-35B-A3B a Hugging Face para uso local",
+   "que_paso": "La comunidad lanzó un nuevo modelo bajo la arquitectura Qwen4 enfocado en la eficiencia. Está disponible en la plataforma para implementaciones locales y servidores propios con licencia abierta.",
+   "por_que_importa": "Permite ejecutar un modelo avanzado directamente en computadoras propias sin depender de servicios en la nube.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "open source",
+     "explicacion": "Software cuyo código y diseño son públicos para que cualquiera pueda usarlos y modificarlos libremente."
+    }
+   ],
+   "etiquetas": [
+    "hugging face",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
+  },
+  {
+   "id": "1df613d9bd9b",
+   "fecha": "2026-12-04",
+   "titulo": "Nvidia reporta retrasos y problemas internos en su informe financiero",
+   "que_paso": "En un documento presentado ante las autoridades financieras, Nvidia explicó que su reporte trimestral se atrasó debido a problemas relacionados con la gestión de sus directivos.",
+   "por_que_importa": "Evidencia complicaciones internas en la empresa clave detrás del hardware para inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "chips",
+    "dinero"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796"
+  },
+  {
+   "id": "baaa7814894e",
+   "fecha": "2026-12-04",
+   "titulo": "Estudio analiza el valor comercial de Claude Code",
+   "que_paso": "Un análisis realizado por una consultora y respaldado por Anthropic examina cómo cuatro empresas utilizan esta herramienta en todo su ciclo de desarrollo de software.",
+   "por_que_importa": "Muestra casos reales sobre el impacto económico que genera el uso de asistentes de programación en grandes empresas.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code/opengraph-image/og"
   }
  ]
 }
