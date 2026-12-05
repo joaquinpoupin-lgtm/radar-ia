@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-05",
- "actualizado": "2026-12-05T09:23:38-03:00",
+ "actualizado": "2026-12-05T19:26:04-03:00",
  "brief": {
   "lo_mas_importante": [
    "YouTube anunció que no pagará las canciones hechas con inteligencia artificial utilizando los fondos de las suscripciones de los usuarios.",
@@ -183,6 +183,162 @@
    ],
    "confirmacion": 1,
    "imagen": "https://i.blogs.es/32fef9/iaaaa/840_560.jpeg"
+  },
+  {
+   "id": "cf520d8e4c13",
+   "fecha": "2026-12-05",
+   "titulo": "Anthropic y OpenAI advierten sobre debilidades en la criptografía de internet",
+   "que_paso": "Anthropic y OpenAI publicaron un comunicado conjunto. Informan que detectaron debilidades en la criptografía que protege la seguridad en internet. Apoyan adoptar con rapidez nuevos estándares post-cuánticos.",
+   "por_que_importa": "Muestra que los modelos avanzados de IA están ayudando a descubrir fallas en la seguridad digital actual.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [
+    {
+     "termino": "criptografía",
+     "explicacion": "Métodos matemáticos para proteger la información y mantenerla segura en internet."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Anthropic",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    }
+   ],
+   "confirmacion": 5,
+   "imagen": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+  },
+  {
+   "id": "5e0b8e738453",
+   "fecha": "2026-12-05",
+   "titulo": "Mistral presenta Vibe, su herramienta de chat y código",
+   "que_paso": "Mistral relanzó Vibe, antes conocido como Le Chat. Funciona como un chat y asistente de IA para tareas de trabajo y programación.",
+   "por_que_importa": "Ofrece una opción adicional para quienes buscan un asistente que ayude a escribir y automatizar tareas de código.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "programación",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://mistral.ai/products/vibe/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
+  },
+  {
+   "id": "1a32b15ab864",
+   "fecha": "2026-12-05",
+   "titulo": "API gratuita del Instituto de IA del MIT con acceso a varios modelos",
+   "que_paso": "Un proyecto en GitHub ofrece una interfaz de programación gratuita y compatible con OpenAI. Permite usar modelos avanzados como Claude, GPT y GLM desde un solo lugar.",
+   "por_que_importa": "Permite probar diferentes modelos de inteligencia artificial mediante una única vía sin costo.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "API",
+     "explicacion": "Un sistema que permite que diferentes programas de software se comuniquen entre sí."
+    }
+   ],
+   "etiquetas": [
+    "gratis",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/909b7ec9bb2d41627b9df080ce09a5e494a873a6672bf65065b27ee15ce025bf/rinbayconra1977/mit-institute-free-ai-api"
+  },
+  {
+   "id": "32db6589726b",
+   "fecha": "2026-12-05",
+   "titulo": "Google lanza el modelo de código abierto MedGemma",
+   "que_paso": "Google publicó en Hugging Face el modelo MedGemma en su versión 2. Se trata de un sistema enfocado en procesar texto e imágenes.",
+   "por_que_importa": "Entrega un nuevo modelo abierto para desarrolladores que trabajan en proyectos de análisis de datos médicos y visuales.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "open source",
+    "imagen",
+    "salud"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/google/medgemma-2-26B-A4B-it.png"
+  },
+  {
+   "id": "7a276583ac01",
+   "fecha": "2026-12-05",
+   "titulo": "YouTube dejará de pagar suscripciones por canciones hechas enteramente con IA",
+   "que_paso": "YouTube modificó sus políticas de pagos por suscripción. La plataforma decidió excluir de estas ganancias a las pistas musicales generadas por completo mediante inteligencia artificial.",
+   "por_que_importa": "Modifica cómo los creadores de música generada por IA reciben ingresos dentro de la plataforma.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "dinero",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "357c63c8a01f",
+   "fecha": "2026-12-05",
+   "titulo": "Resumen en video de las principales novedades de la semana en IA",
+   "que_paso": "El creador Matthew Berman repasa noticias recientes de la industria. En el video aborda modelos locales, modelos abiertos de gran tamaño y avances de empresas como MiniMax y NVIDIA.",
+   "por_que_importa": "Permite conocer un repaso en video de los lanzamientos y actualizaciones más recientes en el mundo de la inteligencia artificial.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "video",
+    "modelos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Matthew Berman",
+     "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/nWHyXioJVzQ/hqdefault.jpg"
   }
  ]
 }
