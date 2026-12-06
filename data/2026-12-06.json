@@ -1,0 +1,262 @@
+{
+ "fecha": "2026-12-06",
+ "actualizado": "2026-12-06T09:20:56-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Anthropic y OpenAI advirtieron sobre debilidades en la criptografía que protege internet y apoyan adoptar nuevos estándares de seguridad con rapidez.",
+   "El gobierno de Brasil exigió explicaciones a Google por videos en YouTube con médicos falsos generados por inteligencia artificial que difunden información de salud.",
+   "Un centro cultural en Brooklyn pidió disculpas públicas tras recibir críticas de artistas por haber realizado un evento de la empresa Palantir en sus instalaciones."
+  ],
+  "ids": [
+   "cf520d8e4c13",
+   "4067f4c7924d",
+   "94cee7c0585c",
+   "9e60e4b04a0e",
+   "34ef841fbb5f",
+   "09811d7ecb27",
+   "7e7720b47e12",
+   "eed04ab52b0f",
+   "a388511cbc44",
+   "a4b9dcbbca5b"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "4067f4c7924d",
+   "fecha": "2026-12-06",
+   "titulo": "Un usuario conecta a Claude con un dron para darle instrucciones",
+   "que_paso": "Un desarrollador conectó Claude a un dron de cien dólares para probar si puede desarrollar inteligencia aérea. El experimento explora cómo guiar un dispositivo físico con instrucciones de texto.",
+   "por_que_importa": "Muestra cómo los asistentes de inteligencia artificial empiezan a interactuar con dispositivos y hardware físico cotidiano.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "agentes",
+    "hardware"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://oleksgorpynich.com/blog/claude-drone"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "94cee7c0585c",
+   "fecha": "2026-12-06",
+   "titulo": "Brasil exige explicaciones a Google por médicos falsos generados por IA en YouTube",
+   "que_paso": "El gobierno de Brasil envió un requerimiento a Google debido a la presencia de videos con médicos falsos creados con inteligencia artificial en YouTube. Estos contenidos difunden información de salud sin verificar.",
+   "por_que_importa": "Refleja los crecientes conflictos legales y exigencias de los gobiernos hacia las plataformas tecnológicas por el contenido falso.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "youtube",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "9e60e4b04a0e",
+   "fecha": "2026-12-06",
+   "titulo": "Nuevo complemento de IA para Blender con chat visual y herramientas 3D",
+   "que_paso": "Lanzaron un asistente de inteligencia artificial para el programa de diseño Blender. Permite usar chat visual, herramientas de escena y flujos de trabajo con varios modelos como ChatGPT, Claude o Gemini.",
+   "por_que_importa": "Facilita la edición de objetos y escenas en 3D mediante conversaciones con diferentes asistentes de inteligencia artificial.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Blender",
+     "explicacion": "Un programa gratuito y popular para crear gráficos y animaciones en tres dimensiones (3D)."
+    }
+   ],
+   "etiquetas": [
+    "chatgpt",
+    "claude",
+    "gemini",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/29ae3418f687e4068171f85f01e210a3bff1bf96b3cc07dc39aff88b061b290a/okimesem1983/blender-ai-mcp-addon"
+  },
+  {
+   "id": "34ef841fbb5f",
+   "fecha": "2026-12-06",
+   "titulo": "Datasette Agent ayuda a analizar datos y crear gráficos explicados",
+   "que_paso": "Presentaron Datasette Agent, un asistente para analizar y explorar información guardada en bases de datos SQLite. El sistema puede responder preguntas sobre los datos y agregar anotaciones automáticas en gráficos.",
+   "por_que_importa": "Permite consultar bases de datos y entender gráficos complejos conversando directamente con un asistente.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "SQLite",
+     "explicacion": "Un formato muy liviano y común para guardar bases de datos en computadores y aplicaciones."
+    }
+   ],
+   "etiquetas": [
+    "agentes",
+    "datos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "09811d7ecb27",
+   "fecha": "2026-12-06",
+   "titulo": "Meta-skill para transformar materiales de estudio en habilidades para Claude Code",
+   "que_paso": "Publicaron una herramienta comunitaria que convierte documentos de investigación o materiales de estudio en habilidades verificadas para agentes y Claude Code. Utiliza lenguaje Python y busca facilitar el aprendizaje técnico.",
+   "por_que_importa": "Permite empaquetar documentos complejos para que Claude los entienda y los aplique en tareas específicas.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude Code",
+     "explicacion": "Una herramienta oficial de Anthropic pensada para interactuar con código y proyectos desde la terminal."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "programación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/OrrrGE/cos-topconf-skill"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/33980d2b227397c01d8a56aea45ebb17b91f5c44c591aa88d1b18141e41840e8/OrrrGE/cos-topconf-skill"
+  },
+  {
+   "id": "7e7720b47e12",
+   "fecha": "2026-12-06",
+   "titulo": "Modelo Looped-Qwen mejora su rendimiento en programación y matemáticas",
+   "que_paso": "Publicaron una versión modificada del modelo Qwen que mejora sus resultados en pruebas de código, matemáticas y uso de herramientas. Logra estos cambios manteniendo los pesos originales del modelo base.",
+   "por_que_importa": "Ofrece un rendimiento superior en tareas técnicas utilizando una base existente de código abierto.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "pesos",
+     "explicacion": "Los parámetros internos que determinan cómo un modelo de inteligencia artificial toma decisiones y genera respuestas."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sliderforthewin/Looped-Qwen4-35B-A3B.png"
+  },
+  {
+   "id": "eed04ab52b0f",
+   "fecha": "2026-12-06",
+   "titulo": "OpenAI y Anthropic responden sobre los riesgos en el cifrado de internet",
+   "que_paso": "OpenAI y Anthropic se pronunciaron sobre vulnerabilidades en la criptografía que protege internet, afirmando que no representan una amenaza inmediata. Esto ocurre tras advertencias de la NSA sobre la necesidad de migrar a nuevos sistemas de seguridad.",
+   "por_que_importa": "Muestra la postura de las principales empresas de inteligencia artificial frente a los debates globales sobre ciberseguridad.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "cifrado",
+     "explicacion": "Sistema para proteger la información en internet para que solo pueda ser leída por quien corresponde."
+    },
+    {
+     "termino": "NSA",
+     "explicacion": "Agencia de seguridad nacional de Estados Unidos encargada de la inteligencia y ciberseguridad."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "claude",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/237a63/cerebro-y-claves-hacia-el-candado-digital/840_560.jpeg"
+  },
+  {
+   "id": "a388511cbc44",
+   "fecha": "2026-12-06",
+   "titulo": "Nueva versión de datasette-llm integra comandos de inteligencia artificial",
+   "que_paso": "Actualizaron la herramienta datasette-llm para incluir un subcomando directo que facilita configurar claves de API y usar funciones de inteligencia artificial dentro de Datasette.",
+   "por_que_importa": "Simplifica el proceso técnico para conectar modelos de lenguaje a bases de datos locales.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "API key",
+     "explicacion": "Una clave secreta y personal que permite a una aplicación conectarse a un servicio externo de inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "a4b9dcbbca5b",
+   "fecha": "2026-12-06",
+   "titulo": "Espacio de arte en Brooklyn recibe críticas por albergar evento de Palantir",
+   "que_paso": "El centro cultural sin fines de lucro Pioneer Works pidió disculpas públicas tras enfrentar fuertes críticas de artistas por haber realizado una fiesta de la empresa Palantir en sus instalaciones. La polémica obligó a cancelar festivales y eventos culturales.",
+   "por_que_importa": "Ilumina los conflictos éticos y sociales que enfrentan los espacios culturales al relacionarse con empresas tecnológicas de defensa y datos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200"
+  }
+ ]
+}
