@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-06",
- "actualizado": "2026-12-06T09:20:56-03:00",
+ "actualizado": "2026-12-06T19:25:58-03:00",
  "brief": {
   "lo_mas_importante": [
    "Anthropic y OpenAI advirtieron sobre debilidades en la criptografía que protege internet y apoyan adoptar nuevos estándares de seguridad con rapidez.",
@@ -257,6 +257,182 @@
    ],
    "confirmacion": 1,
    "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200"
+  },
+  {
+   "id": "87d1cf356f2b",
+   "fecha": "2026-12-06",
+   "titulo": "Finanzas de OpenAI: cifra de anuncios se calculó sobre un solo día",
+   "que_paso": "Un reporte indica que la proyección de ingresos por publicidad de OpenAI se calculó basándose únicamente en los datos de un solo día. Ese día fue el Cyber Monday.",
+   "por_que_importa": "Muestra cómo a veces se proyectan grandes cifras de negocio usando períodos muy cortos de alta actividad.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "dinero",
+    "rumor"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://twitter.com/ns123abc/status/2128911006709457268"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large"
+  },
+  {
+   "id": "177fbdc88031",
+   "fecha": "2026-12-06",
+   "titulo": "Herramienta local para ordenar la actividad de asistentes de código",
+   "que_paso": "Lanzaron una utilidad que funciona de forma local en el computador para limpiar y ordenar después de usar asistentes de programación. Incluye funciones y extensión para la barra de tareas.",
+   "por_que_importa": "Ayuda a mantener ordenado el computador tras utilizar herramientas de programación automatizadas.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "programación",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/sidharthrajaram/walle"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://opengraph.githubassets.com/2936daa8599b7872c03e19291295b17d9d99c51c3a512465f938005cd4322141/sidharthrajaram/walle"
+  },
+  {
+   "id": "7f70ff4c5990",
+   "fecha": "2026-12-06",
+   "titulo": "Apple evaluaría crear una sección en su tienda para agentes de IA",
+   "que_paso": "Según reportes, Apple estaría considerando ir más allá de integrar servicios externos en Siri y podría crear un espacio dedicado dentro de su tienda de aplicaciones.",
+   "por_que_importa": "Podría cambiar la forma en que los usuarios descubren y descargan asistentes inteligentes en dispositivos Apple.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "apple",
+    "agentes",
+    "rumor"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200"
+  },
+  {
+   "id": "2979963da839",
+   "fecha": "2026-12-06",
+   "titulo": "Uso personal de agentes de inteligencia artificial para organizar eventos",
+   "que_paso": "Un usuario relata su experiencia usando un asistente automatizado para encargarse de la parte repetitiva de coordinar a los participantes en un evento grupal.",
+   "por_que_importa": "Ilustra cómo aplicar la tecnología actual en tareas cotidianas de organización.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/846c91/dot-amigo-invisible-ia-lab/840_560.jpeg"
+  },
+  {
+   "id": "e745ef3b06a8",
+   "fecha": "2026-12-06",
+   "titulo": "Paquete de instrucciones para edición de video con asistentes de código",
+   "que_paso": "Publicaron un conjunto de instrucciones orientado a herramientas de edición de video que permite agregar ciertos elementos visuales. Es gratuito para uso personal y prohíbe fines comerciales.",
+   "por_que_importa": "Sirve para automatizar tareas específicas de edición visual si usas las herramientas compatibles.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "video",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/f8e4234b7851ec51050d5a6707b9e73a13de44e5d4a1f63672e51aa663394186/sakuraoxo-clio/weiyu-vibevideo-skills"
+  },
+  {
+   "id": "ba2b6b4d30f1",
+   "fecha": "2026-12-06",
+   "titulo": "Nuevo modelo médico disponible en Hugging Face",
+   "que_paso": "Apareció un nuevo modelo de inteligencia artificial enfocado en el área médica en la plataforma Hugging Face, acumulando miles de descargas.",
+   "por_que_importa": "Ofrece una opción de código abierto para desarrolladores e investigadores interesados en el sector salud.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "hugging face",
+    "salud",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/google/medgemma-2-E4B-it"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/google/medgemma-2-E4B-it.png"
+  },
+  {
+   "id": "7e6dd98f875f",
+   "fecha": "2026-12-06",
+   "titulo": "Startup de creación de aplicaciones cierra un año después de alcanzar alta valoración",
+   "que_paso": "Una empresa dedicada a la creación de aplicaciones mediante inteligencia artificial anunció su cierre y recomienda a sus usuarios migrar a otra plataforma competidora.",
+   "por_que_importa": "Muestra la inestabilidad que a veces enfrentan las nuevas plataformas y startups del sector.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "dinero"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
+  },
+  {
+   "id": "8f1c82b2bf35",
+   "fecha": "2026-12-06",
+   "titulo": "Creación de aplicaciones personalizadas dentro de Datasette",
+   "que_paso": "Demostraron el uso de una función para construir pequeñas aplicaciones interactivas que funcionan dentro de Datasette y consultan bases de datos locales de forma segura.",
+   "por_que_importa": "Facilita la creación de paneles visuales personalizados para explorar bases de datos propias.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
   }
  ]
 }
