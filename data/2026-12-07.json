@@ -1,0 +1,259 @@
+{
+ "fecha": "2026-12-07",
+ "actualizado": "2026-12-07T10:58:02-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "OpenAI anunció que una inteligencia artificial refutó la conjetura de Poincaré suave en cuatro dimensiones, publicando los resultados en GitHub.",
+   "El secretario de Comercio Howard Lutnick habría interferido en investigaciones sobre contrabando de chips de Nvidia, llevando a sus subordinados al FBI.",
+   "Bill Gates advirtió que la inteligencia artificial facilita las acciones para causar daño y pronosticó un aumento constante en los ciberataques."
+  ],
+  "ids": [
+   "578b2a11e9d0",
+   "177fbdc88031",
+   "597141b7e5cc",
+   "9365393c5cb8",
+   "e327d0bf7b2b",
+   "d5274db56df2",
+   "4627e3adc323",
+   "768d5fffc404",
+   "6e2a63bf3f5c",
+   "da16ab11c753"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "597141b7e5cc",
+   "fecha": "2026-12-07",
+   "titulo": "Críticas a Claude Code por usar tokens propios para enviar reportes",
+   "que_paso": "Un usuario en Hacker News advierte que Claude Code utiliza los tokens de los propios usuarios para redactar borradores de comentarios y enviarlos a Anthropic sin pedir permiso previo. Esto ha generado molestia en la comunidad.",
+   "por_que_importa": "Muestra que el uso de ciertas herramientas puede consumir tus recursos de manera inesperada para tareas internas de la empresa creadora.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "tokens",
+     "explicacion": "Unidades de texto que la inteligencia artificial procesa y que equivalen al costo de uso de la herramienta."
+    },
+    {
+     "termino": "Claude Code",
+     "explicacion": "Herramienta de programación desarrollada por Anthropic para ayudar a escribir código."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "programación",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://twitter.com/game00dev/status/2129709935953076495"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large"
+  },
+  {
+   "id": "9365393c5cb8",
+   "fecha": "2026-12-07",
+   "titulo": "Investigan interferencia en casos de contrabando de chips de Nvidia",
+   "que_paso": "El secretario de Comercio Howard Lutnick habría interferido tanto en investigaciones sobre contrabando de chips de Nvidia que sus subordinados acudieron al FBI.",
+   "por_que_importa": "Afecta la regulación y el control en la distribución de los componentes clave para el desarrollo de la inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "nvidia",
+    "chips",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg"
+  },
+  {
+   "id": "e327d0bf7b2b",
+   "fecha": "2026-12-07",
+   "titulo": "Sculta: un motor de modelado 3D liviano diseñado para agentes de IA",
+   "que_paso": "Lanzan Sculta, una herramienta de modelado 3D escrita en Rust que pesa 1.2 MB. Funciona como una versión simplificada de Blender pensada específicamente para que la usen agentes de inteligencia artificial.",
+   "por_que_importa": "Facilita que los sistemas automáticos manejen y creen diseños tridimensionales de manera más eficiente y ligera.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Rust",
+     "explicacion": "Un lenguaje de programación enfocado en la velocidad y la seguridad."
+    },
+    {
+     "termino": "agentes",
+     "explicacion": "Programas de inteligencia artificial capaces de ejecutar tareas complejas de forma autónoma."
+    }
+   ],
+   "etiquetas": [
+    "imagen",
+    "open source",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/wrong-nebula/sculta"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/a50b20cf6095e5a0aa1af61487a77061c1719c929ce1587e8edf757c054de261/wrong-nebula/sculta"
+  },
+  {
+   "id": "d5274db56df2",
+   "fecha": "2026-12-07",
+   "titulo": "Skill gratuita para transformar reconstrucciones 3D en videos",
+   "que_paso": "Creadores publican 'splat-walkthrough', una skill gratuita para Claude Code y otros agentes que convierte una reconstrucción 3D en un video con aspecto de haber sido grabado con un teléfono.",
+   "por_que_importa": "Permite automatizar la creación de material audiovisual a partir de datos tridimensionales usando asistentes de programación.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "skill",
+     "explicacion": "Paquete de instrucciones que le enseña a una inteligencia artificial a realizar una tarea específica."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "video",
+    "gratis",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/michaelrubloff/splat-walkthrough"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/85c94603a0f3143067118e50e41c99a37b3ca3e40a0357a84c47acf8693d1dae/michaelrubloff/splat-walkthrough"
+  },
+  {
+   "id": "4627e3adc323",
+   "fecha": "2026-12-07",
+   "titulo": "Black Forest Labs presenta Flung-8b para generar texto",
+   "que_paso": "Black Forest Labs entra en la generación de texto con Flung-8b. En lugar de redactar palabra por palabra, este modelo redacta 128 tokens a la vez como ruido y los refina en paralelo.",
+   "por_que_importa": "Introduce una nueva forma de procesar lenguaje que podría acelerar la velocidad de respuesta de los modelos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "tokens",
+     "explicacion": "Fragmentos de texto que la inteligencia artificial utiliza para leer y escribir."
+    }
+   ],
+   "etiquetas": [
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/black-forest-labs/flung-8b.png"
+  },
+  {
+   "id": "768d5fffc404",
+   "fecha": "2026-12-07",
+   "titulo": "QIZ Security consigue 19 millones de dólares para mejorar la encriptación",
+   "que_paso": "La empresa QIZ Security recaudó 19 millones de dólares en su ronda de financiación Serie A para enfocar sus esfuerzos en mejorar la encriptación de datos.",
+   "por_que_importa": "Busca reforzar la ciberseguridad ante el aumento de riesgos digitales actuales.",
+   "seccion": "dinero",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "de pago"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639"
+  },
+  {
+   "id": "6e2a63bf3f5c",
+   "fecha": "2026-12-07",
+   "titulo": "Crecen el rechazo y la desconfianza hacia el uso de inteligencia artificial",
+   "que_paso": "Muchos espectadores rechazan contenidos de entretenimiento que usen elementos generados por máquinas. Esto lleva a que los estudios oculten el uso de la tecnología, generando una cultura de desconfianza.",
+   "por_que_importa": "Refleja cómo la percepción pública y el escepticismo están condicionando la forma en que la industria creativa adopta estas herramientas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "imagen",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.001.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+   "id": "578b2a11e9d0",
+   "fecha": "2026-12-07",
+   "titulo": "OpenAI afirma que un modelo suyo refutó la conjetura de Poincaré",
+   "que_paso": "OpenAI anunció que una inteligencia artificial demostró que la conjetura de Poincaré suave en cuatro dimensiones es falsa, publicando los resultados en seis documentos en GitHub.",
+   "por_que_importa": "Representa uno de los avances más destacados en la resolución de problemas matemáticos complejos mediante el uso de inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [
+    {
+     "termino": "conjetura de Poincaré",
+     "explicacion": "Un famoso problema matemático relacionado con la forma de los espacios geométricos."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/a8ab39/esfera-iridiscente-con-red-neuronal/840_560.jpeg"
+  },
+  {
+   "id": "da16ab11c753",
+   "fecha": "2026-12-07",
+   "titulo": "Bill Gates advierte sobre un aumento constante en ciberataques",
+   "que_paso": "Durante una cumbre de Axios, Bill Gates señaló que la inteligencia artificial facilita las acciones de quienes buscan causar daño, calificándola como lo más peligroso inventado por la humanidad y pronosticando ciberataques frecuentes.",
+   "por_que_importa": "Destaca la preocupación de figuras clave de la tecnología sobre los riesgos de seguridad que traen estas herramientas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/9748a2/bill-gates/840_560.jpeg"
+  }
+ ]
+}
