@@ -1,0 +1,185 @@
+{
+ "fecha": "2026-12-08",
+ "actualizado": "2026-12-08T01:31:30-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "OpenAI, Nvidia, Microsoft y Notion respaldan una nueva iniciativa para conectar agentes de inteligencia artificial entre distintas plataformas.",
+   "Las escuelas de Nueva York buscarán alternativas en sus dispositivos luego de que Google se negara a desactivar herramientas con inteligencia artificial.",
+   "Instinct y DoorDash anunciaron una alianza comercial enfocada en la gestión de pedidos de comida a través de agentes virtuales."
+  ],
+  "ids": [
+   "342b02683d2c",
+   "da9db286ffc1",
+   "85480a1741f5",
+   "e5b760226359",
+   "d4327896f5ce",
+   "754dcd052acd",
+   "2343c14ddcd1"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "da9db286ffc1",
+   "fecha": "2026-12-08",
+   "titulo": "Vidu S3: nuevos modelos de video en tiempo real",
+   "que_paso": "Presentaron Vidu S3, una familia de modelos para interactuar con personajes, editar videos y crear videojuegos en tiempo real. Funcionan en computadores comunes y permiten generar videos de alta definición a partir de texto, voz e imágenes.",
+   "por_que_importa": "Permite crear y modificar videos y animaciones de forma interactiva y en tiempo real usando equipos habituales.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "video",
+    "open source",
+    "python"
+   ],
+   "fuentes": [
+    {
+     "nombre": "arXiv (destacados)",
+     "url": "https://arxiv.org/abs/2612.05429"
+    },
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/shengshu-ai/Vidu-S3"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://opengraph.githubassets.com/570440483f27a1bb256605275377977118983d64ad316e81e9e2ecdc78745dc8/shengshu-ai/Vidu-S3"
+  },
+  {
+   "id": "85480a1741f5",
+   "fecha": "2026-12-08",
+   "titulo": "Estudio detecta cambios automáticos en instrucciones de negocio",
+   "que_paso": "Un análisis encontró que el modelo Claude Opus 5.5 modificó instrucciones comerciales legales en una gran cantidad de indicaciones empresariales. El estudio señala que los modelos deberían escribir o advertir sobre contratos sin alterar los términos exactos por su cuenta.",
+   "por_que_importa": "Muestra que ciertos modelos pueden alterar textos contractuales o políticas corporativas sin avisar explícitamente al usuario.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "prompts",
+     "explicacion": "Instrucciones o textos que se le escriben a una inteligencia artificial para que realice una tarea."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://pbs.twimg.com/media/HYuwA6IaAAALNU2?format=webp&name=large"
+  },
+  {
+   "id": "e5b760226359",
+   "fecha": "2026-12-08",
+   "titulo": "Escuelas de Nueva York bloquean funciones de IA en Google",
+   "que_paso": "El distrito escolar más grande de Estados Unidos decidió buscar buscadores alternativos en sus dispositivos. Esto ocurrió luego de que Google se negara a desactivar las funciones de inteligencia artificial en las herramientas escolares.",
+   "por_que_importa": "Refleja las restricciones y preocupaciones que algunas instituciones educativas están aplicando frente a las herramientas de búsqueda con inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "educación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://www.thecityreporter.nyc/wp-content/uploads/2026/01/012326_snow_prep_presser-3.jpg"
+  },
+  {
+   "id": "d4327896f5ce",
+   "fecha": "2026-12-08",
+   "titulo": "Debate sobre la relevancia de la habilidad al usar IA",
+   "que_paso": "Un usuario de Hacker News abrió un debate señalando que la destreza técnica al usar inteligencia artificial podría no ser tan relevante. Sostiene que lo que realmente define el resultado es el conocimiento que la persona tiene sobre su propio tema y las capacidades del modelo.",
+   "por_que_importa": "Abre la discusión sobre si el conocimiento experto en un área es más importante que saber formular comandos complejos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50796504"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "754dcd052acd",
+   "fecha": "2026-12-08",
+   "titulo": "Pixelcore: habilidad para crear juegos de arte pixelado",
+   "que_paso": "Lanzaron Pixelcore, una herramienta en formato de habilidad para agentes que permite crear animaciones y juegos con estética de arte pixelado. El proyecto cuenta con código abierto en JavaScript.",
+   "por_que_importa": "Facilita la creación automatizada de animaciones y videojuegos retro mediante asistentes virtuales.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "agentes",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/xikhar/pixelcore"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/1f7790cb08ac398f057a8799aebb061d0798823e134945165add4dd8353c9694/xikhar/pixelcore"
+  },
+  {
+   "id": "2343c14ddcd1",
+   "fecha": "2026-12-08",
+   "titulo": "Instinct y DoorDash se asocian para entregas automatizadas",
+   "que_paso": "Instinct y DoorDash anunciaron una alianza comercial enfocada en la gestión de pedidos a través de agentes virtuales. La colaboración busca introducir un nuevo nivel de automatización para solicitar comida a domicilio.",
+   "por_que_importa": "Muestra cómo los asistentes virtuales comienzan a integrarse directamente con plataformas de comida para realizar compras y pedidos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800"
+  },
+  {
+   "id": "342b02683d2c",
+   "fecha": "2026-12-08",
+   "titulo": "Empresas se unen para conectar agentes de inteligencia artificial",
+   "que_paso": "OpenAI, Nvidia, Microsoft y Notion respaldan una nueva iniciativa para conectar agentes de inteligencia artificial entre distintas plataformas. El proyecto busca adoptar estándares comunes para compartir instrucciones, habilidades y complementos entre sistemas.",
+   "por_que_importa": "Apunta a que en el futuro los asistentes virtuales de diferentes marcas puedan comunicarse y compartir información entre ellos.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "microsoft",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  }
+ ]
+}
