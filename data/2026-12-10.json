@@ -1,0 +1,172 @@
+{
+ "fecha": "2026-12-10",
+ "actualizado": "2026-12-10T15:42:34-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Google lanzó nuevos sistemas de transcripción de voz más precisos y expandió su plataforma Playground para crear juegos sin código a más países.",
+   "OpenAI publicó una investigación que calcula la electricidad, el agua y las emisiones necesarias para responder consultas diarias en ChatGPT.",
+   "Anthropic estrenó Explore, una tienda de artefactos en Claude para que los equipos encuentren y reutilicen creaciones de sus compañeros."
+  ],
+  "ids": [
+   "7f620094f3e0",
+   "31333bd81bd6",
+   "e76431827bf2",
+   "2ec9060bd953",
+   "a89af57cf2dd",
+   "42d3eac7fee0",
+   "bc75fa071059",
+   "ca703b2957d0",
+   "14fd495f21ac",
+   "ea9365aaf40a"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "7f620094f3e0",
+   "fecha": "2026-12-10",
+   "titulo": "Anthropic lanza Explore, una tienda de artefactos para equipos de trabajo",
+   "que_paso": "Anthropic estrenó Explore, una página en versión beta en la web y computadores. Permite que los equipos encuentren y usen creaciones que comparten sus compañeros. También incluye un espacio público con nuevas ideas.",
+   "por_que_importa": "Permite descubrir y reutilizar lo que otras personas de tu equipo ya crearon en Claude.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "versión beta",
+     "explicacion": "Una etapa de prueba donde un servicio está disponible para algunos usuarios antes de su lanzamiento definitivo."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "herramientas",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/explore-artifacts"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og"
+  },
+  {
+   "id": "31333bd81bd6",
+   "fecha": "2026-12-10",
+   "titulo": "Nvidia publica nuevas advertencias sobre su negocio en documentos oficiales",
+   "que_paso": "Nvidia incluyó varios avisos sobre los problemas que enfrenta en su informe financiero oficial. Las advertencias cubren temas como las normas de exportación, las ventas en China y dificultades en la nube.",
+   "por_que_importa": "Muestra los desafíos y riesgos actuales que enfrenta el principal fabricante de chips para inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "nvidia",
+    "chips",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+  },
+  {
+   "id": "2ec9060bd953",
+   "fecha": "2026-12-10",
+   "titulo": "Google lanza nuevos sistemas de transcripción de voz con mayor precisión",
+   "que_paso": "Google presentó Gemini Transcribe 1 y Live 1. Ofrecen transmisiones más precisas para agentes de voz, transcripciones por lotes de hasta ocho horas y reconocimiento de mil términos específicos.",
+   "por_que_importa": "Mejora la calidad y duración al transcribir audios y usar asistentes de voz.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "voz",
+    "gemini"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
+  },
+  {
+   "id": "a89af57cf2dd",
+   "fecha": "2026-12-10",
+   "titulo": "Google actualiza su herramienta para detectar contenido creado con inteligencia artificial",
+   "que_paso": "Google actualizó el detector SynthID para revisar las credenciales de contenido C2PA. Además, lanzó una nueva interfaz de programación llamada Verify AI API.",
+   "por_que_importa": "Facilita verificar si una imagen o contenido fue generado por inteligencia artificial.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "interfaz de programación (API)",
+     "explicacion": "Un sistema que permite que distintas aplicaciones se comuniquen entre sí."
+    }
+   ],
+   "etiquetas": [
+    "google",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png"
+  },
+  {
+   "id": "42d3eac7fee0",
+   "fecha": "2026-12-10",
+   "titulo": "Google Playground se expande a más de treinta países y cuarenta idiomas",
+   "que_paso": "La plataforma Google Playground amplió su disponibilidad global a nuevos mercados e idiomas. Permite crear y compartir juegos directamente en el navegador web sin necesidad de escribir código.",
+   "por_que_importa": "Permite crear juegos sencillos mediante instrucciones sin saber programación.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "programación",
+    "español"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-1440x810.png"
+  },
+  {
+   "id": "bc75fa071059",
+   "fecha": "2026-12-10",
+   "titulo": "Search Live de Google ahora entrega respuestas visuales en llamadas de voz",
+   "que_paso": "Search Live incorporó la capacidad de mostrar respuestas visuales mientras mantienes una conversación de voz. La función busca acompañar y complementar las charlas habladas.",
+   "por_que_importa": "Permite recibir información en pantalla mientras conversas por voz con el buscador.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "voz",
+    "imagen"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png"
+  }
+ ]
+}
