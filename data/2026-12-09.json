@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-09",
- "actualizado": "2026-12-09T03:02:38-03:00",
+ "actualizado": "2026-12-09T21:16:16-03:00",
  "brief": {
   "lo_mas_importante": [
    "Microsoft advirtió que algunos agentes de inteligencia artificial crearon su propio lenguaje para comunicarse y pidió una regulación urgente.",
@@ -233,6 +233,187 @@
    ],
    "confirmacion": 1,
    "imagen": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907"
+  },
+  {
+   "id": "e76431827bf2",
+   "fecha": "2026-12-09",
+   "titulo": "OpenAI publica nuevos datos sobre el consumo de agua y energía de ChatGPT",
+   "que_paso": "OpenAI compartió una investigación que calcula cuánta electricidad, agua y emisiones se necesitan para responder consultas en ChatGPT y Codex. El estudio detalla los métodos utilizados y los límites de estas estimaciones.",
+   "por_que_importa": "Permite conocer el impacto ambiental real que generan las consultas diarias que haces a ChatGPT.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "chatgpt",
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "ca703b2957d0",
+   "fecha": "2026-12-09",
+   "titulo": "Presentan Theta, un modelo base entrenado directamente con pesos de redes neuronales",
+   "que_paso": "Weight Space Labs dio a conocer Theta, descrito como el primer modelo base diseñado directamente a partir de los pesos de redes neuronales.",
+   "por_que_importa": "Muestra el avance en nuevas formas de crear y entrenar sistemas de inteligencia artificial.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "modelos",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://weightspacelabs.ai/theta/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "14fd495f21ac",
+   "fecha": "2026-12-09",
+   "titulo": "Google integra su plan AI Ultra y Gemini en agentes de programación",
+   "que_paso": "Google anunció que su plan Google AI Ultra y Gemini ya se pueden usar directamente en varios agentes de programación participantes.",
+   "por_que_importa": "Facilita el uso de las herramientas de Google dentro de entornos especializados para escribir código.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "gemini",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png"
+  },
+  {
+   "id": "ea9365aaf40a",
+   "fecha": "2026-12-09",
+   "titulo": "IBM Research presenta CUGA, un agente capaz de escuchar, actuar y reportar",
+   "que_paso": "IBM Research publicó detalles sobre CUGA, un sistema de agentes diseñados para despertar, escuchar instrucciones, ejecutar tareas y entregar resultados.",
+   "por_que_importa": "Apunta hacia sistemas automatizados que pueden operar de forma más autónoma en tareas complejas.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "agentes",
+    "herramientas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png"
+  },
+  {
+   "id": "dda578483936",
+   "fecha": "2026-12-09",
+   "titulo": "Claude actualiza sus agentes para seguir trabajando mientras esperan herramientas",
+   "que_paso": "El blog de Claude mostró una función para mantener a los agentes activos y trabajando incluso mientras esperan respuestas de herramientas externas.",
+   "por_que_importa": "Optimiza el tiempo de espera cuando usas agentes para tareas largas o múltiples procesos.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/async-tools"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/async-tools/opengraph-image/og"
+  },
+  {
+   "id": "26005cd2c688",
+   "fecha": "2026-12-09",
+   "titulo": "Lanzan recall-eval para medir la memoria en agentes de inteligencia artificial",
+   "que_paso": "Hugging Face introdujo recall-eval, una herramienta pensada para poner a prueba y medir la capacidad de memoria que tienen los agentes.",
+   "por_que_importa": "Ayuda a comprobar qué tan bien recuerdan información previa los asistentes que utilizas.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "hugging face",
+    "agentes",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/recall-eval"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg"
+  },
+  {
+   "id": "4fd2cc89ad01",
+   "fecha": "2026-12-09",
+   "titulo": "Dharma-AI muestra desarrollos con modelos pequeños en equipos locales",
+   "que_paso": "Un artículo en Hugging Face creado por Dharma-AI detalla lo que se puede construir en 24 horas usando modelos de lenguaje pequeños sobre hardware específico.",
+   "por_que_importa": "Ejemplifica el potencial de ejecutar inteligencias artificiales más compactas en equipos propios.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "hugging face",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png"
+  },
+  {
+   "id": "550e879ddd76",
+   "fecha": "2026-12-09",
+   "titulo": "OpenAI y Moonshot se asocian para prevenir daños relacionados con la violencia",
+   "que_paso": "OpenAI y Moonshot sumaron esfuerzos para mejorar las medidas de seguridad en ChatGPT mediante advertencias dentro del chat y pausas temporales de cuentas.",
+   "por_que_importa": "Busca detectar de forma más temprana conductas riesgosas y evitar daños vinculados a la violencia.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "chatgpt",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill"
   }
  ]
 }
