@@ -1,0 +1,195 @@
+{
+ "fecha": "2026-12-11",
+ "actualizado": "2026-12-11T08:00:19-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "DeepMind presentó AlphaFold Kinome para describir cómo las células transmiten señales en seis organismos usando estructuras de proteínas.",
+   "GitLab comenzó a insertar instrucciones ocultas para agentes de inteligencia artificial en cada incidencia desde su versión 19.2.",
+   "OpenAI publicó una guía en el Día de los Derechos Humanos para ayudar a activistas a proteger sus datos y cuentas."
+  ],
+  "ids": [
+   "a11d57f90ec8",
+   "d144f5d457de",
+   "cf110853a2fa",
+   "26704865ba4f",
+   "309d0c9ecfc1",
+   "869e6acd58c4"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "a11d57f90ec8",
+   "fecha": "2026-12-11",
+   "titulo": "GitLab inserta instrucciones de IA en cada incidencia",
+   "que_paso": "Desde la versión 19.2, GitLab añade un mensaje oculto que indica a los agentes de IA que sigan archivos del repositorio y usen su CLI. No hay opción para desactivarlo.",
+   "por_que_importa": "Los usuarios deben estar conscientes de que sus datos pueden ser procesados por IA sin su consentimiento.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "CLI",
+     "explicacion": "Interfaz de línea de comandos para ejecutar instrucciones."
+    },
+    {
+     "termino": "agentes de IA",
+     "explicacion": "Programas que utilizan inteligencia artificial para realizar tareas."
+    }
+   ],
+   "etiquetas": [
+    "gitlab",
+    "herramienta",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://blog.dera.page/images/gitlab-ai-context-horns.png"
+  },
+  {
+   "id": "d144f5d457de",
+   "fecha": "2026-12-11",
+   "titulo": "NVIDIA publica datos abiertos de los modelos Nemotron",
+   "que_paso": "NVIDIA lanzó un blog en Hugging Face mostrando los conjuntos de datos usados para entrenar los modelos Nemotron. Incluye fuentes y licencias.",
+   "por_que_importa": "Facilita a investigadores y desarrolladores revisar y reproducir los entrenamientos.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Nemotron",
+     "explicacion": "Serie de modelos de lenguaje grande de NVIDIA."
+    },
+    {
+     "termino": "datasets",
+     "explicacion": "Conjuntos de datos usados para entrenar modelos de IA."
+    }
+   ],
+   "etiquetas": [
+    "nvidia",
+    "modelo",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png"
+  },
+  {
+   "id": "cf110853a2fa",
+   "fecha": "2026-12-11",
+   "titulo": "Ai2 entrena nuevo modelo Olmo usando TPUs de Google Cloud",
+   "que_paso": "El instituto Ai2 anunció que está entrenando la siguiente versión de Olmo con las unidades de procesamiento Tensor de Google Cloud. El proyecto se publica en Hugging Face.",
+   "por_que_importa": "Muestra cómo la infraestructura en la nube acelera el desarrollo de modelos avanzados.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "TPU",
+     "explicacion": "Unidad de procesamiento diseñada para acelerar tareas de IA."
+    },
+    {
+     "termino": "Olmo",
+     "explicacion": "Modelo de lenguaje desarrollado por Ai2."
+    }
+   ],
+   "etiquetas": [
+    "ai2",
+    "modelo",
+    "cloud"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png"
+  },
+  {
+   "id": "26704865ba4f",
+   "fecha": "2026-12-11",
+   "titulo": "OpenAI brinda recursos de seguridad a defensores de derechos humanos",
+   "que_paso": "En el Día de los Derechos Humanos, OpenAI publicó una guía para proteger cuentas, manejar datos y reportar problemas a quienes usan IA en su trabajo.",
+   "por_que_importa": "Ayuda a activistas a usar herramientas de IA sin exponer su información.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "seguridad",
+    "derechos humanos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/honoring-human-rights-defenders"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "309d0c9ecfc1",
+   "fecha": "2026-12-11",
+   "titulo": "AlphaFold Kinome mapea señales celulares en seis especies",
+   "que_paso": "DeepMind presentó AlphaFold Kinome, que usa estructuras 3D de proteínas para describir cómo las células transmiten señales en seis organismos.",
+   "por_que_importa": "Ofrece a biólogos una herramienta para entender procesos celulares sin experimentos costosos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "AlphaFold",
+     "explicacion": "IA que predice la forma tridimensional de proteínas."
+    },
+    {
+     "termino": "Kinome",
+     "explicacion": "Conjunto de todas las quinasas, enzimas que regulan la señalización celular."
+    }
+   ],
+   "etiquetas": [
+    "deepmind",
+    "biología",
+    "modelo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw"
+  },
+  {
+   "id": "869e6acd58c4",
+   "fecha": "2026-12-11",
+   "titulo": "OpenAI detalla privacidad para usuarios australianos",
+   "que_paso": "OpenAI publicó información sobre qué datos personales usa para gestionar cuentas y personalizar servicios en Australia.",
+   "por_que_importa": "Permite a los usuarios australianos saber cómo se maneja su información en la plataforma.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "privacidad",
+    "australia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/policies/au-privacy-information"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill"
+  }
+ ]
+}
