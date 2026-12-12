@@ -1,0 +1,192 @@
+{
+ "fecha": "2026-12-12",
+ "actualizado": "2026-12-12T04:47:13-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "OpenAI lanzó GPT-6.3 Astra, un nuevo modelo principal que procesa audio y video de forma directa con un rendimiento superior y menor costo.",
+   "Google DeepMind presentó herramientas para ayudar a los operadores de redes a reducir la congestión eléctrica en milisegundos usando inteligencia artificial.",
+   "Mozilla usó un modelo de OpenAI para probar el navegador Firefox durante tres semanas y logró detectar 146 errores de software."
+  ],
+  "ids": [
+   "a0beaac744c1",
+   "53dcdd769bcd",
+   "66d8794ac0dd",
+   "dd771960aa9c",
+   "34d40a7d42d2",
+   "e9e709dd7903",
+   "d44f0834d8ab"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "a0beaac744c1",
+   "fecha": "2026-12-12",
+   "titulo": "OpenAI lanza GPT-6.3 Astra con procesamiento nativo de video y audio",
+   "que_paso": "OpenAI presentó su nuevo modelo principal, GPT-6.3 Astra. Ahora procesa audio y video de forma directa sin transformarlos primero en imágenes o textos.",
+   "por_que_importa": "Ofrece un rendimiento superior a menor costo en comparación con otros modelos del mercado.",
+   "seccion": "modelos",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "video",
+    "voz"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
+    {
+     "nombre": "Hacker News",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    }
+   ],
+   "confirmacion": 4,
+   "imagen": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
+  },
+  {
+   "id": "66d8794ac0dd",
+   "fecha": "2026-12-12",
+   "titulo": "OpenFace ofrece un archivo permanente para modelos de código abierto",
+   "que_paso": "Se lanzó OpenFace, un sistema resistente a la censura para guardar modelos y datos de código abierto usando tecnologías como BitTorrent. Facilita respaldos seguros y rápidos.",
+   "por_que_importa": "Permite acceder y respaldar modelos abiertos de forma descentralizada.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "open source",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://openface.co/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://openface.co/og-card.png?v=3"
+  },
+  {
+   "id": "53dcdd769bcd",
+   "fecha": "2026-12-12",
+   "titulo": "Anthropic publica actualizaciones sobre riesgos de desalineación e investigación",
+   "que_paso": "Anthropic actualizó su informe de riesgos de agosto. Se enfoca en los peligros relacionados con la falta de alineación y el desarrollo automatizado de IA.",
+   "por_que_importa": "Muestra las precauciones que una empresa líder toma frente al avance de sus propios sistemas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Anthropic",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"
+  },
+  {
+   "id": "dd771960aa9c",
+   "fecha": "2026-12-12",
+   "titulo": "Google DeepMind presenta herramientas para aliviar la congestión eléctrica",
+   "que_paso": "Google DeepMind lanzó CANOS-PST y CANOS-Switch. Estas herramientas ayudan a los operadores de redes a reducir la congestión eléctrica en milisegundos.",
+   "por_que_importa": "Aplica inteligencia artificial para mejorar la gestión y estabilidad de las redes de energía.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google deepmind",
+    "ciencia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw"
+  },
+  {
+   "id": "34d40a7d42d2",
+   "fecha": "2026-12-12",
+   "titulo": "Herramienta permite instalar una inteligencia artificial sin censura en tu equipo",
+   "que_paso": "Un proyecto en GitHub llamado all-uncensored-ai permite instalar un modelo sin censura en computadores o teléfonos con un solo comando. Funciona de forma gratuita y sin conexión.",
+   "por_que_importa": "Facilita el uso local y privado de modelos de lenguaje directamente en dispositivos personales.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "open source",
+    "gratis",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/51bodila/all-uncensored-ai"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/9e6c2fd80004bcadb3d50d4bdebbd17ec8e6a9636e6cbb515b458bff585eb50e/51bodila/all-uncensored-ai"
+  },
+  {
+   "id": "e9e709dd7903",
+   "fecha": "2026-12-12",
+   "titulo": "Mozilla encuentra 146 errores en Firefox usando un modelo de OpenAI",
+   "que_paso": "Mozilla usó el modelo GPT-6 Cyber durante tres semanas para probar Firefox. Lograron detectar 146 errores que luego sus ingenieros revisaron.",
+   "por_que_importa": "Ejemplifica cómo las empresas usan modelos avanzados para mejorar la seguridad y calidad de su software.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "programación",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "d44f0834d8ab",
+   "fecha": "2026-12-12",
+   "titulo": "Anthropic comparte consejos de ciberseguridad frente a ataques con inteligencia artificial",
+   "que_paso": "El responsable de ciberseguridad de Anthropic publicó recomendaciones para que los equipos de defensa se preparen contra ataques asistidos por inteligencia artificial.",
+   "por_que_importa": "Entrega pautas profesionales para proteger sistemas ante las nuevas amenazas tecnológicas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://assets.claude.com/82dd60222408c011206142a9cde8015608e4407e.png?w=2400&h=1260&fit=crop"
+  }
+ ]
+}
