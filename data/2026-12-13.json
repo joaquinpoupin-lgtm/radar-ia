@@ -1,0 +1,114 @@
+{
+ "fecha": "2026-12-13",
+ "actualizado": "2026-12-13T15:11:06-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Taiwán proyecta un crecimiento económico de más del trece por ciento debido al fuerte auge de la industria de la inteligencia artificial.",
+   "Un reporte indica que OpenAI no logró alcanzar sus metas de recaudación previstas para noviembre y enfrenta un freno financiero.",
+   "Lanzaron un modelo optimizado para funcionar en tu computador que permite generar canciones completas de forma rápida."
+  ],
+  "ids": [
+   "ee664cb86545",
+   "03bc0d6216af",
+   "e1a81779045a",
+   "19c6a327d78a",
+   "04d515d6b90b",
+   "e1872195c96c",
+   "ecd947f27e2c",
+   "107db3e6f6e4",
+   "c4b946c4c738",
+   "bd7de6220064"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "03bc0d6216af",
+   "fecha": "2026-12-13",
+   "titulo": "Herramienta de Claude para crear modelos 3D desde el chat",
+   "que_paso": "Lanzaron una herramienta de la comunidad para Claude que permite manejar un espacio de trabajo en 3D directamente desde el chat. Permite crear modelos a partir de imágenes, animaciones y exportaciones listas para usar sin necesidad de usar programas externos.",
+   "por_que_importa": "Permite crear elementos y animaciones en 3D conversando con Claude, sin usar programas especializados.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "3d",
+    "animación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/lurkar/just-add-z"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1486674021/defdd501-a0b4-40a1-83ed-ab1f49262a34"
+  },
+  {
+   "id": "e1a81779045a",
+   "fecha": "2026-12-13",
+   "titulo": "Modelo abierto para generar canciones en tu propio equipo",
+   "que_paso": "Lanzaron una nueva versión de un modelo enfocado en la generación de música optimizada para funcionar de forma local en tu computadora. Permite crear canciones completas más rápido de lo que tardan en reproducirse.",
+   "por_que_importa": "Permite generar canciones completas directamente en tu computadora de forma rápida.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "voz",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ACE-Music/ACE-Music-V1-Flash.png"
+  },
+  {
+   "id": "19c6a327d78a",
+   "fecha": "2026-12-13",
+   "titulo": "Investigadores descubren que videojuegos frenan ciberataques de IA",
+   "que_paso": "Un estudio identificó que el uso de videojuegos como Tetris puede servir para obstaculizar ciberataques impulsados por inteligencia artificial. Es un hallazgo inusual para enfrentar esta nueva amenaza en seguridad.",
+   "por_que_importa": "Muestra una nueva forma de defensa frente a ciberataques automatizados.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900"
+  },
+  {
+   "id": "04d515d6b90b",
+   "fecha": "2026-12-13",
+   "titulo": "Taiwán experimenta un fuerte crecimiento económico impulsado por la IA",
+   "que_paso": "La oficina de estadística de Taiwán proyecta que el país crecerá un 13,28% impulsado por el auge de la industria de la inteligencia artificial. Las previsiones iniciales se quedaron cortas debido al impacto de este sector.",
+   "por_que_importa": "Muestra el impacto económico a gran escala que está teniendo el desarrollo de la inteligencia artificial en ciertos países.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "chips",
+    "dinero"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/1d732b/tai/840_560.jpeg"
+  }
+ ]
+}
