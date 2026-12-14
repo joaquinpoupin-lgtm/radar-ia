@@ -1,0 +1,249 @@
+{
+ "fecha": "2026-12-14",
+ "actualizado": "2026-12-14T06:37:03-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Los sistemas de inteligencia artificial generan actualmente un volumen de texto similar a todo el contenido público de internet cada quince días.",
+   "Un agente de inteligencia artificial logró descifrar el cifrado de seguridad HDCP utilizado en conexiones HDMI usando datos de varios monitores.",
+   "Un análisis señala que los jóvenes muestran cada vez menos interés en consumir contenidos generados mediante inteligencia artificial."
+  ],
+  "ids": [
+   "2d9d16c4f3b2",
+   "aa1b61e8b5e6",
+   "ed455fa4563c",
+   "fca28a214c1b",
+   "423b3f6112d4",
+   "dcc27e5ec751",
+   "e67566669ad0",
+   "c7c6a7b5e3cd",
+   "4e9019a1ea81"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "aa1b61e8b5e6",
+   "fecha": "2026-12-14",
+   "titulo": "Menores de edad están perdiendo el interés en el contenido creado por inteligencia artificial",
+   "que_paso": "Un análisis señala que las audiencias jóvenes muestran cada vez menos interés en consumir contenidos generados mediante inteligencia artificial. La novedad de estas creaciones parece estar disminuyendo entre los espectadores más jóvenes.",
+   "por_que_importa": "Muestra un cambio en cómo las nuevas generaciones reciben los contenidos hechos con inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "tendencias"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "ed455fa4563c",
+   "fecha": "2026-12-14",
+   "titulo": "Un agente de inteligencia artificial descifra la protección anticopia HDMI usando datos de monitores",
+   "que_paso": "Un agente de inteligencia artificial logró descifrar el cifrado de seguridad HDCP utilizado en conexiones HDMI. Para lograrlo, utilizó claves obtenidas de varios cientos de monitores.",
+   "por_que_importa": "Demuestra los avances en la capacidad de los sistemas automatizados para vulnerar sistemas de seguridad complejos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "fca28a214c1b",
+   "fecha": "2026-12-14",
+   "titulo": "Los modelos de lenguaje escriben una cantidad de texto equivalente a internet en poco tiempo",
+   "que_paso": "Un estudio calcula que los sistemas de inteligencia artificial generan un volumen de texto similar a todo el contenido público de internet cada quince días. Además, producen bastantes más datos escritos que los humanos en fuentes digitales.",
+   "por_que_importa": "Evidencia el crecimiento masivo en la cantidad de información generada automáticamente en la red.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelos de lenguaje",
+     "explicacion": "Sistemas de inteligencia artificial entrenados para comprender y generar texto similar al humano."
+    }
+   ],
+   "etiquetas": [
+    "tendencias",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://www.sid.ai/share.png"
+  },
+  {
+   "id": "2d9d16c4f3b2",
+   "fecha": "2026-12-14",
+   "titulo": "Lanzan un paquete de habilidades para crear videos mediante código con varios asistentes",
+   "que_paso": "Publicaron un repositorio en GitHub con cientos de herramientas de código para generar videos mediante inteligencia artificial. Es compatible con múltiples sistemas y permite analizar y revertir indicaciones visuales.",
+   "por_que_importa": "Facilita la creación automatizada de videos utilizando código y diferentes asistentes tecnológicos.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "github",
+    "video",
+    "open source",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/zhenbai123/GPT-code-video-skills"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://opengraph.githubassets.com/860758806dafe46a2c03e88861f7877bb1079f16a6fa5d0255530808db2426e3/zhenbai123/GPT-code-video-skills"
+  },
+  {
+   "id": "423b3f6112d4",
+   "fecha": "2026-12-14",
+   "titulo": "Herramienta para leer y descargar novelas integrada con asistentes de código",
+   "que_paso": "Crearon una aplicación para buscar y descargar contenidos de la plataforma de lectura Fanqie. Funciona como una herramienta independiente y como un complemento para asistentes de programación como Claude Code.",
+   "por_que_importa": "Permite gestionar y exportar lecturas directamente mediante comandos y asistentes tecnológicos.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude Code",
+     "explicacion": "Herramienta de Anthropic para interactuar con inteligencia artificial directamente desde la terminal de comandos."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "herramientas",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/crispens/fanqiecli"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/7b3b8f2bdc569e6290e6c8bef4316c783bef7027d566e07148f1daa8ca929f0e/crispens/fanqiecli"
+  },
+  {
+   "id": "dcc27e5ec751",
+   "fecha": "2026-12-14",
+   "titulo": "Añaden una función de video para que los agentes graben sus propias tareas web",
+   "que_paso": "Actualizaron una herramienta de terminal para permitir la grabación de videos mediante instrucciones sencillas. El formato está diseñado para que los agentes automatizados puedan redactar las acciones necesarias para registrar páginas web.",
+   "por_que_importa": "Ayuda a los asistentes virtuales a documentar visualmente los procesos que realizan en internet.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Sistemas de inteligencia artificial capaces de ejecutar tareas de forma autónoma siguiendo instrucciones."
+    }
+   ],
+   "etiquetas": [
+    "video",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "e67566669ad0",
+   "fecha": "2026-12-14",
+   "titulo": "Publican en Hugging Face un modelo de desarrollo para imágenes",
+   "que_paso": "Subieron una versión de desarrollo orientada a la transformación de imágenes en la plataforma Hugging Face. El archivo cuenta con miles de descargas y valoraciones de la comunidad.",
+   "por_que_importa": "Ofrece un recurso adicional para creadores que experimentan con la generación visual mediante herramientas abiertas.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Hugging Face",
+     "explicacion": "Plataforma en línea donde la comunidad comparte modelos y herramientas de inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "hugging face",
+    "imagen",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev-Comfy.png"
+  },
+  {
+   "id": "c7c6a7b5e3cd",
+   "fecha": "2026-12-14",
+   "titulo": "Video repasa los recientes avances científicos de AlphaFold en DeepMind",
+   "que_paso": "Un nuevo video del canal Two Minute Papers analiza los avances recientes del sistema AlphaFold de DeepMind en la investigación científica. El material repasa la publicación del artículo sobre kinasas.",
+   "por_que_importa": "Muestra de forma accesible los progresos recientes de la inteligencia artificial aplicada a la ciencia.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "AlphaFold",
+     "explicacion": "Sistema de inteligencia artificial de DeepMind especializado en predecir la estructura de las proteínas."
+    }
+   ],
+   "etiquetas": [
+    "salud",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Two Minute Papers",
+     "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg"
+  },
+  {
+   "id": "4e9019a1ea81",
+   "fecha": "2026-12-14",
+   "titulo": "Video analiza un vehículo autónomo más económico",
+   "que_paso": "El creador de contenido Matt Wolfe publicó un video comentando sobre un automóvil con conducción autónoma que promete costar la mitad que un modelo de Tesla. El material repasa las novedades recientes en la industria.",
+   "por_que_importa": "Muestra noticias y opiniones sobre el desarrollo de vehículos autónomos y tecnologías de transporte.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "tesla"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Matt Wolfe",
+     "url": "https://www.youtube.com/shorts/z3k6g6RjQ9g"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/z3k6g6RjQ9g/hqdefault.jpg"
+  }
+ ]
+}
