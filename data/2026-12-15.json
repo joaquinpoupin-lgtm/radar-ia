@@ -1,0 +1,167 @@
+{
+ "fecha": "2026-12-15",
+ "actualizado": "2026-12-15T09:07:49-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "OpenAI estrenó GPT-6.3 Astra, un modelo enfocado en la creación de animaciones en 2D y 3D.",
+   "Google anunció un nuevo agente de Gemini diseñado para entregar resúmenes matutinos y delegar tareas cotidianas.",
+   "Anthropic añadió a la versión empresarial de Claude una función que dirige cada tarea al modelo más adecuado de forma automática."
+  ],
+  "ids": [
+   "ee9a46c1cdca",
+   "6dd2adaed787",
+   "7887a50cfe26",
+   "b0864f3f4110",
+   "e71d04b4347b",
+   "596894ac2d3e"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "6dd2adaed787",
+   "fecha": "2026-12-15",
+   "titulo": "Lanzan DeepSeek-V4.1-Flash-1214 con mejoras en rendimiento",
+   "que_paso": "Lanzaron DeepSeek-V4.1-Flash-1214, un modelo que procesa imágenes y texto. Mejora las limitaciones de versiones anteriores y ofrece resultados similares a otros modelos de código abierto más grandes.",
+   "por_que_importa": "Es una nueva opción abierta para quienes buscan procesar imágenes y texto con un modelo eficiente.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "código abierto",
+     "explicacion": "Software o modelos de IA cuyos archivos y diseño son públicos para que cualquiera pueda descargarlos y usarlos libremente."
+    }
+   ],
+   "etiquetas": [
+    "deepseek",
+    "imagen",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+     "nombre": "Hacker News",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png"
+  },
+  {
+   "id": "ee9a46c1cdca",
+   "fecha": "2026-12-15",
+   "titulo": "OpenAI lanza GPT-6.3 Astra enfocado en video y 3D",
+   "que_paso": "OpenAI estrenó GPT-6.3 Astra, un modelo que destaca por su capacidad para crear animaciones en 2D y 3D. Usuarios en redes ya comenzaron a probarlo generando videos y diseños complejos.",
+   "por_que_importa": "Amplía las opciones disponibles para generar contenido visual y animaciones usando ChatGPT.",
+   "seccion": "modelos",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "chatgpt",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": null
+  },
+  {
+   "id": "7887a50cfe26",
+   "fecha": "2026-12-15",
+   "titulo": "Gemini presenta un nuevo agente personal y proactivo",
+   "que_paso": "Google anunció un nuevo agente de Gemini diseñado para ser personal y proactivo. Permite recibir resúmenes matutinos y delegar tareas cotidianas.",
+   "por_que_importa": "Ofrece nuevas formas de automatizar tareas diarias y organizar la información con la ayuda de Google.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agente",
+     "explicacion": "Una inteligencia artificial capaz de ejecutar tareas y tomar decisiones por su cuenta para cumplir un objetivo."
+    }
+   ],
+   "etiquetas": [
+    "gemini",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://gemini.google/overview/agent/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj"
+  },
+  {
+   "id": "b0864f3f4110",
+   "fecha": "2026-12-15",
+   "titulo": "Debate en Hacker News sobre la ansiedad ante el avance de la IA",
+   "que_paso": "Un usuario abrió un debate en Hacker News sobre el agotamiento mental que genera el ritmo de la IA. La discusión gira en torno a cuánto hay de exageración comercial y cuánto de riesgo real para el empleo.",
+   "por_que_importa": "Refleja las dudas y la fatiga que muchos profesionales sienten ante la velocidad de los cambios tecnológicos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50890747"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "e71d04b4347b",
+   "fecha": "2026-12-15",
+   "titulo": "Anthropic introduce un selector de modelos para Claude Enterprise",
+   "que_paso": "Anthropic añadió un enrutador de modelos para la versión empresarial de Claude. Esta función dirige cada tarea al modelo más adecuado de forma automática.",
+   "por_que_importa": "Optimiza el uso de la plataforma en empresas al equilibrar la complejidad de las tareas con el rendimiento.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "empresa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/auto-model-router"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/auto-model-router/opengraph-image/og"
+  },
+  {
+   "id": "596894ac2d3e",
+   "fecha": "2026-12-15",
+   "titulo": "OpenAI y NORAD lanzan actividades navideñas para rastrear a Santa",
+   "que_paso": "OpenAI colaboró con NORAD en un taller navideño interactivo. Los usuarios pueden diseñar juguetes, vestir elfos o modificar historias clásicas.",
+   "por_que_importa": "Muestra ejemplos lúdicos y de entretenimiento creados con la tecnología de OpenAI.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/norad-tracks-santa-2026"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill"
+  }
+ ]
+}
