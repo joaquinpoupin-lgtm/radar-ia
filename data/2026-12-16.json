@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-16",
- "actualizado": "2026-12-16T04:25:31-03:00",
+ "actualizado": "2026-12-16T16:33:06-03:00",
  "brief": {
   "lo_mas_importante": [
    "Google presentó Gemini 4 junto a Google Antigravity para acelerar investigaciones en física cuántica y biología de proteínas.",
@@ -210,6 +210,166 @@
    ],
    "confirmacion": 1,
    "imagen": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "6d1aade10c4e",
+   "fecha": "2026-12-16",
+   "titulo": "Google lanza Gemini Titanium para ciberdefensa avanzada",
+   "que_paso": "Google presentó Gemini Titanium, un modelo especializado en ciberseguridad. Ofrece un rendimiento avanzado para tareas de defensa informática.",
+   "por_que_importa": "Permite contar con un modelo especializado en ciberseguridad para proteger sistemas.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "gemini",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    }
+   ],
+   "confirmacion": 3,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
+  },
+  {
+   "id": "ec9656834597",
+   "fecha": "2026-12-16",
+   "titulo": "Los modelos de IA actuales fallan en la mayoría de informes médicos de tomografías",
+   "que_paso": "Un análisis muestra que los modelos de inteligencia artificial fallan entre el 81% y el 93% de los informes completos en tomografías de tórax y abdomen. Aunque detectan bien fracturas en rayos X, aún cometen errores clínicos importantes en casos más complejos.",
+   "por_que_importa": "Muestra que la tecnología actual todavía necesita supervisión médica experta en diagnósticos complejos por imágenes.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "salud",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://radaibench.org/og-card.png"
+  },
+  {
+   "id": "73cb4416c8e9",
+   "fecha": "2026-12-16",
+   "titulo": "Anthropic y Arm se unen para ampliar el estándar de hardware de modelos",
+   "que_paso": "Anthropic trabaja junto a Arm y HHMI Janelia para ampliar los dispositivos físicos que los agentes de IA pueden operar. Esto se realiza mediante el uso del estándar de hardware de modelos.",
+   "por_que_importa": "Facilita que los agentes de inteligencia artificial puedan controlar una mayor variedad de dispositivos físicos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Anthropic",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg"
+  },
+  {
+   "id": "bab42aca1526",
+   "fecha": "2026-12-16",
+   "titulo": "Deutsche Telekom usa modelos de OpenAI para traducción en llamadas telefónicas",
+   "que_paso": "Deutsche Telekom implementó modelos de OpenAI y Codex para incorporar traducción en tiempo real dentro de las llamadas telefónicas. Esto busca romper barreras de idioma en la comunicación.",
+   "por_que_importa": "Demuestra cómo se integran las herramientas de traducción por IA directamente en la telefonía.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "voz"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "4c652b419848",
+   "fecha": "2026-12-16",
+   "titulo": "Brex prueba la herramienta Daybreak para acelerar revisiones de seguridad",
+   "que_paso": "La empresa Brex está probando Daybreak en el área de seguridad de aplicaciones. Su equipo de ingeniería evalúa cómo priorizar alertas durante las revisiones iniciales.",
+   "por_que_importa": "Muestra un caso de uso práctico de la inteligencia artificial en la revisión de alertas de seguridad.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "85e47d5fa0c8",
+   "fecha": "2026-12-16",
+   "titulo": "Nuevas prácticas recomendadas para configurar sesiones en Claude Code",
+   "que_paso": "El equipo de desarrollo actualizó las recomendaciones para usar Claude Code. Ahora los ajustes se configuran directamente en el entorno de trabajo para lograr sesiones más seguras y enfocadas.",
+   "por_que_importa": "Ayuda a configurar sesiones de programación más seguras y eficientes al usar esta herramienta.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "programación",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png"
+  },
+  {
+   "id": "0523dece6a19",
+   "fecha": "2026-12-16",
+   "titulo": "Cómo el equipo de Claude Code diferencia los Artifacts temporales de los permanentes",
+   "que_paso": "El equipo detrás de Claude Code comparte criterios para distinguir entre Artifacts de uso breve y herramientas permanentes dentro de un equipo. Esto permite mantener actualizados los recursos que perduran.",
+   "por_que_importa": "Ofrece criterios prácticos para organizar y mantener los contenidos generados al trabajar en equipo.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og"
   }
  ]
 }
