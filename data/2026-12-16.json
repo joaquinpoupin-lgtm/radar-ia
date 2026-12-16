@@ -1,0 +1,215 @@
+{
+ "fecha": "2026-12-16",
+ "actualizado": "2026-12-16T04:25:31-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Google presentó Gemini 4 junto a Google Antigravity para acelerar investigaciones en física cuántica y biología de proteínas.",
+   "Google lanzó una versión de prueba de su agente en Google Flow que permite transformar textos en videos complejos.",
+   "NVIDIA y Kumo-Labs presentaron un modelo para mejorar la capacidad de la inteligencia artificial al analizar tablas de datos."
+  ],
+  "ids": [
+   "4a027f04eea3",
+   "e04ac360ed23",
+   "0e2b4dd20cc6",
+   "ee80c8b267d0",
+   "d56d88630d63",
+   "116f61e384ea",
+   "0eed3d618a97",
+   "3234257a61f6"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "e04ac360ed23",
+   "fecha": "2026-12-16",
+   "titulo": "Google lanza Gemini Decision 2 para tareas de decisiones",
+   "que_paso": "Google actualizó su interfaz de programación para decisiones. Ofrece mayor velocidad y mejoras en tareas complejas con múltiples tipos de datos.",
+   "por_que_importa": "Permite procesar información compleja de forma más eficiente al usar herramientas avanzadas de Google.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "interfaz de programación",
+     "explicacion": "Sistema que permite que distintas aplicaciones se comuniquen entre sí."
+    }
+   ],
+   "etiquetas": [
+    "google",
+    "gemini",
+    "multimodal"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
+  },
+  {
+   "id": "4a027f04eea3",
+   "fecha": "2026-12-16",
+   "titulo": "Gemini 4 acelera la investigación científica",
+   "que_paso": "Google presentó Gemini 4 junto a Google Antigravity. Ambas herramientas ayudan a avanzar en investigaciones sobre física cuántica y biología de proteínas.",
+   "por_que_importa": "Facilita simulaciones científicas complejas para acelerar descubrimientos en distintas áreas de la ciencia.",
+   "seccion": "modelos",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "gemini",
+    "ciencia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png"
+  },
+  {
+   "id": "ee80c8b267d0",
+   "fecha": "2026-12-16",
+   "titulo": "Nuevas políticas para código generado por IA en Go",
+   "que_paso": "La comunidad del lenguaje de programación Go estableció expectativas y reglas claras sobre las contribuciones de código hechas con inteligencia artificial.",
+   "por_que_importa": "Define cómo se manejan y aceptan los aportes automáticos de código en proyectos de desarrollo.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "programación",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://go.dev/blog/llm-era"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://go.dev/doc/gopher/runningsquare.jpg"
+  },
+  {
+   "id": "d56d88630d63",
+   "fecha": "2026-12-16",
+   "titulo": "La inteligencia artificial llegará a las humanidades y ciencias sociales",
+   "que_paso": "Un usuario en redes sociales señala que, tras revisar papers científicos falsos, la inteligencia artificial pronto analizará investigaciones en humanidades y ciencias sociales.",
+   "por_que_importa": "Muestra que el análisis automatizado de documentos pronto llegará a campos académicos donde antes casi no se usaba.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "educación",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://twitter.com/paulg/status/2132515722815316160"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://pbs.twimg.com/profile_images/1824002576/pg-railsconf_400x400.jpg"
+  },
+  {
+   "id": "116f61e384ea",
+   "fecha": "2026-12-16",
+   "titulo": "Google Flow estrena un agente creativo experimental",
+   "que_paso": "Google lanzó una versión de prueba de su agente en Google Flow para usuarios de AI Ultra. Permite transformar ideas escritas en videos complejos en un solo espacio.",
+   "por_que_importa": "Permite crear piezas de video directamente desde textos descriptivos en una sola plataforma.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png"
+  },
+  {
+   "id": "0eed3d618a97",
+   "fecha": "2026-12-16",
+   "titulo": "NVIDIA Kumo-Labs lleva predicción tabular a modelos de lenguaje",
+   "que_paso": "NVIDIA y Kumo-Labs presentaron un modelo enfocado en aprendizaje sobre datos tabulares para integrarlo con grandes modelos de lenguaje.",
+   "por_que_importa": "Mejora la capacidad de las inteligencias artificiales para entender y analizar tablas de datos.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "nvidia",
+    "datos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png"
+  },
+  {
+   "id": "0e2b4dd20cc6",
+   "fecha": "2026-12-16",
+   "titulo": "Repositorio ofrece treinta recetas de diseño de sistemas con IA",
+   "que_paso": "Un proyecto en GitHub comparte treinta aplicaciones funcionales y guías de diseño de sistemas de inteligencia artificial orientadas al desarrollo de ingeniería.",
+   "por_que_importa": "Entrega ejemplos prácticos de código y desarrollo de agentes que se pueden revisar en GitHub.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "agentes",
+    "programación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/priyankavergadia/fde-cookbook"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://repository-images.githubusercontent.com/1492304675/181903b7-abdb-4300-a1c8-41455d084beb"
+  },
+  {
+   "id": "3234257a61f6",
+   "fecha": "2026-12-16",
+   "titulo": "OpenAI analiza el costo y el valor del juicio humano",
+   "que_paso": "Investigadores de OpenAI exploran por qué la necesidad de recibir consejos deja espacio para el juicio humano, incluso frente a sistemas de inteligencia artificial muy avanzados.",
+   "por_que_importa": "Reflexiona sobre el rol irreemplazable de la decisión humana a pesar de los avances tecnológicos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/the-judgement-bubble"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill"
+  }
+ ]
+}
