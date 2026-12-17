@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-17",
- "actualizado": "2026-12-17T07:16:07-03:00",
+ "actualizado": "2026-12-17T16:51:56-03:00",
  "brief": {
   "lo_mas_importante": [
    "Google lanzó Titanium, un modelo especializado en ciberseguridad que ayudó a investigadores a descubrir vulnerabilidades ocultas en sistemas críticos.",
@@ -174,6 +174,143 @@
    ],
    "confirmacion": 1,
    "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
+  },
+  {
+   "id": "50a40c75ee0d",
+   "fecha": "2026-12-17",
+   "titulo": "Anthropic lanza un catálogo de biología hecho con Claude y ofrece fondos",
+   "que_paso": "Anthropic usó a Claude para buscar patrones en datos científicos públicos de biología. Publicaron las ideas más prometedoras en un catálogo abierto y ofrecen hasta 100 millones de dólares en fondos para que científicos las investiguen.",
+   "por_que_importa": "Muestra cómo las herramientas de IA pueden ayudar a encontrar nuevas hipótesis científicas en áreas como la biología.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude",
+     "explicacion": "Un asistente de inteligencia artificial creado por la empresa Anthropic."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "biología",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Anthropic",
+     "url": "https://www.anthropic.com/conjectures"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
+  },
+  {
+   "id": "773bfe3304b7",
+   "fecha": "2026-12-17",
+   "titulo": "Suspensión de proyecto en Google Cloud por posible violación de normas",
+   "que_paso": "Un usuario de Hacker News reportó que Google suspendió todo su proyecto en la plataforma Google Cloud debido a una supuesta infracción de las reglas de Gemini.",
+   "por_que_importa": "Refleja los problemas que pueden enfrentar los desarrolladores con las políticas de uso de las herramientas de IA.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Gemini",
+     "explicacion": "La familia de modelos de inteligencia artificial desarrollados por Google."
+    }
+   ],
+   "etiquetas": [
+    "google",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://canarics.com/og-preview.jpg"
+  },
+  {
+   "id": "4f282129605c",
+   "fecha": "2026-12-17",
+   "titulo": "Mistral AI añade los modelos Mistral 5 Flash y Nano a su API",
+   "que_paso": "Mistral AI incorporó dos nuevos modelos a su interfaz de programación. La versión Flash incluye una gran ventana de contexto y acepta entradas de imágenes y uso de herramientas.",
+   "por_que_importa": "Amplía las opciones disponibles para integrar modelos rápidos y multimodales en aplicaciones.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "API",
+     "explicacion": "Un sistema que permite que distintas aplicaciones se comuniquen entre sí."
+    },
+    {
+     "termino": "ventana de contexto",
+     "explicacion": "La cantidad de información que la inteligencia artificial puede recordar y procesar al mismo tiempo."
+    }
+   ],
+   "etiquetas": [
+    "mistral ai",
+    "imagen"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://huggingnews.com/og/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7.png?v=1n4q0s7"
+  },
+  {
+   "id": "224080d5625f",
+   "fecha": "2026-12-17",
+   "titulo": "Google lanza EmbeddingGemma para búsqueda y clasificación biomédica",
+   "que_paso": "Google AI presentó EmbeddingGemma, un desarrollo orientado a la biomedicina. Permite realizar búsquedas y clasificaciones privadas en textos, imágenes y datos de una sola célula.",
+   "por_que_importa": "Facilita el análisis de datos médicos y científicos complejos manteniendo la privacidad de la información.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google ai",
+    "salud",
+    "imagen"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png"
+  },
+  {
+   "id": "7379159793ef",
+   "fecha": "2026-12-17",
+   "titulo": "OpenAI publica reporte sobre el uso de ChatGPT en elecciones",
+   "que_paso": "OpenAI revisó cómo ChatGPT ayudó a los votantes a encontrar información confiable durante las elecciones de 2026. El informe también detalla las medidas tomadas para prevenir el mal uso de la inteligencia artificial.",
+   "por_que_importa": "Muestra el impacto de los chatbots en eventos electorales masivos y las medidas de seguridad aplicadas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "ChatGPT",
+     "explicacion": "El asistente conversacional de inteligencia artificial creado por OpenAI."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "chatgpt",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/global-post-election-report"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill"
   }
  ]
 }
