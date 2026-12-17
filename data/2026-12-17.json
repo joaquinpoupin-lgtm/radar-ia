@@ -1,0 +1,179 @@
+{
+ "fecha": "2026-12-17",
+ "actualizado": "2026-12-17T07:16:07-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Google lanzó Titanium, un modelo especializado en ciberseguridad que ayudó a investigadores a descubrir vulnerabilidades ocultas en sistemas críticos.",
+   "Un usuario de 80 años sin conocimientos de programación usó Claude desde su iPad para desarrollar una plataforma de preguntas.",
+   "El servicio de ciberseguridad de la Unión Europea advirtió que los ciberataques guiados por inteligencia artificial aumentarán en Navidad."
+  ],
+  "ids": [
+   "0e555d8606ec",
+   "6d1aade10c4e",
+   "057414f2b5dc",
+   "07fc61cf5d9f",
+   "eb0a3fbf4a08",
+   "a76c1bfeb248",
+   "189e1a4d9ebd",
+   "21428610be62",
+   "4474ad40f155",
+   "ae32fbd774cb"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "eb0a3fbf4a08",
+   "fecha": "2026-12-17",
+   "titulo": "Un usuario de 80 años creó una plataforma de preguntas usando Claude",
+   "que_paso": "Un usuario sin conocimientos de programación usó Claude desde su iPad para desarrollar wisdomtable.ai. La herramienta permite hacer preguntas y consultar las perspectivas de hasta diez voces históricas o ficticias.",
+   "por_que_importa": "Muestra que cualquier persona puede crear aplicaciones conversacionales complejas usando inteligencia artificial conversacional.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "educación",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://wisdomtable.ai/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://wisdomtable.ai/og-image-v2.png"
+  },
+  {
+   "id": "a76c1bfeb248",
+   "fecha": "2026-12-17",
+   "titulo": "Skill gratuita para Claude Code orientada a crear videos animados",
+   "que_paso": "Lanzaron una skill gratuita para Claude Code que ayuda a crear videos verticales animados con personajes en 2D dentro de entornos tridimensionales. Incluye escenas de ejemplo y herramientas de verificación.",
+   "por_que_importa": "Permite a quienes usan Claude Code automatizar la creación de animaciones verticales.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude Code",
+     "explicacion": "Herramienta de Anthropic para interactuar con Claude desde la línea de comandos al programar."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "video",
+    "gratis",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/WinkLore/cartoon-shorts-kit"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/2c5cb0d68e4d8a6cc5b693b141972067b3b3122f3580df83b616171d845b87f6/WinkLore/cartoon-shorts-kit"
+  },
+  {
+   "id": "189e1a4d9ebd",
+   "fecha": "2026-12-17",
+   "titulo": "La Unión Europea advierte sobre un aumento de ciberataques con IA",
+   "que_paso": "El servicio de ciberseguridad de la Unión Europea advirtió que los ciberataques guiados por inteligencia artificial aumentarán en Navidad. Señalan que los hackers ya usan agentes autónomos para operar durante las vacaciones.",
+   "por_que_importa": "Alerta a las organizaciones sobre la necesidad de mantener vigilancia de seguridad durante los periodos de descanso.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Sistemas de inteligencia artificial que pueden tomar decisiones y realizar tareas de forma autónoma."
+    }
+   ],
+   "etiquetas": [
+    "seguridad",
+    "agentes",
+    "tendencias"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/29a568/alerta-cibernetica-en-edificio-europeo/840_560.jpeg"
+  },
+  {
+   "id": "21428610be62",
+   "fecha": "2026-12-17",
+   "titulo": "Cyera recauda mil millones de dólares y alcanza una valoración altísima",
+   "que_paso": "La startup de ciberseguridad Cyera recaudó mil millones de dólares en financiamiento. Su plataforma ayuda a las empresas a monitorear y aprobar el comportamiento de agentes de inteligencia artificial.",
+   "por_que_importa": "Muestra el crecimiento de las herramientas dedicadas a supervisar la seguridad y el comportamiento de los sistemas autónomos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "startup",
+     "explicacion": "Empresa emergente de base tecnológica con alto potencial de crecimiento."
+    }
+   ],
+   "etiquetas": [
+    "seguridad",
+    "agentes",
+    "dinero"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
+  },
+  {
+   "id": "4474ad40f155",
+   "fecha": "2026-12-17",
+   "titulo": "OpenAI evalúa una vulnerabilidad usando un modelo de seguridad",
+   "que_paso": "OpenAI utilizó su modelo GPT-6 Cyber para analizar una vulnerabilidad en un servidor web. El análisis indicó que algunos fallos de seguridad podrían ser más fáciles de explotar de lo que se creía.",
+   "por_que_importa": "Evidencia cómo los modelos avanzados de inteligencia artificial se utilizan para encontrar y evaluar fallas informáticas complejas.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "ae32fbd774cb",
+   "fecha": "2026-12-17",
+   "titulo": "Google DeepMind presenta Lyria 4 para generar música con calidad de estudio",
+   "que_paso": "Google DeepMind lanzó Lyria 4, su nuevo modelo enfocado en la creación musical. Ofrece comprensión musical profunda, sonido de calidad de estudio y herramientas de edición dirigida.",
+   "por_que_importa": "Ofrece a los creadores mejores capacidades de producción y edición musical asistida por inteligencia artificial.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "voz",
+    "tendencias"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
+  }
+ ]
+}
