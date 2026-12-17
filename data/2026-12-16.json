@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-16",
- "actualizado": "2026-12-16T16:33:06-03:00",
+ "actualizado": "2026-12-16T22:51:41-03:00",
  "brief": {
   "lo_mas_importante": [
    "Google presentó Gemini 4 junto a Google Antigravity para acelerar investigaciones en física cuántica y biología de proteínas.",
@@ -370,6 +370,187 @@
    ],
    "confirmacion": 1,
    "imagen": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og"
+  },
+  {
+   "id": "057414f2b5dc",
+   "fecha": "2026-12-16",
+   "titulo": "Google anuncia nuevas funciones de conversación en tiempo real para Gemini",
+   "que_paso": "Google presentó Gemini Live 1 y Gemini Live Duplex 1. Estas novedades buscan mejorar las conversaciones naturales mediante voz y video en tiempo real.",
+   "por_que_importa": "Permite interactuar de forma más fluida y natural con las herramientas de voz y video de Google.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "gemini",
+    "voz",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+     "nombre": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+  },
+  {
+   "id": "07fc61cf5d9f",
+   "fecha": "2026-12-16",
+   "titulo": "Lanzan alternativa de código abierto para controlar el computador por voz",
+   "que_paso": "Crearon Opensky, un programa gratuito para macOS, Windows y Linux. Permite controlar el escritorio usando ChatGPT, Gemini Live o modelos sin conexión.",
+   "por_que_importa": "Ofrece una opción abierta para manejar el computador mediante voz o texto.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "open-source",
+     "explicacion": "Software cuyo código es público y cualquier persona puede usar, revisar o modificar."
+    }
+   ],
+   "etiquetas": [
+    "chatgpt",
+    "gemini",
+    "voz",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/walidboulanouar/freefall"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112"
+  },
+  {
+   "id": "ae943c8f3d36",
+   "fecha": "2026-12-16",
+   "titulo": "Críticas en redes por el uso excesivo de textos generados por Claude",
+   "que_paso": "Un usuario de Hacker News expresó su molestia ante la cantidad de personas que comparten textos largos generados por Claude sin entenderlos ni revisarlos.",
+   "por_que_importa": "Refleja el debate actual sobre la saturación de contenido creado automáticamente en internet.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50927814"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "579691cb2272",
+   "fecha": "2026-12-16",
+   "titulo": "Publican guía gratuita de instrucciones para mejorar las respuestas de la IA",
+   "que_paso": "Lanzaron un recurso comunitario con plantillas y técnicas para crear instrucciones en Claude, Gemini y ChatGPT. Está disponible en GitHub.",
+   "por_que_importa": "Entrega herramientas prácticas para escribir mejores instrucciones y obtener resultados más precisos.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/AgriciDaniel/prompting-master-brain"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/a27c8e401110141026b1ad2663eefc5a5ef9a8dd99a0fe35642710143418eef8/AgriciDaniel/prompting-master-brain"
+  },
+  {
+   "id": "75512a333c88",
+   "fecha": "2026-12-16",
+   "titulo": "Desarrolladores ya pueden integrar la cuenta de Claude en sus complementos",
+   "que_paso": "Anthropic habilitó una opción en fase beta para que los creadores de complementos permitan iniciar sesión usando una cuenta de Claude.",
+   "por_que_importa": "Facilita la conexión entre las herramientas externas y tu cuenta de Claude.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "beta",
+     "explicacion": "Versión de prueba de un producto que aún está en desarrollo."
+    }
+   ],
+   "etiquetas": [
+    "claude"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/connect-plugins-with-claude-account/opengraph-image/og"
+  },
+  {
+   "id": "063456e38841",
+   "fecha": "2026-12-16",
+   "titulo": "Claude para Outlook ya está disponible en planes pagados",
+   "que_paso": "Anthropic lanzó oficialmente Claude para Outlook en todos sus planes de pago. Se suma a las integraciones ya existentes para Excel, PowerPoint y Word.",
+   "por_que_importa": "Permite usar Claude directamente dentro del correo electrónico de Microsoft si tienes un plan de pago.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "de pago"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise/opengraph-image/og"
+  },
+  {
+   "id": "0e555d8606ec",
+   "fecha": "2026-12-16",
+   "titulo": "Google lanza Titanium, un modelo especializado en ciberseguridad",
+   "que_paso": "Google presentó Titanium, un modelo diseñado para la seguridad informática. La empresa indicó que ayudó a investigadores a descubrir vulnerabilidades ocultas en sistemas críticos.",
+   "por_que_importa": "Muestra el uso de modelos especializados para encontrar fallas de seguridad en sistemas complejos.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [
+    {
+     "termino": "zero-day",
+     "explicacion": "Vulnerabilidad de seguridad en un sistema que es desconocida para sus creadores."
+    }
+   ],
+   "etiquetas": [
+    "google",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
   }
  ]
 }
