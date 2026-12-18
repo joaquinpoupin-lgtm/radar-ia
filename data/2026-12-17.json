@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-17",
- "actualizado": "2026-12-17T16:51:56-03:00",
+ "actualizado": "2026-12-17T21:52:53-03:00",
  "brief": {
   "lo_mas_importante": [
    "Google lanzó Titanium, un modelo especializado en ciberseguridad que ayudó a investigadores a descubrir vulnerabilidades ocultas en sistemas críticos.",
@@ -311,6 +311,80 @@
    ],
    "confirmacion": 1,
    "imagen": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "c6b99b7f34b2",
+   "fecha": "2026-12-17",
+   "titulo": "Skill comunitaria para crear personajes de juegos en 2D",
+   "que_paso": "Un usuario de GitHub lanzó un paquete de instrucciones para agentes que genera personajes pixelados para videojuegos. Incluye estilos y herramientas para organizar las imágenes en cuadrículas.",
+   "por_que_importa": "Permite crear recursos visuales para juegos directamente con instrucciones para agentes de IA.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Sistemas de inteligencia artificial que pueden ejecutar tareas de forma autónoma siguiendo instrucciones."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "video",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/01eafc180ad793f6b9068b0a32816dd9f1bb060ce2c537cf32d79a548cc9fcc0/cayden970207/nb3-pixel-character-craft"
+  },
+  {
+   "id": "9f49091739d3",
+   "fecha": "2026-12-17",
+   "titulo": "Claude añade función para dictar y traducir en el computador",
+   "que_paso": "Anthropic actualizó Claude para permitir dictar texto en distintas aplicaciones del computador. También permite recibir ayuda para escribir y traducir conversaciones en voz alta.",
+   "por_que_importa": "Facilita usar la voz para redactar y traducir textos directamente en el computador sin tener que escribir.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "voz",
+    "español"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og"
+  },
+  {
+   "id": "7fa1ce9487df",
+   "fecha": "2026-12-17",
+   "titulo": "Nueva opción de cero retención de datos para empresas en Claude",
+   "que_paso": "Anthropic introdujo una función para clientes empresariales elegibles que garantiza que no se guardarán los datos utilizados en las conversaciones.",
+   "por_que_importa": "Ofrece mayor seguridad y control sobre la información corporativa al usar la herramienta.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og"
   }
  ]
 }
