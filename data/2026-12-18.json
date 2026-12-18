@@ -1,0 +1,154 @@
+{
+ "fecha": "2026-12-18",
+ "actualizado": "2026-12-18T06:56:04-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Anthropic usó a Claude para crear un catálogo de biología y ofrece hasta 100 millones de dólares para investigar sus ideas.",
+   "OpenAI publicó un informe detallando cómo ChatGPT ayudó a los votantes a encontrar información confiable durante las elecciones de 2026.",
+   "Google presentó EmbeddingGemma, una herramienta orientada a la biomedicina para realizar búsquedas privadas en textos, imágenes y datos médicos."
+  ],
+  "ids": [
+   "50a40c75ee0d",
+   "75dcf071e3ca",
+   "fd14e5b0bd5f",
+   "aed979b0325e",
+   "34127d6aefbd",
+   "20727025ebf6",
+   "773bfe3304b7",
+   "4f282129605c",
+   "224080d5625f",
+   "7379159793ef"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "75dcf071e3ca",
+   "fecha": "2026-12-18",
+   "titulo": "Lanzan alternativa de código abierto y ligera para voz y pantalla en tiempo real",
+   "que_paso": "Una alternativa ligera y de código abierto para macOS, Windows y Linux permite voz en tiempo real y anotaciones en pantalla. Es de solo lectura por defecto y permite usar claves propias de servicios como Qwen, Gemini Live, OpenAI y Ollama.",
+   "por_que_importa": "Da una opción abierta y liviana para integrar voz y funciones en tiempo real usando tus propias cuentas de IA.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "open source",
+     "explicacion": "Software cuyo código es público y abierto para que cualquier persona pueda revisarlo, usarlo y modificarlo."
+    },
+    {
+     "termino": "ollama",
+     "explicacion": "Una aplicación para ejecutar modelos de inteligencia artificial directamente en tu propio computador."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "voz",
+    "macos",
+    "windows"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://github.com/web-casa/divemakeup"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07"
+  },
+  {
+   "id": "fd14e5b0bd5f",
+   "fecha": "2026-12-18",
+   "titulo": "Lanzan herramienta de código abierto para crear videos y cómics cortos con IA",
+   "que_paso": "Publicaron una alternativa abierta que incluye más de 200 plantillas para crear videos cortos y cómics con flujos de trabajo automatizados. Funciona con más de 20 agentes de programación y permite usar modelos locales o económicos.",
+   "por_que_importa": "Ofrece plantillas y flujos automatizados para producir contenido visual optimizado para plataformas de video.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "open source",
+     "explicacion": "Software cuyo código es público y abierto para que cualquier persona pueda revisarlo, usarlo y modificarlo."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "video",
+    "claude",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/nexu-io/opentv"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1496612577/7358644b-58dd-4763-b1b6-95ed4abf6460"
+  },
+  {
+   "id": "aed979b0325e",
+   "fecha": "2026-12-18",
+   "titulo": "Skill para que agentes de programación dirijan gráficos en movimiento",
+   "que_paso": "Crearon un conjunto de instrucciones para que agentes de programación como Claude Code dirijan videos con gráficos en movimiento y diseños complejos en lugar de simples presentaciones. Utiliza kits de marca y mezclas en 2D y 3D.",
+   "por_que_importa": "Permite que las herramientas de programación generen videos con diseño en movimiento más avanzados y estructurados.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude code",
+    "video",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/Phantom-Con-Artist/unparalleled-motion-design"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/1d1ad7a423528f72fcc0296656784f312e3e42098b1092055b4a4b998db4397b/Phantom-Con-Artist/unparalleled-motion-design"
+  },
+  {
+   "id": "34127d6aefbd",
+   "fecha": "2026-12-18",
+   "titulo": "Thinking Machines lanza su modelo de IA en vista previa limitada",
+   "que_paso": "La empresa dirigida por Murati comenzó a ofrecer acceso limitado a su modelo de inteligencia artificial en tiempo real. Este lanzamiento llega unos siete meses después de su primera presentación pública.",
+   "por_que_importa": "Marca el avance comercial de un modelo en tiempo real muy esperado en la industria.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "tendencias",
+    "modelos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
+  },
+  {
+   "id": "20727025ebf6",
+   "fecha": "2026-12-18",
+   "titulo": "LG anuncia software de asistente de IA para sus monitores de 2027",
+   "que_paso": "La empresa LG informó que sus monitores incluirán un software de asistencia con IA llamado AIbyME. El sistema añadirá un área dedicada exclusivamente a un chat integrado en la pantalla.",
+   "por_que_importa": "Muestra cómo los fabricantes de hardware empezarán a integrar asistentes de chat directamente en los monitores.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "tendencias",
+    "hardware"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica (IA)",
+     "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg"
+  }
+ ]
+}
