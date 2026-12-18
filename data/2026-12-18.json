@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-18",
- "actualizado": "2026-12-18T06:56:04-03:00",
+ "actualizado": "2026-12-18T16:55:29-03:00",
  "brief": {
   "lo_mas_importante": [
    "Anthropic usó a Claude para crear un catálogo de biología y ofrece hasta 100 millones de dólares para investigar sus ideas.",
@@ -149,6 +149,192 @@
    ],
    "confirmacion": 1,
    "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg"
+  },
+  {
+   "id": "3aeade938fba",
+   "fecha": "2026-12-18",
+   "titulo": "OpenAI lanza GPT-Live-1.2 con video en tiempo real",
+   "que_paso": "OpenAI presentó GPT-Live-1.2 para ChatGPT y su interfaz de programación. Ahora la herramienta puede ver lo que compartes mientras te escucha y responde al instante.",
+   "por_que_importa": "Permite interactuar con la inteligencia artificial mediante video en tiempo real.",
+   "seccion": "modelos",
+   "importancia": "alta",
+   "terminos": [
+    {
+     "termino": "interfaz de programación",
+     "explicacion": "Un sistema que permite a los programadores conectar sus aplicaciones con los servicios de OpenAI."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "chatgpt",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "fb9ba942e81c",
+   "fecha": "2026-12-18",
+   "titulo": "Google anuncia Gemini Helium para tareas de alto volumen",
+   "que_paso": "Google lanzó Gemini Helium para ofrecer mayor velocidad y eficiencia en tareas cotidianas y cargas de trabajo masivas. También soporta subagentes en paralelo.",
+   "por_que_importa": "Promete un funcionamiento más rápido y eficiente al realizar múltiples tareas a la vez.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "gemini",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
+  },
+  {
+   "id": "1ac17e5a29e6",
+   "fecha": "2026-12-18",
+   "titulo": "Críticas sobre cómo usar las pruebas de rendimiento en IA",
+   "que_paso": "Un artículo en internet advierte sobre los riesgos de elegir un modelo basándose únicamente en los puntajes de pruebas creadas por otros.",
+   "por_que_importa": "Muestra que las mediciones estándar de los modelos pueden no reflejar el rendimiento real que necesitas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://hamel.dev/blog/posts/benchmarks/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png"
+  },
+  {
+   "id": "d7e1ba763c15",
+   "fecha": "2026-12-18",
+   "titulo": "OpenAI explica cómo construyó la interfaz inteligente de ChatGPT",
+   "que_paso": "OpenAI detalló los componentes técnicos utilizados para crear la interfaz de ChatGPT. Esto incluye un nuevo formato de respuesta, un compilador y renderizadores nativos.",
+   "por_que_importa": "Explica los cambios internos detrás de cómo se visualizan las respuestas en ChatGPT.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "compilador",
+     "explicacion": "Herramienta que traduce instrucciones para que las entienda el sistema."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "chatgpt"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "73dd2a7b8870",
+   "fecha": "2026-12-18",
+   "titulo": "OpenAI lanza un complemento de marketing para ChatGPT",
+   "que_paso": "OpenAI introdujo un complemento para ChatGPT enfocado en marketing. Ayuda a transformar investigaciones de clientes en correos, anuncios, videos y resúmenes de campañas.",
+   "por_que_importa": "Facilita la creación de materiales publicitarios directamente desde ChatGPT.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "chatgpt",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/market-beyond-your-means"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "f9d3c054037b",
+   "fecha": "2026-12-18",
+   "titulo": "Recomendaciones de seguridad frente a ataques con inteligencia artificial",
+   "que_paso": "El responsable de ciberseguridad de Anthropic compartió siete proyectos a largo plazo. Su objetivo es ayudar a los equipos de seguridad a protegerse contra amenazas asistidas por inteligencia artificial.",
+   "por_que_importa": "Señala las medidas preventivas que las organizaciones deberían implementar desde ahora.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://assets.claude.com/33ca8eb9d7ffd361248245df8bc037e85461a0ed.png?w=1200&h=630&fit=crop"
+  },
+  {
+   "id": "6b880b97414b",
+   "fecha": "2026-12-18",
+   "titulo": "Salesforce destaca la importancia de las medidas de seguridad en la IA",
+   "que_paso": "Un ejecutivo de Salesforce compartió su perspectiva sobre la protección de datos y las preguntas que los líderes deben hacer antes de usar modelos avanzados de inteligencia artificial.",
+   "por_que_importa": "Destaca los resguardos necesarios para proteger la confianza de los clientes al utilizar sistemas avanzados.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture/opengraph-image/og"
+  },
+  {
+   "id": "fd1261980777",
+   "fecha": "2026-12-18",
+   "titulo": "Morgan Stanley utiliza Claude para automatizar tareas financieras",
+   "que_paso": "Morgan Stanley colaboró con Anthropic para desarrollar agentes capaces de rastrear información e investigar excepciones financieras. Esto libera tiempo para que los especialistas se enfoquen en decisiones complejas.",
+   "por_que_importa": "Muestra un caso de uso práctico de agentes de inteligencia artificial en el sector financiero.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/morgan-stanley-works-with-claude/opengraph-image/og"
   }
  ]
 }
