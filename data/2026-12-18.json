@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-18",
- "actualizado": "2026-12-18T16:55:29-03:00",
+ "actualizado": "2026-12-18T21:47:21-03:00",
  "brief": {
   "lo_mas_importante": [
    "Anthropic usó a Claude para crear un catálogo de biología y ofrece hasta 100 millones de dólares para investigar sus ideas.",
@@ -335,6 +335,98 @@
    ],
    "confirmacion": 1,
    "imagen": "https://claude.com/resources/articles/morgan-stanley-works-with-claude/opengraph-image/og"
+  },
+  {
+   "id": "7937d54a3be5",
+   "fecha": "2026-12-18",
+   "titulo": "OpenAI mide la supervisión humana en investigaciones hechas con IA",
+   "que_paso": "OpenAI analizó las decisiones que toma su modelo Codex al diseñar experimentos científicos. La empresa midió la frecuencia con la que los investigadores logran identificar y supervisar dichas decisiones.",
+   "por_que_importa": "Permite entender qué tanto control mantienen los humanos cuando los modelos científicos de IA toman decisiones de investigación.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "investigación",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/human-oversight-of-ai-research"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "6bce76f2428a",
+   "fecha": "2026-12-18",
+   "titulo": "Google adelanta investigaciones y adelantos para la era de los agentes",
+   "que_paso": "Google publicó un resumen de sus investigaciones para 2026 orientadas a sistemas autónomos. El adelanto incluye menciones visuales a tecnologías como Gemini Neon y Gemma 4.",
+   "por_que_importa": "Muestra hacia dónde están apuntando los próximos modelos y herramientas de la compañía.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "gemini",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero_dKpkCQW.width-1300.png"
+  },
+  {
+   "id": "325909eae68f",
+   "fecha": "2026-12-18",
+   "titulo": "Guía comunitaria de desarrollo de videojuegos para agentes de IA",
+   "que_paso": "Crearon un paquete de pautas y habilidades prácticas para enseñar a asistentes de programación a crear juegos. Funciona en herramientas como Claude Code y otros agentes.",
+   "por_que_importa": "Sirve para quienes usan agentes de programación al desarrollar videojuegos y buscan guiar mejor sus tareas.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "programación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/ndragun92/gamedev-craft"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/82da74f51c9d2f902d7ae9b837e23bbb5f77ca48de61ba9faf5262be8072efb1/ndragun92/gamedev-craft"
+  },
+  {
+   "id": "7df8069ab82b",
+   "fecha": "2026-12-18",
+   "titulo": "La EFF pide a Google desactivar las respuestas de IA en su buscador",
+   "que_paso": "La organización de derechos digitales EFF solicitó a Google permitir desactivar los resúmenes automáticos. Además, lanzaron una extensión de navegador gratuita para eliminar dichos textos en Google y Bing.",
+   "por_que_importa": "Da una alternativa directa a los usuarios que prefieren buscar en internet sin resúmenes automáticos de IA.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "gratis",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
   }
  ]
 }
