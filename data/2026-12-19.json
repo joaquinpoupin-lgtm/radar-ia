@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-19",
- "actualizado": "2026-12-19T16:12:43-03:00",
+ "actualizado": "2026-12-19T20:56:46-03:00",
  "brief": {
   "lo_mas_importante": [
    "OpenAI presentó GPT-Live-1.2, una actualización para ChatGPT que permite ver lo que compartes por video mientras te escucha y responde al instante.",
@@ -427,6 +427,151 @@
    ],
    "confirmacion": 1,
    "imagen": "https://i.ytimg.com/vi/xgPeFszRqwY/hqdefault.jpg"
+  },
+  {
+   "id": "e9d17ccd3e18",
+   "fecha": "2026-12-19",
+   "titulo": "Críticas a las restricciones de Anthropic en investigación de IA",
+   "que_paso": "Algunos usuarios piden cancelar sus suscripciones a Claude. El motivo es su oposición a los límites que Anthropic impone a la investigación de inteligencia artificial.",
+   "por_que_importa": "Refleja el descontento de parte de la comunidad con las políticas y restricciones de uso que aplican los creadores de Claude.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "claude",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://dumpclaude.com/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://dumpclaude.com/assets/share.png"
+  },
+  {
+   "id": "4b60ae4dfcc3",
+   "fecha": "2026-12-19",
+   "titulo": "Herramienta de modelado 3D ligera para agentes de IA",
+   "que_paso": "Lanzaron un archivo único de poco peso en Python para modelado 3D, iluminación y trazado de rayos. Está diseñado para que lo utilicen agentes de inteligencia artificial.",
+   "por_que_importa": "Facilita que los agentes de IA puedan trabajar directamente con tareas de diseño y modelado tridimensional.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "trazado de rayos",
+     "explicacion": "Una técnica de computación para generar imágenes calculando el recorrido de la luz de forma realista."
+    }
+   ],
+   "etiquetas": [
+    "python",
+    "agentes",
+    "imagen"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/Bndrwe/bob"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/d0cdb735134aaf725080f97279d4194711b64ded76bf8bd9a22701cd82d31fda/Bndrwe/bob"
+  },
+  {
+   "id": "c0a8eb9568ad",
+   "fecha": "2026-12-19",
+   "titulo": "Skill de Claude Code para generar videos en Blender",
+   "que_paso": "Publicaron una guía y código para crear un cortometraje animado de Manhattan utilizando Blender. Incluye una skill para Claude Code que permite generar proyectos similares mediante instrucciones.",
+   "por_que_importa": "Permite automatizar la creación de animaciones y contenido visual en Blender usando un asistente de código.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Blender",
+     "explicacion": "Un programa gratuito y abierto para crear modelos tridimensionales, animación y arte digital."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "video",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/Prithvi-Web/cinematic-city-blender"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/49168ebf8eb4d6239135e8526513d215195c9431c4d58c7b2332bcad97450e3f/Prithvi-Web/cinematic-city-blender"
+  },
+  {
+   "id": "5d22a5e8a680",
+   "fecha": "2026-12-19",
+   "titulo": "FLiTo: modelo rápido de Apple para pasar de imagen a 3D",
+   "que_paso": "Apple presentó FLiTo, un modelo capaz de transformar una imagen plana en un objeto tridimensional en pocos segundos. Funciona tanto en servidores especializados como en computadores portátiles de la marca.",
+   "por_que_importa": "Ofrece una opción rápida para generar modelos 3D a partir de una simple imagen usando hardware local o en la nube.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "apple",
+    "imagen",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/apple/FLiTo"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/apple/FLiTo.png"
+  },
+  {
+   "id": "4f6bc478807e",
+   "fecha": "2026-12-19",
+   "titulo": "Diferencias de opinión sobre la IA según el área de trabajo",
+   "que_paso": "Un análisis señala que quienes usan asistentes de programación y datos consideran la IA una tecnología transformadora. En cambio, sectores de humanidades tienden a verla con escepticismo debido a temas de derechos de autor.",
+   "por_que_importa": "Muestra cómo la percepción de la utilidad de la inteligencia artificial cambia radicalmente dependiendo de si se usa para programar o solo para procesar texto.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "educación",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "db3842156396",
+   "fecha": "2026-12-19",
+   "titulo": "Reportan confusión por la llegada de una herramienta de IA en la aviación",
+   "que_paso": "Un controlador aéreo denunció ante la autoridad aeronáutica de Estados Unidos que la integración apresurada de una herramienta de inteligencia artificial llamada SMART genera confusión entre los trabajadores.",
+   "por_que_importa": "Evidencia los problemas operativos y de frustración que pueden surgir al implementar sistemas automatizados en trabajos críticos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
   }
  ]
 }
