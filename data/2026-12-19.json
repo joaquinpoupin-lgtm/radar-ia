@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-19",
- "actualizado": "2026-12-19T06:30:58-03:00",
+ "actualizado": "2026-12-19T16:12:43-03:00",
  "brief": {
   "lo_mas_importante": [
    "OpenAI presentó GPT-Live-1.2, una actualización para ChatGPT que permite ver lo que compartes por video mientras te escucha y responde al instante.",
@@ -242,6 +242,191 @@
    ],
    "confirmacion": 1,
    "imagen": "https://i.blogs.es/bddc66/retrato-editorial-de-hombre-con-sudadera-floral/840_560.jpeg"
+  },
+  {
+   "id": "d608a5b0482f",
+   "fecha": "2026-12-19",
+   "titulo": "Crean una licencia de software abierta que excluye a Anthropic",
+   "que_paso": "Un usuario de GitHub lanzó una licencia de código abierto que permite usar un proyecto a cualquiera, excepto a la empresa Anthropic.",
+   "por_que_importa": "Refleja los debates y tensiones actuales en la industria sobre el uso de código y la propiedad intelectual frente a las empresas de inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://github.com/the-shop/mitnc"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/b5189ace4201c2626aada33c14e7d11874b85a93dd292dc6f18eb576bd37123a/the-shop/mitnc"
+  },
+  {
+   "id": "92c3c7709d0a",
+   "fecha": "2026-12-19",
+   "titulo": "Ex empleados acusan a OpenAI y Anthropic de priorizar ganar sobre la seguridad",
+   "que_paso": "Documentos judiciales detallan que exempleados de OpenAI y Anthropic afirman que la dirigencia de ambas empresas rebajó sus compromisos de seguridad. Además, revelaron datos sobre un acceso no autorizado a Hugging Face por parte de OpenAI.",
+   "por_que_importa": "Muestra los conflictos internos sobre seguridad y ética en las principales empresas del sector.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "anthropic",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "62dcfc0a4361",
+   "fecha": "2026-12-19",
+   "titulo": "PaperDraw, una herramienta para crear figuras y tablas en investigaciones",
+   "que_paso": "Lanzaron PaperDraw, un sistema operado por agentes como Claude Code y Codex diseñado para dibujar figuras y tablas de documentos académicos de investigación.",
+   "por_que_importa": "Facilita la tarea de generar gráficos técnicos para quienes escriben artículos científicos utilizando asistentes de código.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude Code",
+     "explicacion": "Una herramienta de Anthropic para interactuar con la programación y archivos mediante la terminal."
+    }
+   ],
+   "etiquetas": [
+    "programación",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/xzx34/PaperDraw"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/bf78b4c26b7b4483a1236f67398272f626339430c9cd6036e28e48f28f29859c/xzx34/PaperDraw"
+  },
+  {
+   "id": "e5a1cd7cf4bd",
+   "fecha": "2026-12-19",
+   "titulo": "OpenVibeModel: conjunto de habilidades 3D para agentes de programación",
+   "que_paso": "Publicaron OpenVibeModel, un paquete de instrucciones para agentes de programación como Claude Code y Cursor que permite realizar modelado de personajes en Blender.",
+   "por_que_importa": "Permite integrar tareas de diseño 3D en Blender dentro del flujo de trabajo de asistentes de programación.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Blender",
+     "explicacion": "Un programa gratuito y popular para crear gráficos y modelos en tres dimensiones."
+    }
+   ],
+   "etiquetas": [
+    "agentes",
+    "programación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/Somiona/OpenVibeModel"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/6a4b9dd343dcc22806973863aa19db6957cd9e58b1712f4dd9cf3a1be1f14f70/Somiona/OpenVibeModel"
+  },
+  {
+   "id": "3e8f8d3eac14",
+   "fecha": "2026-12-19",
+   "titulo": "Mistral presenta NemoChonk Flash, su nuevo modelo de inteligencia artificial",
+   "que_paso": "Mistral AI lanzó un nuevo modelo de lenguaje de gran tamaño que equilibra velocidad e inteligencia. Está enfocado en tareas de programación y agentes.",
+   "por_que_importa": "Ofrece a los usuarios una nueva alternativa de código abierto optimizada para trabajar con agentes de software.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "open source",
+    "programación",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.png"
+  },
+  {
+   "id": "e0308b7202db",
+   "fecha": "2026-12-19",
+   "titulo": "Hacen balance de un año donde la inteligencia artificial avanzó hacia los agentes",
+   "que_paso": "Un medio especializado analizó la evolución tecnológica del último año, destacando el salto de los simples chatbots hacia sistemas autónomos capaces de ejecutar acciones.",
+   "por_que_importa": "Ayuda a comprender cómo han madurado las herramientas que se utilizan habitualmente en el trabajo diario.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+   "id": "b2e1defbbabb",
+   "fecha": "2026-12-19",
+   "titulo": "Advierten sobre la llegada masiva de fotos y videos de IA en redes",
+   "que_paso": "Xataka señala que estas fiestas la circulación de imágenes y videos creados por inteligencia artificial en WhatsApp e Instagram aumentará notablemente. Esto ocurre porque herramientas como Meta AI y Muse facilitan su uso directo sin salir de las aplicaciones.",
+   "por_que_importa": "Muestra cómo la tecnología de generación multimedia se vuelve cada vez más accesible para el público general en aplicaciones cotidianas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "imagen",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/5c8edf/fotos-y-videos-de-ia-navidad/840_560.jpeg"
+  },
+  {
+   "id": "f201b9e7450d",
+   "fecha": "2026-12-19",
+   "titulo": "Matt Wolfe repasa las últimas noticias y herramientas de inteligencia artificial",
+   "que_paso": "El creador de contenido Matt Wolfe publicó un video en su canal de YouTube sobre las novedades y avances más recientes en el ecosistema de la inteligencia artificial.",
+   "por_que_importa": "Permite enterarse de nuevos lanzamientos y recursos prácticos explicados en formato audiovisual.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [],
+   "fuentes": [
+    {
+     "nombre": "Matt Wolfe",
+     "url": "https://www.youtube.com/shorts/xgPeFszRqwY"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/xgPeFszRqwY/hqdefault.jpg"
   }
  ]
 }
