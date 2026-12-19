@@ -1,0 +1,247 @@
+{
+ "fecha": "2026-12-19",
+ "actualizado": "2026-12-19T06:30:58-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "OpenAI presentó GPT-Live-1.2, una actualización para ChatGPT que permite ver lo que compartes por video mientras te escucha y responde al instante.",
+   "Neel Nanda renunció a Google DeepMind advirtiendo que el sector tecnológico no avanza de forma adecuada para resolver los problemas de seguridad a tiempo.",
+   "Anthropic decidió frenar la investigación de su próximo modelo Opus para ralentizar la velocidad con la que mejora Claude."
+  ],
+  "ids": [
+   "3aeade938fba",
+   "4dcdc9d4233a",
+   "64dacc568130",
+   "fddb1fea5de4",
+   "83491f60c546",
+   "4379ad55b7be",
+   "d89c0cd582d7",
+   "57276f8b6e32",
+   "5133a256bb64",
+   "dbf443c9e17e"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "64dacc568130",
+   "fecha": "2026-12-19",
+   "titulo": "Anthropic frena la investigación previa de su próximo modelo Opus",
+   "que_paso": "Anthropic decidió bloquear la investigación de entrenamiento previo para su próximo modelo Opus. También ralentizará la velocidad con la que Claude mejora en investigación y desarrollo de modelos de lenguaje.",
+   "por_que_importa": "Modera el ritmo de avance de una de las herramientas de IA más usadas.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "entrenamiento previo",
+     "explicacion": "La fase inicial donde un modelo de IA procesa grandes cantidades de datos para aprender patrones básicos."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "claude",
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Anthropic",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+  },
+  {
+   "id": "fddb1fea5de4",
+   "fecha": "2026-12-19",
+   "titulo": "Debaten en Hacker News sobre el valor de las licencias de contenido",
+   "que_paso": "Usuarios de Hacker News discuten si tiene sentido respetar las licencias de software y arte actuales. Señalan que los laboratorios de IA recopilan datos de humanos sin importar las restricciones legales.",
+   "por_que_importa": "Plantea dudas sobre los derechos de autor y el uso de contenidos personales por parte de las empresas de IA.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50954030"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "83491f60c546",
+   "fecha": "2026-12-19",
+   "titulo": "Herramienta comunitaria para llevar videos del teléfono a Blender en tamaño real",
+   "que_paso": "Un proyecto de la comunidad permite grabar un lugar con el teléfono y pasarlo a Blender a escala real. Usa una habilidad de agente para medir y etiquetar sus propias estimaciones.",
+   "por_que_importa": "Facilita la creación de entornos 3D a partir de grabaciones hechas con el celular.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Blender",
+     "explicacion": "Un programa gratuito y popular para crear gráficos y animaciones en 3D."
+    }
+   ],
+   "etiquetas": [
+    "imagen",
+    "programación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/TiElixir/blender-anything"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/a5dbcbf03b0801b13f7772a15069cd1eee6363fe47dd815ed3752bed7d5e45b1/TiElixir/blender-anything"
+  },
+  {
+   "id": "4379ad55b7be",
+   "fecha": "2026-12-19",
+   "titulo": "Skill gratuita para crear secciones web en 3D desde una imagen",
+   "que_paso": "Lanzaron una skill gratuita para Claude y ChatGPT que convierte una imagen de referencia y una idea en una sección web en 3D con movimiento al deslizar la página.",
+   "por_que_importa": "Permite generar diseños web interactivos más complejos usando asistentes de IA.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "chatgpt",
+    "imagen",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/DanteboIz420/immersive-section-skill"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/ae1e7c410fff412ea6fef13d4781ec209fee499955e88188fb126f21d2b424f0/DanteboIz420/immersive-section-skill"
+  },
+  {
+   "id": "d89c0cd582d7",
+   "fecha": "2026-12-19",
+   "titulo": "Modelos de OpenAI aumentan su velocidad en chips Etched",
+   "que_paso": "OpenAI logró acelerar la velocidad de respuesta de sus modelos utilizando chips especializados de la empresa Etched. Optimizaron un componente en poco más de un día para alcanzar un alto rendimiento.",
+   "por_que_importa": "Muestra mejoras técnicas en el hardware que procesa las respuestas de la IA.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "chips",
+     "explicacion": "Circuitos integrados de silicio diseñados para realizar los cálculos pesados que necesita la inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "chips"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/faster-inference-with-etched"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "57276f8b6e32",
+   "fecha": "2026-12-19",
+   "titulo": "Analizan el funcionamiento y las limitaciones del nuevo Gemini Agent",
+   "que_paso": "Google lanzó su nuevo asistente automatizado, Gemini Agent, que compite con otras opciones del mercado. Por ahora, su uso está limitado a pocos países como Estados Unidos, Canadá, Australia y Corea del Sur.",
+   "por_que_importa": "Permite conocer las nuevas funciones de automatización que Google prepara para sus usuarios.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "gemini",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/agente-gemini-no-ha-llegado-a-espana-hay-atajo-para-probarlo-te-cuento-como-he-activado"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/b3914c/gemini-agent-portada-2/840_560.jpeg"
+  },
+  {
+   "id": "5133a256bb64",
+   "fecha": "2026-12-19",
+   "titulo": "Mistral lanza el modelo abierto NemoChonk Nano",
+   "que_paso": "Mistral presentó un modelo abierto de la familia NemoChonk con 95 mil millones de parámetros totales. Su diseño permite ejecutarlo en una sola tarjeta gráfica.",
+   "por_que_importa": "Ofrece una opción avanzada de código abierto que puede correr en hardware más accesible.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "parámetros",
+     "explicacion": "Los valores internos que un modelo de inteligencia artificial ajusta para aprender y generar respuestas."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "español"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png"
+  },
+  {
+   "id": "dbf443c9e17e",
+   "fecha": "2026-12-19",
+   "titulo": "Video sobre la pausa en la investigación de Anthropic",
+   "que_paso": "El canal de YouTube de Wes Roth analiza la reciente decisión de Anthropic de pausar el desarrollo de su modelo Opus. El video repasa las advertencias y noticias recientes sobre seguridad en laboratorios de IA.",
+   "por_que_importa": "Resume en video los debates actuales sobre el ritmo y los riesgos del desarrollo de modelos avanzados.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Wes Roth",
+     "url": "https://www.youtube.com/watch?v=K2axD5iV1TA"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/K2axD5iV1TA/hqdefault.jpg"
+  },
+  {
+   "id": "4dcdc9d4233a",
+   "fecha": "2026-12-19",
+   "titulo": "Científico de Google renuncia y advierte sobre riesgos de seguridad en la IA",
+   "que_paso": "Neel Nanda dejó su cargo en Google DeepMind tras tres años dirigiendo el equipo de interpretabilidad. Señaló en redes sociales que el sector no avanza de forma adecuada para resolver los problemas de seguridad a tiempo.",
+   "por_que_importa": "Refleja las preocupaciones internas que tienen algunos investigadores sobre el rápido avance de la tecnología.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "gemini",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/bddc66/retrato-editorial-de-hombre-con-sudadera-floral/840_560.jpeg"
+  }
+ ]
+}
