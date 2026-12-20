@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-20",
- "actualizado": "2026-12-20T06:38:35-03:00",
+ "actualizado": "2026-12-20T16:26:35-03:00",
  "brief": {
   "lo_mas_importante": [
    "Exempleados acusan en documentos judiciales a OpenAI y Anthropic de rebajar sus compromisos de seguridad para priorizar las ganancias.",
@@ -149,6 +149,205 @@
    ],
    "confirmacion": 1,
    "imagen": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+  },
+  {
+   "id": "293a93e68933",
+   "fecha": "2026-12-20",
+   "titulo": "Herramienta para bloquear el tráfico de Anthropic en sitios web",
+   "que_paso": "Publicaron un código en GitHub para bloquear redes de origen de Anthropic. La herramienta ayuda a dueños de sitios web a impedir que los sistemas de esa empresa accedan a sus páginas.",
+   "por_que_importa": "Permite a los administradores de sitios web decidir si quieren o no permitir el acceso de las IAs de Anthropic.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "seguridad",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://github.com/LEXUGE/robotic"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/2ecc0959833c17b9c443d06a5ebc88925b30d7dfd0d4d9a9b3d5f13d23c9d337/LEXUGE/robotic"
+  },
+  {
+   "id": "27dcee7b0d13",
+   "fecha": "2026-12-20",
+   "titulo": "Lanzan tienda de aplicaciones y gestor de paquetes para Rust con soporte para agentes de IA",
+   "que_paso": "Crearon una tienda de aplicaciones gratuita y de código abierto para el lenguaje Rust. Incluye un servidor MCP para conectar herramientas con agentes de inteligencia artificial.",
+   "por_que_importa": "Facilita la integración de programas en Rust con asistentes y agentes de inteligencia artificial.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "servidor MCP",
+     "explicacion": "Un protocolo que permite conectar modelos de inteligencia artificial con fuentes de datos y herramientas externas."
+    }
+   ],
+   "etiquetas": [
+    "agentes",
+    "open source",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/rustyardorg/rustyard"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1496357476/40cae4e9-81bc-4152-9b3e-5167b4890374"
+  },
+  {
+   "id": "fdf11afe7f49",
+   "fecha": "2026-12-20",
+   "titulo": "Paquete de habilidades de visualización científica para Claude Code",
+   "que_paso": "Lanzaron un conjunto de 17 habilidades de código abierto para Claude Code y Codex. Sirven para graficar datos, ilustrar figuras científicas y diseñar infografías.",
+   "por_que_importa": "Ayuda a quienes usan Claude Code a generar gráficos y material visual de tipo científico de forma automatizada.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/JLSteenwyk/iris"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/b450593f8fdd6f5df7e87fed90ef7aacc665745fffe7062acbfe63e7c42cee68/JLSteenwyk/iris"
+  },
+  {
+   "id": "034013e7bb1d",
+   "fecha": "2026-12-20",
+   "titulo": "Nvidia presenta Nemotron-Labs Cascade-3, un modelo abierto para programación con agentes",
+   "que_paso": "Nvidia lanzó un nuevo modelo de inteligencia artificial de código abierto centrado en tareas de programación y uso de terminales. Fue entrenado con millones de entornos virtuales de software y ciberseguridad.",
+   "por_que_importa": "Ofrece una opción abierta para desarrolladores que buscan mejorar las capacidades de programación de sus agentes de IA.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "nvidia",
+    "programación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B.png"
+  },
+  {
+   "id": "dfb80b5f598e",
+   "fecha": "2026-12-20",
+   "titulo": "Estudio de videojuegos cierra tras sufrir un clon de su juego hecho con ChatGPT",
+   "que_paso": "Los creadores de Rozz Games decidieron abandonar la industria de los videojuegos. La decisión ocurrió después de que otra persona utilizara ChatGPT para clonar uno de sus títulos.",
+   "por_que_importa": "Muestra las tensiones actuales sobre propiedad intelectual y el uso de herramientas de IA para replicar obras de terceros.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "chatgpt"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "ca4e49265755",
+   "fecha": "2026-12-20",
+   "titulo": "Timothée Chalamet pide regulaciones para la inteligencia artificial en la televisión",
+   "que_paso": "El actor Timothée Chalamet cerró su participación en el programa Saturday Night Live realizando una solicitud pública para establecer límites y regulaciones en la industria de la inteligencia artificial.",
+   "por_que_importa": "Refleja la creciente discusión pública en medios masivos sobre la necesidad de regular el desarrollo de la tecnología.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597"
+  },
+  {
+   "id": "42f62d9a9131",
+   "fecha": "2026-12-20",
+   "titulo": "Inversionista de a16z automatiza su hogar y crea un mundo persistente con IA",
+   "que_paso": "El inversionista Martin Casado adaptó su casa para que funcione con herramientas de inteligencia artificial como Grokbot. Además, desarrolla un entorno virtual inspirado en la serie Westworld.",
+   "por_que_importa": "Ilustra cómo algunos referentes tecnológicos integran asistentes avanzados en su vida diaria y proyectos personales.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
+  },
+  {
+   "id": "0f0f77496d28",
+   "fecha": "2026-12-20",
+   "titulo": "Video repaso con diez novedades de Google en diez días",
+   "que_paso": "El creador Xavier Mitjana publica un video en YouTube donde repasa diez anuncios recientes de Google realizados en un periodo de diez días.",
+   "por_que_importa": "Permite conocer en pocos minutos los lanzamientos recientes de Google explicados en español.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "gemini",
+    "español"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xavier Mitjana",
+     "url": "https://www.youtube.com/watch?v=RBwzeprV1YE"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/RBwzeprV1YE/hqdefault.jpg"
+  },
+  {
+   "id": "8bb62a1bcd12",
+   "fecha": "2026-12-20",
+   "titulo": "Debate en Hacker News sobre el futuro laboral ante el avance de la inteligencia artificial",
+   "que_paso": "Usuarios de la plataforma Hacker News discuten cómo la inteligencia artificial está cubriendo puestos de programación y afectando a nuevas empresas, cuestionando cuáles serán las ventajas competitivas en el futuro.",
+   "por_que_importa": "Muestra las dudas y reflexiones de la comunidad técnica sobre el impacto de la IA en el mercado laboral y las empresas emergentes.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50977135"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
   }
  ]
 }
