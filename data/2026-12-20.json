@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-20",
- "actualizado": "2026-12-20T16:26:35-03:00",
+ "actualizado": "2026-12-20T21:34:39-03:00",
  "brief": {
   "lo_mas_importante": [
    "Exempleados acusan en documentos judiciales a OpenAI y Anthropic de rebajar sus compromisos de seguridad para priorizar las ganancias.",
@@ -348,6 +348,258 @@
    ],
    "confirmacion": 1,
    "imagen": null
+  },
+  {
+   "id": "a0e914825c36",
+   "fecha": "2026-12-20",
+   "titulo": "Un error expuso títulos de chats de Gemini sin contraseña",
+   "que_paso": "Un desarrollador descubrió que podía ver los títulos de los chats de otros usuarios de Gemini mediante una transmisión en vivo en su navegador. Para esto no necesitaba ninguna cuenta de Google, enlace ni identificación de usuario.",
+   "por_que_importa": "Muestra un problema de seguridad en una plataforma de uso masivo que expone datos de los usuarios.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "gemini",
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://paul.koeck.dev/og/gemini-chat-titles.png"
+  },
+  {
+   "id": "d794e0e87a85",
+   "fecha": "2026-12-20",
+   "titulo": "Creador de código impulsado por deseos para productos web",
+   "que_paso": "Lanzaron una herramienta de código abierto en TypeScript que funciona con agentes de inteligencia artificial. Permite crear aplicaciones web completas para la infraestructura de Cloudflare a partir de instrucciones simples.",
+   "por_que_importa": "Ofrece una alternativa para desarrollar aplicaciones y gestionar bases de datos o pagos mediante instrucciones de texto.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "TypeScript",
+     "explicacion": "Un lenguaje de programación basado en JavaScript que se usa para crear aplicaciones web."
+    }
+   ],
+   "etiquetas": [
+    "claude-code",
+    "programación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/A7s-AI/a7s-builder"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1496533865/1a3386f7-ce5f-4832-9a32-c0aee933a688"
+  },
+  {
+   "id": "5e7d131104a8",
+   "fecha": "2026-12-20",
+   "titulo": "Habilidad gratuita para crear videos cortos animados con Claude",
+   "que_paso": "Publicaron una instrucción gratuita para Claude Code que genera videos verticales animados en formato Python y ModernGL. El sistema arma la historia, la voz con tiempos sincronizados, la cámara y revisiones automáticas.",
+   "por_que_importa": "Facilita la creación automatizada de contenidos visuales para redes sociales mediante instrucciones para Claude.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude Code",
+     "explicacion": "Una herramienta de Anthropic para que los programadores trabajen con Claude directamente desde la terminal de comandos."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "video",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/nocodehack/animation-engine"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/d2a974cc82fcd4c5ef20d748d70a6d8770305aefcfe45564266b421f411f3f9b/nocodehack/animation-engine"
+  },
+  {
+   "id": "4dd98a61c447",
+   "fecha": "2026-12-20",
+   "titulo": "Lanzan modelo de lenguaje entrenado solo con datos anteriores a 2000",
+   "que_paso": "Presentaron un modelo de inteligencia artificial de 20 mil millones de parámetros entrenado exclusivamente con textos escritos antes del 1 de enero de 2000. Como desconoce el siglo XXI, permite verificar pronósticos históricos con lo que realmente ocurrió sin esperar décadas.",
+   "por_que_importa": "Permite realizar pruebas históricas y científicas verificables sin la interferencia de datos modernos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "parámetros",
+     "explicacion": "Los valores internos que un modelo de inteligencia artificial ajusta durante su entrenamiento para aprender a procesar información."
+    }
+   ],
+   "etiquetas": [
+    "hugging face",
+    "investigación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/GeneralReasoning/Relic-Y2K-20B-Chat.png"
+  },
+  {
+   "id": "d1d09a2cb41d",
+   "fecha": "2026-12-20",
+   "titulo": "Nuevo componente web facilita ejecutar bases de datos en el navegador",
+   "que_paso": "Lanzaron un paquete en npm que convierte la herramienta Datasette Lite en un componente web reutilizable. Esto permite ejecutar bases de datos completas directamente en el navegador de internet mediante un comando o enlace.",
+   "por_que_importa": "Simplifica la publicación y visualización de datos propios directamente en sitios web personales o proyectos.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "npm",
+     "explicacion": "Un repositorio y gestor de paquetes de código que los desarrolladores usan para instalar herramientas de software."
+    }
+   ],
+   "etiquetas": [
+    "gratis",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "bb3ff95e9434",
+   "fecha": "2026-12-20",
+   "titulo": "Director de Dune afirma que su película no usa inteligencia artificial",
+   "que_paso": "El director de la película Dune señaló que su producción no incluye inteligencia artificial porque considera que hay un problema si esta tecnología reemplaza la creatividad humana.",
+   "por_que_importa": "Refleja los debates actuales sobre el uso de tecnologías generativas en la industria del cine.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "video",
+    "arte"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800"
+  },
+  {
+   "id": "bf6839663c61",
+   "fecha": "2026-12-20",
+   "titulo": "Senado de Estados Unidos aprueba nuevos controles a la exportación de chips",
+   "que_paso": "El Senado estadounidense aprobó una nueva normativa para restringir la venta de microchips avanzados al extranjero. La medida pasará a la Cámara de Representantes para su discusión.",
+   "por_que_importa": "Afecta la cadena global de suministro de los componentes físicos necesarios para entrenar y ejecutar modelos avanzados.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "chips",
+     "explicacion": "Circuitos integrados de silicio que funcionan como el cerebro del hardware para procesar datos y ejecutar inteligencias artificiales."
+    }
+   ],
+   "etiquetas": [
+    "chips",
+    "leyes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800"
+  },
+  {
+   "id": "42ee25bdc1a0",
+   "fecha": "2026-12-20",
+   "titulo": "Meta integra nuevos modelos de generación de video e imagen en WhatsApp",
+   "que_paso": "Meta incorporó herramientas de inteligencia artificial en WhatsApp, incluyendo el agente Muse, para generar fotos y videos de forma gratuita. Los usuarios ya pueden utilizarlas para crear contenidos personalizados, como felicitaciones navideñas.",
+   "por_que_importa": "Permite crear contenidos visuales y saludos directamente desde una aplicación de mensajería masiva y sin costo.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "meta",
+    "imagen",
+    "video",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/peluche-muse-esta-tu-whatsapp-mejor-que-puedes-hacer-estas-fiestas-felicitaciones-horteras"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/d18e86/muse-felicitacion-navidad-1portada/840_560.jpeg"
+  },
+  {
+   "id": "78227ba9ce8c",
+   "fecha": "2026-12-20",
+   "titulo": "OpenAI afirma haber resuelto un problema matemático complejo",
+   "que_paso": "OpenAI anunció que su tecnología logró resolver uno de los problemas matemáticos abiertos más difíciles del mundo, el cual había desafiado a los expertos durante décadas. El hallazgo aún debe ser verificado por la comunidad matemática.",
+   "por_que_importa": "Representa un avance en las capacidades de razonamiento lógico de los modelos para resolver problemas científicos complejos.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "investigación",
+    "rumor"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+   "id": "f7c6670d96c9",
+   "fecha": "2026-12-20",
+   "titulo": "La inteligencia artificial reduce la barrera técnica para editar imágenes",
+   "que_paso": "La edición fotográfica digital requería conocimientos avanzados de software y hardware especializado desde su creación en 1987. Hoy en día, las herramientas de inteligencia artificial permiten realizar fotomontajes complejos de manera sencilla para cualquier usuario.",
+   "por_que_importa": "Cambia la forma en que los usuarios comunes interactúan con la creación y modificación visual sin necesidad de aprender programas complejos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "imagen",
+    "adobe"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/550cfe/magnific_una-figura-diminuta-llega-a-la-orilla-y_ljfp9twgv9/840_560.jpeg"
   }
  ]
 }
