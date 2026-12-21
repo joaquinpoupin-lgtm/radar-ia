@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-21",
- "actualizado": "2026-12-21T07:59:39-03:00",
+ "actualizado": "2026-12-21T19:41:26-03:00",
  "brief": {
   "lo_mas_importante": [
    "Un error de seguridad permitió ver los títulos de chats de Gemini en navegadores sin necesidad de una cuenta ni contraseña.",
@@ -215,6 +215,179 @@
    ],
    "confirmacion": 1,
    "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800"
+  },
+  {
+   "id": "6c6bf9729b70",
+   "fecha": "2026-12-21",
+   "titulo": "OpenAI lanza Voyager para acceso avanzado",
+   "que_paso": "OpenAI presentó un nuevo programa llamado Voyager. Da acceso a empresas e investigadores a capacidades avanzadas de inteligencia artificial para resolver problemas antiguos.",
+   "por_que_importa": "Permite a organizaciones y científicos utilizar nuevas funciones para enfrentar desafíos complejos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://openai.com/index/voyager/"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
+  },
+  {
+   "id": "161319e6b534",
+   "fecha": "2026-12-21",
+   "titulo": "GPT-Ada ayuda a físicos en problemas complejos",
+   "que_paso": "Un modelo llamado GPT-Ada ayudó a físicos a modelar un universo en aceleración. También facilitó avanzar hacia la simulación del Modelo Estándar en tiempo real.",
+   "por_que_importa": "Muestra cómo la inteligencia artificial apoya investigaciones científicas avanzadas en física.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Modelo Estándar",
+     "explicacion": "Teoría fundamental de la física que describe las partículas elementales de la materia."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "ciencia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/gpt-ada-physics"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "4600b918ad26",
+   "fecha": "2026-12-21",
+   "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6",
+   "que_paso": "Anthropic estrenó dos nuevos modelos más inteligentes. Claude Opus 5.6 mejora en programación compleja y análisis, mientras que Sonnet 5.6 sube la calidad en reportes y revisión de errores.",
+   "por_que_importa": "Ofrece mejores opciones para tareas cotidianas de oficina y desarrollo de software.",
+   "seccion": "modelos",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Anthropic",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "nombre": "Hacker News",
+     "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+  },
+  {
+   "id": "996a2b0ffaad",
+   "fecha": "2026-12-21",
+   "titulo": "OpenAI presenta GPT-6.2 Cyber para ciberseguridad",
+   "que_paso": "OpenAI lanzó GPT-6.2 Cyber, un modelo enfocado en la ciberseguridad. Está diseñado para investigar vulnerabilidades y realizar ingeniería inversa de archivos binarios.",
+   "por_que_importa": "Facilita la detección de fallas de seguridad y el análisis de código protegido.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "ingeniería inversa",
+     "explicacion": "Proceso de analizar un programa informático para entender cómo funciona por dentro."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "a1a890e0b687",
+   "fecha": "2026-12-21",
+   "titulo": "Liquid AI mejora la velocidad de LFM3 en dispositivos",
+   "que_paso": "Liquid AI publicó un avance que acelera su modelo LFM3 hasta 4.5 veces en computadores portátiles y teléfonos celulares utilizando herramientas llamadas DFlash2 drafters.",
+   "por_que_importa": "Permite ejecutar inteligencia artificial de forma más veloz directamente en dispositivos personales.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "hugging face",
+    "chips"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif"
+  },
+  {
+   "id": "d7185ea5b9e1",
+   "fecha": "2026-12-21",
+   "titulo": "NVIDIA muestra control de agentes en simulación y hardware",
+   "que_paso": "NVIDIA publicó un artículo sobre el uso de control con agentes de inteligencia artificial en Isaac Sim y Jetson Orin Nano.",
+   "por_que_importa": "Permite conectar instrucciones de texto con la ejecución de acciones en simulaciones y dispositivos físicos.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Sistemas de inteligencia artificial capaces de tomar decisiones y realizar tareas de forma autónoma."
+    }
+   ],
+   "etiquetas": [
+    "agentes",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png"
+  },
+  {
+   "id": "f63c4d8b71c5",
+   "fecha": "2026-12-21",
+   "titulo": "OpenAI utiliza GPT-Ada para crear videojuegos",
+   "que_paso": "OpenAI usó el modelo GPT-Ada para desarrollar dos videojuegos en dos semanas. Adaptaron el juego CRITTERZ con cineastas y construyeron Bite Size Town desde cero.",
+   "por_que_importa": "Muestra cómo la inteligencia artificial puede acelerar la creación de videojuegos y contenidos interactivos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/next-generation-game-development"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill"
   }
  ]
 }
