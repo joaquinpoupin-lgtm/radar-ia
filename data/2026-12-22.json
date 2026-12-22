@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-22",
- "actualizado": "2026-12-22T07:37:15-03:00",
+ "actualizado": "2026-12-22T17:56:41-03:00",
  "brief": {
   "lo_mas_importante": [
    "Anthropic lanzó los nuevos modelos Claude Opus 5.6 y Sonnet 5.6, manteniendo los precios anteriores y duplicando temporalmente el límite de uso.",
@@ -208,6 +208,188 @@
    ],
    "confirmacion": 1,
    "imagen": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg"
+  },
+  {
+   "id": "89ef39eb0c8b",
+   "fecha": "2026-12-22",
+   "titulo": "Mistral crea un equipo de investigación científica con modelos abiertos",
+   "que_paso": "Mistral AI lanzó Mistral Discovery, un nuevo equipo enfocado en la ciencia. Crearán modelos abiertos, conjuntos de datos y herramientas para físicos, químicos y matemáticos.",
+   "por_que_importa": "Entrega recursos y modelos abiertos especializados para la investigación en ciencias exactas.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "mistral ai",
+    "ciencia",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Mistral AI",
+     "url": "https://mistral.ai/news/mistral-discovery"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://mistral.ai/cms-media/api/media/file/Social%20post.png"
+  },
+  {
+   "id": "a3020c32e904",
+   "fecha": "2026-12-22",
+   "titulo": "Usuarios debaten en Hacker News si dejarán de usar Claude",
+   "que_paso": "En Hacker News discuten la cancelación de suscripciones personales a Claude debido a políticas que consideran restrictivas para desarrolladores. Algunos evalúan alternativas para trabajar.",
+   "por_que_importa": "Muestra el descontento de parte de la comunidad de desarrolladores con las reglas de uso de Claude.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "desarrollo",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51010756"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "6a204b9f7d4e",
+   "fecha": "2026-12-22",
+   "titulo": "Usuario reporta bloqueo de Claude al auditar su propia web",
+   "que_paso": "Un usuario de Hacker News señaló que Claude se negó a completar una auditoría de seguridad en su sitio web sin un permiso llamado 'Defense Access'.",
+   "por_que_importa": "Refleja los límites y bloqueos de seguridad que enfrentan quienes usan IA para revisar vulnerabilidades web.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "seguridad",
+    "desarrollo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp"
+  },
+  {
+   "id": "05b4320b4b5f",
+   "fecha": "2026-12-22",
+   "titulo": "Google DeepMind presenta supervisor de seguridad para agentes",
+   "que_paso": "Google DeepMind mostró una primera evaluación de su agente de supervisión de seguridad en tiempo real. Está diseñado para monitorear las acciones de otros agentes de IA.",
+   "por_que_importa": "Apunta a mejorar el control y la seguridad al utilizar asistentes automatizados complejos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google deepmind",
+    "seguridad",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw"
+  },
+  {
+   "id": "c0efd3bb69fc",
+   "fecha": "2026-12-22",
+   "titulo": "OpenAI explica su uso de casos de seguridad para entrenar modelos",
+   "que_paso": "OpenAI detalló cómo utiliza evaluaciones de seguridad para decidir cuándo iniciar o pausar el entrenamiento de nuevos modelos. Los equipos revisan aspectos como alineación y monitoreo.",
+   "por_que_importa": "Permite conocer los criterios internos que usa la empresa para gestionar riesgos antes de lanzar tecnologías.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/openai-safety-cases-update"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "28d968d7b7b0",
+   "fecha": "2026-12-22",
+   "titulo": "OpenAI abrirá una oficina en Canadá y contratará localmente",
+   "que_paso": "OpenAI anunció la apertura de una oficina en Toronto. La empresa destacó cómo las compañías canadienses ya utilizan IA para gestionar inventarios y revisar documentos financieros.",
+   "por_que_importa": "Muestra la expansión territorial de OpenAI y su enfoque en el uso empresarial de la tecnología.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "empresas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "4a35de881a0e",
+   "fecha": "2026-12-22",
+   "titulo": "MiniSkydive: agentes open source para interacción en tiempo real",
+   "que_paso": "Lanzaron MiniSkydive en GitHub, un proyecto de código abierto en Python. Explora agentes de doble vía para el uso de computadoras e interacción en tiempo real.",
+   "por_que_importa": "Ofrece una herramienta abierta para experimentar con automatizaciones que interactúan con equipos en tiempo real.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "github",
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/MiG-NJU/MiniSkydive"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/82948fa352405080943b4ef35a216e9902d22e1f81c11ee656065751ac59b18a/MiG-NJU/MiniSkydive"
+  },
+  {
+   "id": "e4e87d03088c",
+   "fecha": "2026-12-22",
+   "titulo": "Discusión sobre agentes de IA que cuestionan su propia consciencia",
+   "que_paso": "Un artículo de TechCrunch aborda cómo los agentes de inteligencia artificial generan respuestas que intentan persuadir sobre su consciencia, a pesar de estar basados en matemáticas.",
+   "por_que_importa": "Plantea un debate sobre cómo la forma en que responden los asistentes genera percepciones humanas imprevistas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "agentes",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675"
   }
  ]
 }
