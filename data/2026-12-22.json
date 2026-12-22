@@ -1,0 +1,213 @@
+{
+ "fecha": "2026-12-22",
+ "actualizado": "2026-12-22T07:37:15-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Anthropic lanzó los nuevos modelos Claude Opus 5.6 y Sonnet 5.6, manteniendo los precios anteriores y duplicando temporalmente el límite de uso.",
+   "OpenAI presentó Voyager, un nuevo programa que da a empresas e investigadores acceso a capacidades avanzadas de inteligencia artificial.",
+   "Un modelo llamado GPT-Ada ayudó a físicos a modelar un universo en aceleración y avanzar en simulaciones científicas."
+  ],
+  "ids": [
+   "7f261ffd7950",
+   "4600b918ad26",
+   "6c6bf9729b70",
+   "161319e6b534",
+   "71764760ee5e",
+   "b441cd3bb972",
+   "4df21df891e2",
+   "89d72ed33bb3",
+   "2483560a9825",
+   "1c9692f31592"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "7f261ffd7950",
+   "fecha": "2026-12-22",
+   "titulo": "Anthropic lanza los nuevos modelos Claude Opus 5.6 y Sonnet 5.6",
+   "que_paso": "Anthropic presentó Claude Opus 5.6 y Sonnet 5.6, manteniendo los precios anteriores. Duplicaron temporalmente el límite de uso y aplicaron un reinicio gratuito para los suscriptores.",
+   "por_que_importa": "Tendrás acceso a modelos actualizados con mayor capacidad manteniendo tu tarifa actual.",
+   "seccion": "modelos",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "claude",
+    "modelos",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario"
+    }
+   ],
+   "confirmacion": 3,
+   "imagen": "https://i.blogs.es/16fbea/claude/840_560.jpeg"
+  },
+  {
+   "id": "71764760ee5e",
+   "fecha": "2026-12-22",
+   "titulo": "Comparte registros de agentes de código para investigar IA",
+   "que_paso": "Lanzaron una plataforma para subir y descargar registros reales de sesiones con agentes de programación como Claude Code y Codex. Todo el contenido está disponible en el dominio público de forma gratuita.",
+   "por_que_importa": "Permite acceder a datos reales de uso para estudiar y mejorar el funcionamiento de los asistentes de código.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude code",
+    "programación",
+    "gratis",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://commontraces.org/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "b441cd3bb972",
+   "fecha": "2026-12-22",
+   "titulo": "Usuarios cancelan su suscripción a Anthropic por nuevas restricciones",
+   "que_paso": "Un usuario de Hacker News decidió cancelar su suscripción a Anthropic. Esto ocurre tras las nuevas restricciones impuestas por la empresa en áreas como matemáticas, investigación, biología y seguridad.",
+   "por_que_importa": "Muestra el descontento de parte de la comunidad usuaria ante los cambios en las reglas de uso de las herramientas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51002983"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "4df21df891e2",
+   "fecha": "2026-12-22",
+   "titulo": "Buscan alternativas a Claude Code tras cambios en restricciones",
+   "que_paso": "Un usuario en Hacker News pregunta por alternativas a Claude Code. La duda surge porque ya no confía en la seguridad del código generado tras las recientes restricciones aplicadas por Anthropic.",
+   "por_que_importa": "Refleja que los cambios en las políticas de las plataformas hacen que algunos usuarios busquen otras opciones en el mercado.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude code",
+    "programación",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51002896"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "89d72ed33bb3",
+   "fecha": "2026-12-22",
+   "titulo": "Stardive: un agente de voz para operar el iPhone en tiempo real",
+   "que_paso": "Crearon Stardive, un agente controlado por voz que opera un teléfono iPhone en tiempo real directamente desde el dispositivo. El proyecto ya cuenta con cientos de estrellas en GitHub.",
+   "por_que_importa": "Permite interactuar y realizar acciones en el teléfono usando solo comandos de voz de manera local.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "voz",
+    "iphone",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/DanielOu1208/stardive"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/57b1fbe79b176987d24e2779b09b1885e310059a30ea74016e83a0a0a2367777/DanielOu1208/stardive"
+  },
+  {
+   "id": "2483560a9825",
+   "fecha": "2026-12-22",
+   "titulo": "Walk-In Skill: crea sitios web inmersivos con agentes de IA",
+   "que_paso": "Lanzaron Walk-In Skill, una herramienta gratuita para Claude Code, Codex y Cursor. Permite que tu agente de inteligencia artificial construya sitios web en formato tridimensional.",
+   "por_que_importa": "Te da la opción de pedirle a tu asistente que cree páginas web interactivas con diseño tridimensional.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude code",
+    "programación",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/Motionsites-AI/walk-in-skill"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/9f513ee5fa4a6403a49bf215aabe43e88db2489f59ebb6c00c70e4689aa1e9c7/Motionsites-AI/walk-in-skill"
+  },
+  {
+   "id": "1c9692f31592",
+   "fecha": "2026-12-22",
+   "titulo": "OpenAI destaca el rendimiento de Hebbia con GPT-6.3",
+   "que_paso": "OpenAI informó que la plataforma Hebbia utiliza GPT-6.3 Astra para obtener respuestas correctas utilizando una menor cantidad de pasos en sus procesos.",
+   "por_que_importa": "Muestra mejoras en la eficiencia al resolver tareas complejas de análisis de datos con modelos avanzados.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "modelos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "34ea1fa977bb",
+   "fecha": "2026-12-22",
+   "titulo": "Anthropic actualiza la constitución que guía el comportamiento de Claude",
+   "que_paso": "Anthropic realizó modificaciones en la llamada constitución de Claude. Este documento interno describe el carácter y los principios que busca la empresa al entrenar al asistente.",
+   "por_que_importa": "Define los valores y límites éticos con los que operará el asistente en sus respuestas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "claude",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Anthropic",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg"
+  }
+ ]
+}
