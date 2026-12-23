@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-22",
- "actualizado": "2026-12-22T17:56:41-03:00",
+ "actualizado": "2026-12-22T22:32:44-03:00",
  "brief": {
   "lo_mas_importante": [
    "Anthropic lanzó los nuevos modelos Claude Opus 5.6 y Sonnet 5.6, manteniendo los precios anteriores y duplicando temporalmente el límite de uso.",
@@ -390,6 +390,166 @@
    ],
    "confirmacion": 1,
    "imagen": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675"
+  },
+  {
+   "id": "beabcd4d735e",
+   "fecha": "2026-12-22",
+   "titulo": "Las restricciones del nuevo modelo de Anthropic bloquean la investigación familiar",
+   "que_paso": "Un usuario de Hacker News reportó que los filtros de seguridad de la nueva versión de Anthropic impiden procesar datos para armar un árbol genealógico familiar. La herramienta interrumpe la tarea debido a sus políticas de contenido.",
+   "por_que_importa": "Muestra las limitaciones prácticas que los filtros de seguridad de los modelos actuales pueden imponer en tareas cotidianas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51000903"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "bedc273aac99",
+   "fecha": "2026-12-22",
+   "titulo": "Physika: motor de física rápido para agentes de IA en Blender",
+   "que_paso": "Lanzaron Physika, un motor de física diseñado para agentes de IA en Blender. Permite calcular cuerpos rígidos, fracturas y destrucción hasta 15 veces más rápido que el proceso tradicional de Blender.",
+   "por_que_importa": "Facilita tareas avanzadas de simulación y diseño 3D mediante automatización.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Blender",
+     "explicacion": "Programa gratuito y popular para crear gráficos y animaciones en tres dimensiones."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "video",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/voyager-so/physika"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/57af46e41012edb3fbe8a31a771e5b38ba52d22e1423f67d1b6db38b0d854f76/voyager-so/physika"
+  },
+  {
+   "id": "ee5cf2096821",
+   "fecha": "2026-12-22",
+   "titulo": "Nuevos modelos de Anthropic y sus restricciones de uso",
+   "que_paso": "El canal Fireship analizó el lanzamiento de las nuevas versiones de los modelos de Anthropic. El video repasa sus capacidades y examina la creciente lista de acciones que las IAs se niegan a realizar.",
+   "por_que_importa": "Permite ver en video un resumen rápido sobre las capacidades y límites de los modelos recientes de Anthropic.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Fireship",
+     "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg"
+  },
+  {
+   "id": "a69e19d160c2",
+   "fecha": "2026-12-22",
+   "titulo": "Cognition lleva su asistente de programación Devin a iPhone y iPad",
+   "que_paso": "Cognition adaptó su agente de programación Devin para dispositivos móviles de Apple. Los desarrolladores ahora pueden delegar tareas de código, revisar solicitudes y fusionar cambios directamente desde un iPhone o iPad.",
+   "por_que_importa": "Permite gestionar tareas de programación a distancia sin necesidad de usar un computador.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "programación",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004"
+  },
+  {
+   "id": "6fbcb0723d73",
+   "fecha": "2026-12-22",
+   "titulo": "Instinct se convierte en el primer agente de IA integrado en Amazon",
+   "que_paso": "El asistente de IA Instinct comenzó a sugerir productos del catálogo de Amazon dentro de sus conversaciones en aplicaciones de mensajería. Amazon permitió la entrada de este asistente externo bajo sus propias condiciones comerciales.",
+   "por_que_importa": "Muestra cómo los asistentes de IA empiezan a integrarse de forma directa con grandes tiendas online para realizar compras.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/5565de/agentes/840_560.jpeg"
+  },
+  {
+   "id": "1ff03bb8bf58",
+   "fecha": "2026-12-22",
+   "titulo": "Minimax-h3 Singularity V3: nuevo modelo de generación de video",
+   "que_paso": "Publicaron Minimax-h3 Singularity V3, un modelo de inteligencia artificial enfocado en transformar imágenes en video. Está entrenado para mejorar el movimiento dinámico, la calidad visual y la compatibilidad con audio.",
+   "por_que_importa": "Ofrece una opción orientada a la creación de contenido audiovisual a partir de imágenes fijas.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "video",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/DataifyResearch/Minimax-h3_Singularity_V3.png"
+  },
+  {
+   "id": "54e59e78cd45",
+   "fecha": "2026-12-22",
+   "titulo": "Anthropic analiza los resultados de pausar la investigación en autorregulación",
+   "que_paso": "Anthropic publicó los aprendizajes obtenidos tras retrasar durante 14 días la investigación de capacidades avanzadas en uno de sus nuevos modelos de inteligencia artificial.",
+   "por_que_importa": "Refleja las medidas de precaución que las empresas de IA aplican antes de lanzar nuevas tecnologías al mercado.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Anthropic",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg"
   }
  ]
 }
