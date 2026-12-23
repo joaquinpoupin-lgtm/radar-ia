@@ -1,0 +1,224 @@
+{
+ "fecha": "2026-12-23",
+ "actualizado": "2026-12-23T07:38:26-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Claude lanzó una función beta para crear modelos tridimensionales a partir de descripciones y actualizó su documento interno de principios éticos.",
+   "Google actualizó su sistema Gemini con un nuevo entrenamiento y mejores controles de seguridad para sus agentes.",
+   "Mistral AI creó un equipo de investigación científica para desarrollar modelos abiertos orientados a la física, la química y las matemáticas."
+  ],
+  "ids": [
+   "89ef39eb0c8b",
+   "1f2a872a86ba",
+   "b25022c8760d",
+   "bc5ac5f251f8",
+   "4e4c9c2f23d0",
+   "1542d824c7c6",
+   "ed3188b21285",
+   "eccbada95826",
+   "34ea1fa977bb",
+   "a3020c32e904"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "1f2a872a86ba",
+   "fecha": "2026-12-23",
+   "titulo": "Cloudflare elimina la afirmación de que no entrenan LLMs con datos de clientes",
+   "que_paso": "Cloudflare quitó de su página la frase que aseguraba que no usaban los datos de los clientes para entrenar modelos. Ahora no está claro si entrenan LLMs con esa información.",
+   "por_que_importa": "Los usuarios deben preguntarse si sus datos pueden ser reutilizados para entrenar IA después de la actualización.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "LLM",
+     "explicacion": "Modelo de lenguaje grande, una IA que genera texto."
+    }
+   ],
+   "etiquetas": [
+    "cloudflare",
+    "datos",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51016411"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "b25022c8760d",
+   "fecha": "2026-12-23",
+   "titulo": "Mistral amplía planes Vibe con opción Max de $1,800 al mes",
+   "que_paso": "Mistral añadió al portafolio de Vibe un plan Max que cuesta $1,800 mensuales, además de los niveles Free, Pro, Team y Enterprise. El plan Max incluye uso intensivo y características avanzadas.",
+   "por_que_importa": "Los usuarios que necesitan mucho procesamiento de IA pueden considerar este nivel premium para obtener mayor capacidad.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "mistral",
+    "vibe",
+    "de pago"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://mistral.ai/pricing/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
+  },
+  {
+   "id": "bc5ac5f251f8",
+   "fecha": "2026-12-23",
+   "titulo": "Google actualiza Gemini con entrenamiento posterior y agentes seguros",
+   "que_paso": "El equipo de Google volvió a entrenar Gemini, mejoró la seguridad de los agentes y lo probó diariamente con 100,000 ingenieros. La actualización busca mayor robustez y capacidad de uso.",
+   "por_que_importa": "Los usuarios de Gemini tendrán un modelo más estable y con mejores controles de seguridad.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Programas de IA que realizan tareas autónomas."
+    }
+   ],
+   "etiquetas": [
+    "google",
+    "gemini",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg"
+  },
+  {
+   "id": "4e4c9c2f23d0",
+   "fecha": "2026-12-23",
+   "titulo": "ZDTaichu5.1-4B, modelo multimodal para entender el mundo físico",
+   "que_paso": "Se lanzó en GitHub ZDTaichu5.1-4B, un modelo fundacional multimodal que combina visión y texto para comprender acciones en entornos físicos y de largo horizonte. El proyecto tiene 845 estrellas y está escrito en Python.",
+   "por_que_importa": "Puede servir a desarrolladores que quieran crear IA capaz de interpretar escenas y planificar acciones en el mundo real.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "multimodal",
+     "explicacion": "Modelo que procesa varios tipos de datos, como texto e imágenes, al mismo tiempo."
+    },
+    {
+     "termino": "fundacional",
+     "explicacion": "Base para construir aplicaciones especializadas."
+    }
+   ],
+   "etiquetas": [
+    "zdtachui",
+    "modelo",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/35dcd8fb61d3d91b862ae710183b1f87caf20a1ad8889adab54cae4f451235d3/Taichu-AI/ZDTaichu5.1-4B"
+  },
+  {
+   "id": "1542d824c7c6",
+   "fecha": "2026-12-23",
+   "titulo": "Ponytail, skill de JavaScript que hace que Claude actúe como desarrollador senior perezoso",
+   "que_paso": "Ponytail es un skill de JavaScript que se integra con Claude Code y Codex, y le indica al agente que adopte la mentalidad de un desarrollador senior poco activo. La herramienta está disponible en GitHub con 219 estrellas.",
+   "por_que_importa": "Los usuarios de Claude pueden probar este skill para obtener respuestas de código más rápidas y con menos supervisión.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "skill",
+     "explicacion": "Conjunto de instrucciones que amplía la capacidad de un agente IA."
+    },
+    {
+     "termino": "Claude Code",
+     "explicacion": "Entorno de Anthropic que permite a Claude generar y ejecutar código."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "skill",
+    "javascript"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/casoukmilert/ponytail"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/b59564e23d91c105ea300ca65144829b0b7a0d5bb8b5268fd909f72f5ca5e3b8/casoukmilert/ponytail"
+  },
+  {
+   "id": "ed3188b21285",
+   "fecha": "2026-12-23",
+   "titulo": "Cómo sacarle el máximo provecho a Opus 5.6",
+   "que_paso": "El blog de Claude explica cómo usar Opus 5.6 para trabajos más grandes, trabajar con dibujos y capturas, y controlar ejecuciones largas. Ofrece pasos para mantener el rendimiento.",
+   "por_que_importa": "Los usuarios pueden optimizar su uso de Opus y evitar bloqueos en tareas extensas.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Opus",
+     "explicacion": "Herramienta de Claude para procesamiento de prompts complejos."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "opus",
+    "tips"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/og.png"
+  },
+  {
+   "id": "eccbada95826",
+   "fecha": "2026-12-23",
+   "titulo": "Claude 3D Builds permite crear modelos 3D a partir de ideas",
+   "que_paso": "Claude lanzó la función beta 3D Builds, que transforma descripciones en modelos 3D listos para imprimir o usar en diseño. Está disponible en fase beta.",
+   "por_que_importa": "Facilita a usuarios sin experiencia en CAD generar objetos físicos rápidamente.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "beta",
+     "explicacion": "Versión preliminar que aún está en pruebas."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "3d",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Claude (blog)",
+     "url": "https://claude.com/resources/articles/claude-3d-builds"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og"
+  }
+ ]
+}
