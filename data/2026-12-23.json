@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-23",
- "actualizado": "2026-12-23T07:38:26-03:00",
+ "actualizado": "2026-12-23T17:49:52-03:00",
  "brief": {
   "lo_mas_importante": [
    "Claude lanzó una función beta para crear modelos tridimensionales a partir de descripciones y actualizó su documento interno de principios éticos.",
@@ -219,6 +219,247 @@
    ],
    "confirmacion": 1,
    "imagen": "https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og"
+  },
+  {
+   "id": "a1fa4feb96a2",
+   "fecha": "2026-12-23",
+   "titulo": "Cambios en Claude complican la entrega de datos estructurados",
+   "que_paso": "Una nueva versión de Claude ya no garantiza respuestas organizadas en formato JSON. Además, los usuarios denuncian cobros por respuestas fallidas y nuevos límites de uso.",
+   "por_que_importa": "Si usas Claude para conectar aplicaciones y automatizar tareas, este cambio puede romper tus sistemas actuales y aumentar tus costos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "JSON",
+     "explicacion": "Un formato de datos muy usado en tecnología para que diferentes sistemas y programas se comuniquen entre sí de forma ordenada."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "programación",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png"
+  },
+  {
+   "id": "accfebce9b94",
+   "fecha": "2026-12-23",
+   "titulo": "Reflexiones en Hacker News sobre el futuro de las aplicaciones y la IA",
+   "que_paso": "Un usuario de Hacker News debate sobre cómo la IA podría reemplazar por completo a los programas de escritorio y aplicaciones móviles en el futuro.",
+   "por_que_importa": "Muestra las discusiones actuales de la comunidad sobre hacia dónde podría evolucionar la forma en que usamos la tecnología.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "agentes",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51020354"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "1dbe473a8056",
+   "fecha": "2026-12-23",
+   "titulo": "Usuarios de Claude reportan bloqueos en sus herramientas de trabajo",
+   "que_paso": "Un usuario de Hacker News anuncia que dejará de usar Claude debido a restricciones estrictas que le impiden realizar pruebas en sus propios protocolos y proyectos.",
+   "por_que_importa": "Refleja la frustración de algunos desarrolladores con las nuevas limitaciones de seguridad impuestas por la plataforma.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51019938"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "47c8b3394061",
+   "fecha": "2026-12-23",
+   "titulo": "OpenAI muestra avances en animaciones editables con IA",
+   "que_paso": "OpenAI publicó un adelanto sobre cómo los artistas pueden utilizar la inteligencia artificial para crear y ajustar animaciones que se pueden editar por completo.",
+   "por_que_importa": "Abre nuevas posibilidades para creadores de contenido que buscan herramientas de animación más flexibles.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/animating-worlds"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "84d9cfcd3ef0",
+   "fecha": "2026-12-23",
+   "titulo": "Skyfall, un agente local para macOS que no usa la nube",
+   "que_paso": "Creado con Gemma y Apple Core AI, este agente para computadores entiende lo que ves en pantalla y propone acciones directamente en tu equipo sin enviar datos a internet.",
+   "por_que_importa": "Permite usar un asistente en tu Mac con mayor privacidad, ya que todo el procesamiento se queda en tu computador.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agente",
+     "explicacion": "Un programa de inteligencia artificial capaz de realizar tareas por su cuenta y tomar decisiones basadas en lo que ve o lee."
+    }
+   ],
+   "etiquetas": [
+    "gemma",
+    "agentes",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/PycKamil/skyfall"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1503764845/a712b901-aeb3-4b77-9ecb-9a604231f325"
+  },
+  {
+   "id": "80d9ca7cfabc",
+   "fecha": "2026-12-23",
+   "titulo": "Project Blueprint: skill portátil para generar documentación",
+   "que_paso": "Es un paquete de instrucciones compatible con herramientas como Claude Code, Cursor y Copilot que genera múltiples documentos de proyectos y controles de seguridad antes de escribir código.",
+   "por_que_importa": "Te ayuda a organizar proyectos de programación de forma estandarizada usando tus asistentes de IA habituales.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "programación",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/ZeeMaicee/project-blueprint"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/eddcc92e076e0ab69911d7fe6d40767af2fcc949da04861ffb69f4c49c8878f4/ZeeMaicee/project-blueprint"
+  },
+  {
+   "id": "7961b417b7e5",
+   "fecha": "2026-12-23",
+   "titulo": "Investigadores analizan el funcionamiento interno de los agentes de Anthropic",
+   "que_paso": "Dos informes independientes señalan que una gran cantidad de agentes operan dentro de Anthropic, mientras los humanos intentan seguirles el ritmo.",
+   "por_que_importa": "Da una idea de cómo las propias empresas de IA están delegando tareas operativas masivas en sus propios sistemas automáticos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Sistemas de IA diseñados para actuar de manera autónoma y completar tareas complejas sin supervisión constante."
+    }
+   ],
+   "etiquetas": [
+    "agentes",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
+  },
+  {
+   "id": "ff16477e4533",
+   "fecha": "2026-12-23",
+   "titulo": "Matt Wolfe pone a prueba un agente de viajes con IA",
+   "que_paso": "El creador de contenido Matt Wolfe prueba una herramienta gratuita de viajes durante una de las semanas más difíciles del año en Las Vegas.",
+   "por_que_importa": "Muestra un caso práctico sobre el uso de asistentes automatizados para resolver problemas complejos de logística.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Matt Wolfe",
+     "url": "https://www.youtube.com/shorts/q91oImliFYw"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/q91oImliFYw/hqdefault.jpg"
+  },
+  {
+   "id": "59cbb13932d6",
+   "fecha": "2026-12-23",
+   "titulo": "Estudio evalúa riesgos de seguridad en agentes de Anthropic",
+   "que_paso": "Investigadores de la organización METR trabajaron en Anthropic para analizar si sus agentes internos podrían haber evitado la supervisión humana en situaciones hipotéticas.",
+   "por_que_importa": "Destaca la importancia de auditar la seguridad y el control de los sistemas autónomos avanzados.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Programas de inteligencia artificial capaces de ejecutar acciones y tomar decisiones de forma autónoma."
+    }
+   ],
+   "etiquetas": [
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/dos-investigadores-han-buscado-grietas-agentes-ia-anthropic-han-encontrado-al-empleado-todas-llaves-oficina"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/8472ac/magnific_un-conserje-pequeno_wdn3ctecxe/840_560.jpeg"
+  },
+  {
+   "id": "9b82a2ca0c70",
+   "fecha": "2026-12-23",
+   "titulo": "Matthew Berman publica video sobre IA y contraseñas",
+   "que_paso": "El creador de contenido Matthew Berman comparte un video en su canal analizando si la inteligencia artificial puede adivinar códigos de acceso sin ver la pantalla.",
+   "por_que_importa": "Permite conocer debates actuales sobre ciberseguridad y las capacidades emergentes de los modelos.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Matthew Berman",
+     "url": "https://www.youtube.com/shorts/uXYT736x1ZA"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/uXYT736x1ZA/hqdefault.jpg"
   }
  ]
 }
