@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-23",
- "actualizado": "2026-12-23T17:49:52-03:00",
+ "actualizado": "2026-12-23T22:39:21-03:00",
  "brief": {
   "lo_mas_importante": [
    "Claude lanzó una función beta para crear modelos tridimensionales a partir de descripciones y actualizó su documento interno de principios éticos.",
@@ -460,6 +460,132 @@
    ],
    "confirmacion": 1,
    "imagen": "https://i.ytimg.com/vi/uXYT736x1ZA/hqdefault.jpg"
+  },
+  {
+   "id": "a2b4d40c2b16",
+   "fecha": "2026-12-23",
+   "titulo": "Discusión en Hacker News sobre restricciones en modelos de OpenAI",
+   "que_paso": "Un usuario de Hacker News señala que un modelo de OpenAI se negó a resolver un desafío simple de seguridad. Según la opinión, esto muestra que las restricciones excesivas también afectan a las herramientas de esta empresa.",
+   "por_que_importa": "Muestra que los usuarios experimentan limitaciones similares en los modelos de distintas marcas al realizar tareas técnicas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51027707"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "c77a431e907f",
+   "fecha": "2026-12-23",
+   "titulo": "Nuevo modelo Claude Opus 5.6 enfocado en código y diseño",
+   "que_paso": "Anthropic lanzó Claude Opus y Sonnet 5.6 para programación, diseño y creación de objetos en 3D. Creadores de contenido pusieron a prueba el modelo construyendo juegos y editores de video con resultados mixtos.",
+   "por_que_importa": "Ofrece nuevas capacidades para desarrollo y diseño, aunque requiere revisión constante de sus respuestas.",
+   "seccion": "modelos",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "programación",
+    "imagen"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Matthew Berman",
+     "url": "https://www.youtube.com/watch?v=8uLH3ik23T0"
+    },
+    {
+     "nombre": "Product Hunt (IA)",
+     "url": "https://www.producthunt.com/products/claude"
+    },
+    {
+     "nombre": "Matt Wolfe",
+     "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs"
+    }
+   ],
+   "confirmacion": 3,
+   "imagen": "https://i.ytimg.com/vi/8uLH3ik23T0/hqdefault.jpg"
+  },
+  {
+   "id": "9e3506119085",
+   "fecha": "2026-12-23",
+   "titulo": "Orca: herramienta para ejecutar múltiples bots de IA en paralelo",
+   "que_paso": "Lanzaron Orca en GitHub, una herramienta en Python para ejecutar múltiples bots usando suscripciones propias como Claude Code, Codex y Grok. Permite gestionar sesiones paralelas y ver la flota desde el celular.",
+   "por_que_importa": "Permite centralizar y coordinar diferentes asistentes de IA desde una misma interfaz.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/khang99kl/orca"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/015cef80b6f0dc5d006f7583b315cb459d703ea6135b6cfd2458c07db07d2026/khang99kl/orca"
+  },
+  {
+   "id": "0ab801a7b36f",
+   "fecha": "2026-12-23",
+   "titulo": "Datasette Edit añade funciones de exploración asistidas por IA",
+   "que_paso": "Datasette Edit lanzó una plataforma para manipular archivos de bases de datos directamente en el navegador. Incorpora de forma opcional funciones de exploración y limpieza impulsadas por inteligencia artificial.",
+   "por_que_importa": "Facilita la limpieza y el análisis de bases de datos locales sin salir del navegador web.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "bases de datos",
+     "explicacion": "Sistemas organizados para almacenar y consultar grandes cantidades de información."
+    }
+   ],
+   "etiquetas": [
+    "herramientas",
+    "datos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "fa035a94507e",
+   "fecha": "2026-12-23",
+   "titulo": "Sam Altman propone crear una agencia federal para la seguridad de la IA",
+   "que_paso": "El líder de OpenAI propuso la creación de una nueva agencia gubernamental en Estados Unidos. Señaló que la seguridad de los modelos actuales requiere la atención directa del gobierno porque ya superan a las personas en algunas áreas.",
+   "por_que_importa": "Refleja el debate de los líderes de la industria sobre la necesidad de mayor supervisión estatal en el desarrollo de la tecnología.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "seguridad",
+    "leyes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
   }
  ]
 }
