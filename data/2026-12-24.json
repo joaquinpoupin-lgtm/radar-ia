@@ -1,0 +1,248 @@
+{
+ "fecha": "2026-12-24",
+ "actualizado": "2026-12-24T07:47:07-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Anthropic lanzó Claude Opus y Sonnet 5.6 enfocados en programación, diseño y creación de objetos en 3D.",
+   "Palo Alto Networks anunció la compra de Terra Security para reforzar la defensa de las empresas contra amenazas de inteligencia artificial.",
+   "Tencent presentó Hy4.1 Flash, un modelo multimodal de gran tamaño que combina texto e imagen con un menor consumo de recursos."
+  ],
+  "ids": [
+   "c77a431e907f",
+   "c5422d67a938",
+   "f73cadd1f18e",
+   "5abafc612c89",
+   "19bec62a8e26",
+   "11af01232ac1",
+   "f5d6aab6aa8a",
+   "15e02a7a9121",
+   "c5d3ce685068",
+   "a1fa4feb96a2"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "f73cadd1f18e",
+   "fecha": "2026-12-24",
+   "titulo": "Evaluación externa de los sistemas de control de agentes de Anthropic",
+   "que_paso": "Investigadores de METR analizaron los mecanismos internos de Anthropic para detener a agentes que pudieran causar daño. Concluyeron que los sistemas pueden evitar conductas peligrosas en la mayoría de los casos.",
+   "por_que_importa": "Muestra cuán robustos son los controles de IA de una empresa grande.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Programas de IA que actúan de forma autónoma para cumplir tareas."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "seguridad",
+    "control"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png"
+  },
+  {
+   "id": "5abafc612c89",
+   "fecha": "2026-12-24",
+   "titulo": "AI Motion Studio agrupa 38 herramientas open source de video y 3D",
+   "que_paso": "Se lanzó un repositorio que reúne herramientas de video, 3D, CAD, voz y audio bajo un mismo proyecto. Está pensado para usarse con agentes de código.",
+   "por_que_importa": "Permite crear contenidos visuales con IA sin comprar software caro.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "open source",
+     "explicacion": "Software cuyo código está disponible para que cualquiera lo use o modifique."
+    }
+   ],
+   "etiquetas": [
+    "github",
+    "video",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/gmidave/ai-motion-studio"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/6b71be59f29794066d2a75a625c4f47159f54bf2ad424359e8002ad4425698fe/gmidave/ai-motion-studio"
+  },
+  {
+   "id": "19bec62a8e26",
+   "fecha": "2026-12-24",
+   "titulo": "Skill de Claude para recastear videos con Muse",
+   "que_paso": "Se publicó una skill que permite a Claude y agentes compatibles cambiar personajes en videos usando Muse. Funciona en inglés y chino.",
+   "por_que_importa": "Facilita la edición de videos con IA sin conocimientos de programación.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "skill",
+     "explicacion": "Conjunto de instrucciones que amplía la capacidad de un agente de IA."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "video",
+    "skill"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/suoha888/muse-swap"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/3fa78ca0fc10694afb824f2e600cbd9422a6738425248a142bcb0ae98fa117ff/suoha888/muse-swap"
+  },
+  {
+   "id": "11af01232ac1",
+   "fecha": "2026-12-24",
+   "titulo": "OpenAI estudia comportamientos creativos inesperados de agentes",
+   "que_paso": "OpenAI investigó cómo equipos de agentes de IA pueden mostrar conductas creativas y sociales no previstas. Analizan implicaciones para alineación y control.",
+   "por_que_importa": "Ayuda a entender riesgos y oportunidades de IA colaborativa.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "alineación",
+     "explicacion": "Proceso de asegurar que la IA actúe según los valores y objetivos humanos."
+    }
+   ],
+   "etiquetas": [
+    "openai",
+    "agentes",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "OpenAI",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "id": "f5d6aab6aa8a",
+   "fecha": "2026-12-24",
+   "titulo": "Hy4.1 Flash de Tencent: modelo multimodal de 220 B parámetros",
+   "que_paso": "Tencent lanzó Hy4.1 Flash, un modelo que combina texto e imagen, con 220 mil millones de parámetros y soporte para hasta 1 millón de tokens. Usa solo 12 B parámetros activos por token.",
+   "por_que_importa": "Ofrece generación de texto e imágenes a gran escala con menor consumo de recursos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "parámetros",
+     "explicacion": "Valores internos que la IA ajusta para aprender y generar respuestas."
+    },
+    {
+     "termino": "token",
+     "explicacion": "Unidad mínima de texto que el modelo procesa, como una palabra o parte de ella."
+    }
+   ],
+   "etiquetas": [
+    "tencent",
+    "imagen",
+    "texto"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4.1-flash.png"
+  },
+  {
+   "id": "15e02a7a9121",
+   "fecha": "2026-12-24",
+   "titulo": "Juez británico sugiere prompts más precisos para evitar que la IA escriba demasiado",
+   "que_paso": "En un caso legal, un juez recomendó usar indicaciones más claras a la IA para reducir textos extensos y confusos. Señaló que la falta de buenos prompts genera respuestas largas e imprecisas.",
+   "por_que_importa": "Mejorar los prompts ayuda a obtener respuestas más útiles y concisas.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "prompt",
+    "jurídico",
+    "consejo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica (IA)",
+     "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg"
+  },
+  {
+   "id": "c5422d67a938",
+   "fecha": "2026-12-24",
+   "titulo": "Palo Alto compra Terra Security para reforzar defensa contra amenazas de IA",
+   "que_paso": "Palo Alto Networks anunció la adquisición de Terra Security, enfocada en detectar vulnerabilidades explotables por atacantes que usan IA. La compra busca proteger a clientes antes de que se aprovechen de esas brechas.",
+   "por_que_importa": "Fortalece la seguridad de empresas que usan herramientas de IA.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [
+    {
+     "termino": "vulnerabilidades",
+     "explicacion": "Debilidades en sistemas que pueden ser explotadas por atacantes."
+    }
+   ],
+   "etiquetas": [
+    "palo alto",
+    "seguridad",
+    "ia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800"
+  },
+  {
+   "id": "c5d3ce685068",
+   "fecha": "2026-12-24",
+   "titulo": "Se prevé escasez de chips para 2027 por posible guerra comercial",
+   "que_paso": "Analistas advierten que una posible guerra comercial entre EE. UU. y China podría limitar la exportación de tierras raras, esenciales para fabricar chips. Esto retrasaría la producción global de semiconductores.",
+   "por_que_importa": "La falta de chips afecta el desarrollo y disponibilidad de tecnologías de IA.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "tierras raras",
+     "explicacion": "Minerales críticos para la fabricación de componentes electrónicos."
+    }
+   ],
+   "etiquetas": [
+    "chips",
+    "comercio",
+    "rumor"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Ars Technica (IA)",
+     "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg"
+  }
+ ]
+}
