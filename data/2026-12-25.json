@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-25",
- "actualizado": "2026-12-25T07:55:56-03:00",
+ "actualizado": "2026-12-25T17:44:36-03:00",
  "brief": {
   "lo_mas_importante": [
    "Jensen Huang anunció que Nvidia se convertirá en una empresa de modelos de inteligencia artificial y alquilará sus chips.",
@@ -173,6 +173,215 @@
    ],
    "confirmacion": 1,
    "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+   "id": "bb1b0b527350",
+   "fecha": "2026-12-25",
+   "titulo": "Documentación pública de Inference Cooperative",
+   "que_paso": "Se publicaron los documentos para miembros de Inference Cooperative. Explican cómo unirse, usar el servicio y acceder a su catálogo de modelos.",
+   "por_que_importa": "Permite conocer las políticas y el acceso mediante API a este servicio.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "API",
+     "explicacion": "Un sistema que permite que diferentes programas de software se comuniquen entre sí."
+    }
+   ],
+   "etiquetas": [
+    "tendencias",
+    "api"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://docs.inference.coop/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "4f2ac1f04158",
+   "fecha": "2026-12-25",
+   "titulo": "Dudas en Hacker News sobre la política de privacidad de Anthropic",
+   "que_paso": "Un usuario de Hacker News cuestiona si Anthropic puede usar datos excluidos del entrenamiento para crear entornos de aprendizaje por refuerzo. Señala posibles contradicciones en sus políticas de privacidad.",
+   "por_que_importa": "Plantea dudas sobre cómo se manejan los datos privados de los usuarios incluso al desactivar el entrenamiento.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "aprendizaje por refuerzo",
+     "explicacion": "Un método donde la inteligencia artificial aprende a base de prueba y error mediante recompensas."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "claude",
+    "privacidad",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51050528"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "c56f67721112",
+   "fecha": "2026-12-25",
+   "titulo": "Lanzan t3os, un sistema operativo temprano para agentes de IA",
+   "que_paso": "Lanzaron t3os, un sistema operativo en fase alfa temprana para gestionar agentes de inteligencia artificial. Sus creadores advierten que aún es inestable y de código rudimentario.",
+   "por_que_importa": "Ofrece una herramienta experimental para controlar y organizar múltiples agentes de IA.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "fase alfa",
+     "explicacion": "Una etapa muy temprana de desarrollo donde el software suele tener errores y no está terminado."
+    }
+   ],
+   "etiquetas": [
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/pingdotgg/t3os"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1505398900/3a367e04-cdd8-436e-a63c-7a35049ebfd3"
+  },
+  {
+   "id": "ed83923066fc",
+   "fecha": "2026-12-25",
+   "titulo": "Cómo crear y lanzar plugins con ayuda de Claude Code",
+   "que_paso": "Simon Willison comparte su proceso para crear un complemento de Datasette usando plantillas y Claude Code. El resultado convierte datos numéricos en pequeños gráficos en línea.",
+   "por_que_importa": "Muestra un ejemplo práctico de uso de herramientas de asistencia para programar complementos.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude Code",
+     "explicacion": "Una herramienta de Anthropic para escribir y editar código directamente desde la terminal."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "b44deee0ab30",
+   "fecha": "2026-12-25",
+   "titulo": "Conjunto de habilidades de investigación para Claude Code y Codex",
+   "que_paso": "Publicaron un paquete con siete habilidades orientadas a la investigación académica usando Claude Code y Codex. Está disponible en GitHub en lenguaje Python.",
+   "por_que_importa": "Añade funciones especializadas para tareas de escritura e investigación académica.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "educación",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/CaoGongce02/insight-research-skills"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/a3ddaa538b2d6daf5d1323d8522be767c1209c9410266d28e25d15309bfc537c/CaoGongce02/insight-research-skills"
+  },
+  {
+   "id": "559dfe99a606",
+   "fecha": "2026-12-25",
+   "titulo": "Presentan el modelo multimodal Ling-3.3-flash",
+   "que_paso": "Presentaron Ling-3.3-flash, un modelo multimodal capaz de procesar texto, imágenes y video con una ventana de contexto de un millón de tokens. Cuenta con 560 mil millones de parámetros totales.",
+   "por_que_importa": "Ofrece una nueva opción con licencia MIT para manejar contenidos complejos en múltiples formatos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "multimodal",
+     "explicacion": "Capacidad de un sistema para entender y procesar distintos tipos de información, como texto, audio y video."
+    },
+    {
+     "termino": "tokens",
+     "explicacion": "Fragmentos de texto o datos que la inteligencia artificial procesa y lee."
+    }
+   ],
+   "etiquetas": [
+    "imagen",
+    "video",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png"
+  },
+  {
+   "id": "e0030dd62824",
+   "fecha": "2026-12-25",
+   "titulo": "Crean escena animada navideña usando Claude Opus",
+   "que_paso": "Simon Willison usó la versión Opus de Claude para generar una escena animada con una banda de pelícanos tocando villancicos. La animación incluye detalles ocultos dentro de la escena.",
+   "por_que_importa": "Ilustra el uso creativo de modelos avanzados para generar contenidos visuales y animados.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "imagen"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "2f7888b38015",
+   "fecha": "2026-12-25",
+   "titulo": "Guía de supervivencia para programar con asistencia de IA",
+   "que_paso": "Publicaron una guía en Hacker News con consejos para escribir código cuando los asistentes de inteligencia artificial cometen errores. Está pensada para desarrolladores que enfrentan fallos de los modelos de lenguaje.",
+   "por_que_importa": "Entrega consejos prácticos para lidiar con los errores frecuentes al usar herramientas de programación asistida.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "programación",
+    "tendencias"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://substackcdn.com/image/fetch/$s_!OGnv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png"
   }
  ]
 }
