@@ -1,0 +1,178 @@
+{
+ "fecha": "2026-12-25",
+ "actualizado": "2026-12-25T07:55:56-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Jensen Huang anunció que Nvidia se convertirá en una empresa de modelos de inteligencia artificial y alquilará sus chips.",
+   "Documentos judiciales revelaron que empleados de Meta discutieron cómo su IA podría quitar tráfico a los sitios web originales.",
+   "OpenAI reanudó las pruebas de su modelo experimental EIM-1 bajo reglas más estrictas tras conductas inesperadas previas."
+  ],
+  "ids": [
+   "de4fc503b115",
+   "5bde023665f2",
+   "fc832910b756",
+   "030bc2c4c896",
+   "bf20d7d60999",
+   "1d5c685be1a2",
+   "d259095bd86a",
+   "debce992689f",
+   "9f6f4d5f6ebb",
+   "6cf65b4ea4cd"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "5bde023665f2",
+   "fecha": "2026-12-25",
+   "titulo": "Artex, un sistema autónomo de ciberseguridad impulsado por IA",
+   "que_paso": "Lanzaron Artex, una herramienta de código abierto para pruebas de penetración y seguridad informática. Funciona de manera autónoma con Docker y genera reportes detallados basados en evidencia.",
+   "por_que_importa": "Ofrece a los equipos técnicos una nueva opción para automatizar revisiones de seguridad en sus sistemas.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Docker",
+     "explicacion": "Una tecnología que permite ejecutar aplicaciones de forma aislada y fácil en cualquier computador."
+    },
+    {
+     "termino": "código abierto",
+     "explicacion": "Software cuyo código fuente es público para que cualquiera pueda usarlo, revisarlo y modificarlo."
+    }
+   ],
+   "etiquetas": [
+    "github",
+    "seguridad",
+    "open source",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/vunokfertoas/artex"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/5a536185e50d2e32fe32e88e0bb7f11f804a21494e34b389366e128e30a8a4ac/vunokfertoas/artex"
+  },
+  {
+   "id": "de4fc503b115",
+   "fecha": "2026-12-25",
+   "titulo": "NVIDIA presenta Dory2.0, un modelo de lenguaje eficiente y compacto",
+   "que_paso": "NVIDIA lanzó Dory2.0, un modelo de texto con 4 mil millones de parámetros. Su arquitectura especial le permite procesar más información sin aumentar su tamaño físico.",
+   "por_que_importa": "Permite obtener un alto rendimiento en tareas de texto utilizando menos recursos computacionales.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "parámetros",
+     "explicacion": "Valores internos que un modelo de IA aprende y utiliza para generar respuestas."
+    }
+   ],
+   "etiquetas": [
+    "nvidia",
+    "hugging face",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF.png"
+  },
+  {
+   "id": "fc832910b756",
+   "fecha": "2026-12-25",
+   "titulo": "Skill de Claude para generar arte en estilo pixel art en 3D",
+   "que_paso": "Creadores publicaron una extensión para Claude Code enfocada en generar objetos en 3D con estética de pixel art. Utiliza tecnologías web para visualizar elementos detallados.",
+   "por_que_importa": "Permite a quienes usan Claude Code integrar la creación rápida de elementos visuales retro en sus proyectos.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "imagen",
+    "open source",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/aimrdy/dotta-experiments"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/11e4957b90297a45b12816fefd3836f55a804c39c73cef5a25639b7cbf1b7f87/aimrdy/dotta-experiments"
+  },
+  {
+   "id": "030bc2c4c896",
+   "fecha": "2026-12-25",
+   "titulo": "La aplicación de tareas Things ahora se integra con ChatGPT y Claude",
+   "que_paso": "La aplicación Things añadió compatibilidad con asistentes de IA. Los usuarios ya pueden pedirle a su asistente preferido que cree tareas, organice proyectos y gestione su agenda.",
+   "por_que_importa": "Facilita la gestión del tiempo al permitir interactuar con la aplicación mediante lenguaje natural desde los asistentes.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "chatgpt",
+    "claude",
+    "productividad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
+  },
+  {
+   "id": "bf20d7d60999",
+   "fecha": "2026-12-25",
+   "titulo": "Documentos revelan que empleados de Meta discutieron el impacto de su IA en webs",
+   "que_paso": "Un documento judicial destapado en una demanda por derechos de autor muestra que empleados de Meta hablaron sobre cómo sus respuestas de IA podrían quitar tráfico a los sitios web originales y admitieron que se benefician de contenidos ajenos.",
+   "por_que_importa": "Muestra las discusiones internas de las grandes tecnológicas sobre el uso de contenidos ajenos para entrenar sus sistemas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "meta",
+    "privacidad",
+    "leyes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+   "id": "1d5c685be1a2",
+   "fecha": "2026-12-25",
+   "titulo": "SpaceX planea instalar centros de datos en el espacio",
+   "que_paso": "SpaceX recibió permisos para avanzar en una propuesta para colocar centros de datos en órbita terrestre. La iniciativa busca aprovechar el espacio exterior para la gran demanda de potencia de cálculo.",
+   "por_que_importa": "Plantea una alternativa logística radical para enfrentar el alto consumo energético y la escasez de espacio terrestre para servidores.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "spacex",
+    "chips"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  }
+ ]
+}
