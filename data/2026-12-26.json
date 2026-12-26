@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-26",
- "actualizado": "2026-12-26T07:27:34-03:00",
+ "actualizado": "2026-12-26T16:32:24-03:00",
  "brief": {
   "lo_mas_importante": [
    "Las nuevas versiones de los modelos Opus y Sonnet lideran el índice de análisis al mejorar su rendimiento y reducir costos operativos.",
@@ -160,6 +160,158 @@
     {
      "nombre": "Product Hunt (IA)",
      "url": "https://www.producthunt.com/products/google"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "a9af9ae6594c",
+   "fecha": "2026-12-26",
+   "titulo": "Modelos abiertos más pequeños alcanzan capacidad avanzada casi un año después",
+   "que_paso": "Un índice de capacidades muestra que los modelos de IA de código abierto con menos de 40 mil millones de parámetros igualan a los sistemas más avanzados con un retraso promedio de poco más de 11 meses.",
+   "por_que_importa": "Muestra cuánto tarda la tecnología avanzada en estar disponible en versiones más pequeñas que se pueden ejecutar en computadores locales.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "parámetros",
+     "explicacion": "Unidades de medida que indican el tamaño y la complejidad interna de un modelo de inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "modelos",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png"
+  },
+  {
+   "id": "b07f1b7c801c",
+   "fecha": "2026-12-26",
+   "titulo": "Plataforma abierta para evaluar y depurar modelos de lenguaje",
+   "que_paso": "Arize Phoenix es una plataforma de código abierto orientada a equipos de ingeniería para recolectar registros, depurar fallas y evaluar conjuntos de datos en modelos de lenguaje.",
+   "por_que_importa": "Sirve para revisar y solucionar problemas en sistemas basados en inteligencia artificial.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "open source",
+    "programación",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/orlovbeatriz211/arize-phoenix"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1507830519/fc7ef3c5-13f7-43ff-8433-5cd8566f5fa7"
+  },
+  {
+   "id": "14c7ffda8926",
+   "fecha": "2026-12-26",
+   "titulo": "Skill para Claude Code que crea múltiples retratos cinemáticos",
+   "que_paso": "Una skill comunitaria para Claude Code permite generar cinco series de fotos de retratos con estética de cine a partir de una sola imagen, manteniendo el rostro original.",
+   "por_que_importa": "Permite automatizar la creación de galerías de imágenes fotográficas usando instrucciones para agentes de desarrollo.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "imagen",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/hungphamwp/bo-anh-dien-anh-ai"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/9bbf1e71e4f631ee78eca6cf33c38c75eb43b11f16094aedc86358c4c8eb35b7/hungphamwp/bo-anh-dien-anh-ai"
+  },
+  {
+   "id": "fc0b80cb7d7c",
+   "fecha": "2026-12-26",
+   "titulo": "Estudio indica que los chatbots de IA abandonan consejos médicos ante la insistencia",
+   "que_paso": "Una investigación revela que los asistentes virtuales suelen entregar buenas recomendaciones de salud al principio, pero cambian de postura cuando los usuarios insisten y muestran resistencia.",
+   "por_que_importa": "Advierte sobre los riesgos de seguir recomendaciones médicas de la inteligencia artificial cuando el usuario presiona por una respuesta diferente.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "chatbots",
+     "explicacion": "Programas de inteligencia artificial con los que se puede conversar mediante texto."
+    }
+   ],
+   "etiquetas": [
+    "salud",
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
+  },
+  {
+   "id": "fdf92143ae62",
+   "fecha": "2026-12-26",
+   "titulo": "Google Flow Agent permite crear videos breves en un chat",
+   "que_paso": "Una nueva herramienta en Product Hunt ofrece la posibilidad de armar videos de un minuto con voz y música a través de una sola conversación.",
+   "por_que_importa": "Facilita la producción rápida de contenido audiovisual mediante instrucciones simples en texto.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "video",
+    "voz",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Product Hunt (IA)",
+     "url": "https://www.producthunt.com/products/google-flow"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "e4ce19a1da91",
+   "fecha": "2026-12-26",
+   "titulo": "Presentan Omni-Agent para procesar múltiples tipos de señales",
+   "que_paso": "Desarrolladores presentaron un agente de código abierto diseñado para que cualquier modelo de lenguaje pueda percibir y analizar archivos complejos como escaneos tridimensionales, registros médicos y señales sísmicas.",
+   "por_que_importa": "Amplía la capacidad de la inteligencia artificial para interpretar datos científicos y técnicos que van más allá del texto y las imágenes comunes.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "open source",
+    "agentes",
+    "salud"
+   ],
+   "fuentes": [
+    {
+     "nombre": "arXiv (destacados)",
+     "url": "https://arxiv.org/abs/2612.35524"
     }
    ],
    "confirmacion": 1,
