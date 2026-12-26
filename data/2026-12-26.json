@@ -1,0 +1,169 @@
+{
+ "fecha": "2026-12-26",
+ "actualizado": "2026-12-26T07:27:34-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Las nuevas versiones de los modelos Opus y Sonnet lideran el índice de análisis al mejorar su rendimiento y reducir costos operativos.",
+   "Lanzaron Google Flow Agent, una herramienta que permite generar videos cortos con voz y música a través de una sola conversación.",
+   "Un experto de Anthropic recomienda limpiar regularmente las reglas internas de los modelos recientes para evitar que se bloqueen por exceso de restricciones."
+  ],
+  "ids": [
+   "c95cdd6caf15",
+   "e5b98728d44a",
+   "dd8a7e0f9141",
+   "fd1532bd72be",
+   "1c15f5b53296",
+   "bb1b0b527350",
+   "4f2ac1f04158",
+   "c56f67721112",
+   "ed83923066fc",
+   "b44deee0ab30"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "c95cdd6caf15",
+   "fecha": "2026-12-26",
+   "titulo": "Investigan cómo actúan modelos de IA al conversar entre copias de sí mismos",
+   "que_paso": "Un usuario probó a dejar modelos de Mistral y xAI conversando libremente entre copias de sí mismos. El experimento analiza qué ocurre en estas interacciones sin intervención humana.",
+   "por_que_importa": "Permite entender mejor el comportamiento autónomo de la inteligencia artificial en conversaciones sin supervisión.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelos",
+     "explicacion": "Sistemas de inteligencia artificial entrenados para procesar y generar texto."
+    }
+   ],
+   "etiquetas": [
+    "mistral",
+    "xai",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot"
+  },
+  {
+   "id": "e5b98728d44a",
+   "fecha": "2026-12-26",
+   "titulo": "Herramienta gratuita para que la inteligencia artificial cree sitios web cinemáticos",
+   "que_paso": "Lanzaron una skill gratuita para Claude Code, Codex y Cursor creada por MotionSites. Permite que un agente de inteligencia artificial construya sitios web con diez diseños de desplazamiento interactivo.",
+   "por_que_importa": "Facilita la creación de páginas web con efectos visuales avanzados usando instrucciones simples.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "skill",
+     "explicacion": "Paquete de instrucciones que le enseña a un sistema de inteligencia artificial a realizar una tarea específica."
+    },
+    {
+     "termino": "agente",
+     "explicacion": "Programa de inteligencia artificial capaz de ejecutar tareas de forma más autónoma."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "cursor",
+    "gratis",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/Motionsites-AI/cinematic-scroll"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/b3f24ea43d7b569b37517a65e66eed128aacf18278fe91bbd68187b191a0a0f1/Motionsites-AI/cinematic-scroll"
+  },
+  {
+   "id": "dd8a7e0f9141",
+   "fecha": "2026-12-26",
+   "titulo": "Consejo para evitar que los modelos de inteligencia artificial se bloqueen con tantas reglas",
+   "que_paso": "Un experto de Anthropic señala que los modelos avanzados más recientes son demasiado estrictos con las normas y restricciones. Recomienda limpiar regularmente las reglas que el propio sistema crea para no afectar la productividad.",
+   "por_que_importa": "Ayuda a que la inteligencia artificial no rechace tareas por exceso de precauciones innecesarias.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelo",
+     "explicacion": "Sistema de inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "claude",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "fd1532bd72be",
+   "fecha": "2026-12-26",
+   "titulo": "Nuevas versiones de modelos de Claude lideran índice de análisis de inteligencia artificial",
+   "que_paso": "Las nuevas versiones de Opus y Sonnet subieron sus puntuaciones en rendimiento según el índice Artificial Analysis. Opus 5.6 incrementó su puntaje y redujo costos operativos en comparación con versiones anteriores.",
+   "por_que_importa": "Muestra el avance en la potencia y eficiencia de los modelos disponibles para los usuarios.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelo",
+     "explicacion": "Sistema de inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn.sanity.io/images/6vfeftx9/articles/8b221d9b841918cda4f74bb6df8fa6a1eae530c6-1254x1254.png?w=1200&auto=format"
+  },
+  {
+   "id": "1c15f5b53296",
+   "fecha": "2026-12-26",
+   "titulo": "Herramienta para crear videos cortos con voz y música en un chat",
+   "que_paso": "Lanzaron Google Flow Agent en Product Hunt. Permite generar un video de sesenta segundos con voz y música a través de una sola conversación.",
+   "por_que_importa": "Permite producir contenido audiovisual rápido mediante instrucciones de texto.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agente",
+     "explicacion": "Sistema de inteligencia artificial que realiza acciones automatizadas."
+    }
+   ],
+   "etiquetas": [
+    "google",
+    "video",
+    "voz"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Product Hunt (IA)",
+     "url": "https://www.producthunt.com/products/google"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  }
+ ]
+}
