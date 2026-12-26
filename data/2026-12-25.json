@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-25",
- "actualizado": "2026-12-25T17:44:36-03:00",
+ "actualizado": "2026-12-25T22:27:59-03:00",
  "brief": {
   "lo_mas_importante": [
    "Jensen Huang anunció que Nvidia se convertirá en una empresa de modelos de inteligencia artificial y alquilará sus chips.",
@@ -382,6 +382,173 @@
    ],
    "confirmacion": 1,
    "imagen": "https://substackcdn.com/image/fetch/$s_!OGnv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png"
+  },
+  {
+   "id": "5082d9e61b7c",
+   "fecha": "2026-12-25",
+   "titulo": "Lanzan paquete de habilidades para agentes de programación en GitHub",
+   "que_paso": "Un usuario publicó un conjunto de instrucciones en GitHub diseñado para agentes de programación. El proyecto acumula más de cuatrocientas estrellas de la comunidad.",
+   "por_que_importa": "Permite añadir nuevas capacidades a los asistentes de programación.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "github",
+    "programación",
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/gwevans/skills"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/b9ad3f98d1fd515059848cc2c4ab6928882aaed8ceb40d2ce660b3bd9b6a8bd3/gwevans/skills"
+  },
+  {
+   "id": "e7867a6df531",
+   "fecha": "2026-12-25",
+   "titulo": "Herramienta de IA para transformar videos en formato vertical",
+   "que_paso": "Crearon un complemento en Python para Claude, Codex, Gemini y Cursor. Convierte videos de una persona hablando en un video terminado con subtítulos, efectos y música.",
+   "por_que_importa": "Ayuda a editar videos rápidamente desde distintas plataformas de desarrollo y asistencia.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Python",
+     "explicacion": "Lenguaje de programación usado para crear software y herramientas tecnológicas."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "gemini",
+    "video",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/aminulzisan/kinetic-reel-editor"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/d235cbd18c5ba7f22f5492e1d3ef8e947d9aeb4764a387c314bbf9a47b3e0eec/aminulzisan/kinetic-reel-editor"
+  },
+  {
+   "id": "c29ce0efef08",
+   "fecha": "2026-12-25",
+   "titulo": "Investigadores de inteligencia artificial renuncian por temor a la falta de seguridad",
+   "que_paso": "Algunos investigadores están dejando sus trabajos debido a la preocupación de que el desarrollo avance más rápido que las medidas de seguridad. Esto impulsa debates sobre futuras regulaciones.",
+   "por_que_importa": "Muestra las tensiones éticas dentro de la industria sobre el ritmo de desarrollo tecnológico.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
+  },
+  {
+   "id": "c60b77230616",
+   "fecha": "2026-12-25",
+   "titulo": "Video sobre el impacto de la inteligencia artificial en la edición de video",
+   "que_paso": "El creador Matthew Berman publicó un video en YouTube titulado sobre si la inteligencia artificial puede reemplazar a los editores de video.",
+   "por_que_importa": "Muestra reflexiones sobre el impacto de la tecnología en el trabajo audiovisual.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "video",
+    "educación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Matthew Berman",
+     "url": "https://www.youtube.com/shorts/0rGFaMgK-5w"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/0rGFaMgK-5w/hqdefault.jpg"
+  },
+  {
+   "id": "7b550a9586f2",
+   "fecha": "2026-12-25",
+   "titulo": "Debate sobre si la inteligencia artificial es realmente una herramienta",
+   "que_paso": "Un artículo en Hacker News analiza y cuestiona la idea común de que la inteligencia artificial funciona simplemente como una herramienta tradicional.",
+   "por_que_importa": "Plantea una discusión sobre cómo entendemos y usamos la tecnología en el día a día.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "tendencias"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://images.unsplash.com/reserve/oIpwxeeSPy1cnwYpqJ1w_Dufer%20Collateral%20test.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fHRvb2x8ZW58MHx8fHwxNzk4MjAwNjgwfDA&ixlib=rb-4.1.0&q=80&w=2000"
+  },
+  {
+   "id": "6d98b11410e7",
+   "fecha": "2026-12-25",
+   "titulo": "Analizan sanciones por filtraciones de datos en organismos públicos",
+   "que_paso": "Un artículo revisa casos donde instituciones públicas sufrieron robos de datos y fallas de seguridad. Muestra que las sanciones de las agencias de protección a veces se quedan en advertencias por escrito.",
+   "por_que_importa": "Ilumina cómo las leyes de privacidad manejan las fallas de seguridad en bases de datos estatales.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "ransomware",
+     "explicacion": "Virus informático que bloquea los sistemas de una empresa hasta que se paga un rescate."
+    }
+   ],
+   "etiquetas": [
+    "privacidad",
+    "seguridad",
+    "leyes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/c912b5/pexels-sora-shimazaki-5926389/840_560.jpeg"
+  },
+  {
+   "id": "098250aaf39b",
+   "fecha": "2026-12-25",
+   "titulo": "Usuarios discuten sobre nuevos modelos de lenguaje locales",
+   "que_paso": "En Hacker News comparten experiencias sobre el uso diario de modelos de lenguaje ejecutados de forma local en los computadores.",
+   "por_que_importa": "Ofrece opiniones de usuarios sobre alternativas para usar modelos en equipos propios.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://devnull.land/qwen4-glimmer-dec"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
   }
  ]
 }
