@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-26",
- "actualizado": "2026-12-26T16:32:24-03:00",
+ "actualizado": "2026-12-26T21:58:30-03:00",
  "brief": {
   "lo_mas_importante": [
    "Las nuevas versiones de los modelos Opus y Sonnet lideran el índice de análisis al mejorar su rendimiento y reducir costos operativos.",
@@ -312,6 +312,192 @@
     {
      "nombre": "arXiv (destacados)",
      "url": "https://arxiv.org/abs/2612.35524"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "cba9a4f4f7ff",
+   "fecha": "2026-12-26",
+   "titulo": "Debate en Hacker News sobre cómo crear negocios rentables usando inteligencia artificial.",
+   "que_paso": "Un usuario abrió una discusión preguntando cómo se puede construir un negocio independiente hoy en día. Varios participantes comentan sobre los desafíos actuales del mercado y la saturación de herramientas tecnológicas.",
+   "por_que_importa": "Muestra las dudas y experiencias de otros usuarios que intentan emprender utilizando tecnología actual.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "negocios",
+    "tendencias"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51063812"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "c83ad88e1362",
+   "fecha": "2026-12-26",
+   "titulo": "Lanzan Mcp Hub para administrar servidores y herramientas de inteligencia artificial desde una sola ventana.",
+   "que_paso": "Publicaron una aplicación de escritorio local desarrollada en lenguaje Rust. Permite conectar diferentes programas a servidores de Model Context Protocol y gestionar sus herramientas desde un único lugar.",
+   "por_que_importa": "Facilita la organización y el uso de múltiples conexiones y herramientas tecnológicas en el computador.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Model Context Protocol",
+     "explicacion": "Un sistema estándar que permite a los programas de inteligencia artificial conectarse de forma segura a distintas fuentes de datos y herramientas externas."
+    }
+   ],
+   "etiquetas": [
+    "agentes",
+    "desarrollo",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/nugroho-jose/mcp-hub"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1507865724/fa43a340-f647-4c76-8cda-ec7eb0bdd3ec"
+  },
+  {
+   "id": "eedf44237f07",
+   "fecha": "2026-12-26",
+   "titulo": "Herramienta open source convierte una sola foto en un avatar 3D en movimiento.",
+   "que_paso": "Desarrollaron un sistema de código abierto que transforma una única imagen en un retrato tridimensional animado. Funciona en tarjetas gráficas específicas e incluye funciones compatibles con asistentes de código.",
+   "por_que_importa": "Permite crear modelos tridimensionales detallados a partir de una sola fotografía sin requerir equipos complejos.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "3D Gaussian Splatting",
+     "explicacion": "Una técnica matemática y visual para representar objetos y espacios en tres dimensiones de forma realista y fluida."
+    }
+   ],
+   "etiquetas": [
+    "imagen",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/justianbuilds/OpenPersonGS"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/11a94d1f862522b9376a179208e93a90544de6050a2e8f36b90149c291b600fa/justianbuilds/OpenPersonGS"
+  },
+  {
+   "id": "653f62e78f33",
+   "fecha": "2026-12-26",
+   "titulo": "Publican un modelo de poesía china creado por agentes de inteligencia artificial.",
+   "que_paso": "Subieron a una plataforma de código abierto un modelo enfocado en poesía china. Fue entrenado directamente por agentes virtuales y no por personas, según un reporte previo de OpenAI.",
+   "por_que_importa": "Ejemplifica cómo los sistemas automáticos pueden desarrollar nuevos modelos especializados de manera autónoma.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "hugging face",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/Sauers/daughter-eim1"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Sauers/daughter-eim1.png"
+  },
+  {
+   "id": "91b43cc492d4",
+   "fecha": "2026-12-26",
+   "titulo": "Reportan que hackeos a criptomonedas utilizan inteligencia artificial y manipulación social.",
+   "que_paso": "Ciberdelincuentes habrían comprometido los equipos de varios trabajadores en una plataforma de intercambio de criptomonedas. Los ataques combinaron tecnologías automatizadas y técnicas de engaño a personas.",
+   "por_que_importa": "Evidencia los riesgos de seguridad actuales asociados a tácticas de fraude más sofisticadas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "rumor"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800"
+  },
+  {
+   "id": "50a8c245c7a5",
+   "fecha": "2026-12-26",
+   "titulo": "Discusión en Hacker News sobre cuándo fue la última vez que una inteligencia artificial admitió no saber algo.",
+   "que_paso": "Usuarios discuten en un foro si los asistentes virtuales son capaces de reconocer cuando no tienen información en lugar de inventar respuestas. Se debate qué tan común es que los sistemas alucinen datos.",
+   "por_que_importa": "Refleja la desconfianza de los usuarios frente a las respuestas inventadas que suelen dar los modelos actuales.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "tendencias"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51060903"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "f277bd263e05",
+   "fecha": "2026-12-26",
+   "titulo": "Usuarios de Tesla critican la instalación automática del asistente Grok en sus vehículos.",
+   "que_paso": "Propietarios de automóviles Tesla se quejan en foros de internet de que una actualización de software instaló el asistente Grok de forma automática. Señalan que desactivarlo por completo resulta complicado.",
+   "por_que_importa": "Muestra el descontento de los usuarios cuando las empresas integran asistentes automáticos obligatoriamente en sus productos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "privacidad",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51055881"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "de410de9cf02",
+   "fecha": "2026-12-26",
+   "titulo": "Presentan Neutrino-2, un modelo compacto con capacidad de razonamiento.",
+   "que_paso": "Lanzaron un modelo de inteligencia artificial de veintiséis mil millones de parámetros que requiere 4,8 gigabytes de almacenamiento para funcionar.",
+   "por_que_importa": "Permite ejecutar capacidades avanzadas de razonamiento en equipos con recursos de hardware más limitados.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "modelos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Product Hunt (IA)",
+     "url": "https://www.producthunt.com/products/neutrino-2"
     }
    ],
    "confirmacion": 1,
