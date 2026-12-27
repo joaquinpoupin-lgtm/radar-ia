@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-27",
- "actualizado": "2026-12-27T07:36:47-03:00",
+ "actualizado": "2026-12-27T16:55:18-03:00",
  "brief": {
   "lo_mas_importante": [
    "Japón eligió el término 'gyurareru' como palabra del año para describir la acción de ser reemplazado laboralmente por la inteligencia artificial.",
@@ -169,6 +169,184 @@
    ],
    "confirmacion": 1,
    "imagen": null
+  },
+  {
+   "id": "0f1ee0be9447",
+   "fecha": "2026-12-27",
+   "titulo": "Google implementa medidas de seguridad para evitar que Gemini debilite la criptografía",
+   "que_paso": "Google DeepMind incorporó salvaguardas especiales. Buscan evitar que su modelo Gemini sea utilizado para romper sistemas criptográficos populares.",
+   "por_que_importa": "Protege los sistemas de cifrado que se usan habitualmente para mantener la seguridad de los datos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "criptografía",
+     "explicacion": "Técnica para cifrar y proteger información para que solo pueda ser leída por quien tiene la clave."
+    }
+   ],
+   "etiquetas": [
+    "google",
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google DeepMind",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    }
+   ],
+   "confirmacion": 3,
+   "imagen": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw"
+  },
+  {
+   "id": "2439b5d51133",
+   "fecha": "2026-12-27",
+   "titulo": "Los chips de Nvidia usaron hasta el nueve por ciento de la capacidad mundial de litografía",
+   "que_paso": "Los chips de Nvidia consumieron entre un seis y un nueve por ciento de la capacidad mundial de litografía ultravioleta extrema en 2026. La cifra muestra un gran aumento frente al uno por ciento registrado en 2023.",
+   "por_que_importa": "Muestra la enorme cantidad de recursos de fabricación mundial que se dedican actualmente a producir hardware para inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "nvidia",
+    "chips"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png"
+  },
+  {
+   "id": "129b34ff58f8",
+   "fecha": "2026-12-27",
+   "titulo": "Plataforma de código abierto une modelos de texto, imagen y voz en una API",
+   "que_paso": "Xinference es una plataforma que permite utilizar distintos modelos abiertos de lenguaje, imágenes y voz a través de una única interfaz de programación. Cuenta con cientos de estrellas en GitHub.",
+   "por_que_importa": "Facilita la gestión y ejecución de varios modelos de inteligencia artificial abiertos desde un solo lugar.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "API",
+     "explicacion": "Un sistema que permite que diferentes programas de software se comuniquen entre sí."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/OksanaSolutions35/xinference"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1507876320/0f412b7e-6632-4f8b-966d-0ebb24a351a6"
+  },
+  {
+   "id": "e63970f4590d",
+   "fecha": "2026-12-27",
+   "titulo": "Nueva skill de Claude para adaptar la comunicación al estilo de un colaborador",
+   "que_paso": "La comunidad creó una skill de Claude basada en las normas de comunicación y pensamiento de un usuario específico. El proyecto recopila estas pautas directamente de sus notas.",
+   "por_que_importa": "Permite personalizar el comportamiento de Claude para que interactúe siguiendo un estilo de trabajo particular. Conviene revisar el contenido antes de instalarla.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "skill",
+     "explicacion": "Paquete de instrucciones que le enseña a Claude a realizar una tarea específica."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/QiuChenly/how-qiuchenly-works"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/8d43b038bac114388e600a1d90849902c8a9b9e0a7cc9862cd05dd6e45b15a51/QiuChenly/how-qiuchenly-works"
+  },
+  {
+   "id": "8acc5e5f9d27",
+   "fecha": "2026-12-27",
+   "titulo": "Video repasa siete predicciones sobre cómo la inteligencia artificial cambiará la vida hacia 2027",
+   "que_paso": "El creador Xavier Mitjana publicó un video en su canal de YouTube donde analiza siete predicciones sobre el impacto futuro de la inteligencia artificial.",
+   "por_que_importa": "Muestra diferentes perspectivas sobre el rumbo que podría tomar la tecnología en los próximos años.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "español",
+    "tendencias"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xavier Mitjana",
+     "url": "https://www.youtube.com/watch?v=UsMKoY-e6nY"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/UsMKoY-e6nY/hqdefault.jpg"
+  },
+  {
+   "id": "1048b4170192",
+   "fecha": "2026-12-27",
+   "titulo": "Asia-Pacifico cierra el año en alerta cibernética por ciberataques y filtraciones",
+   "que_paso": "La región asiática finalizó 2026 en alerta alta tras un ataque informático presuntamente asistido por inteligencia artificial contra el sector de pagos en China. Además, ocurrieron múltiples filtraciones de datos personales.",
+   "por_que_importa": "Evidencia los riesgos de seguridad y las amenazas crecientes relacionadas con el uso de tecnologías avanzadas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
+  },
+  {
+   "id": "0a844cf9bd06",
+   "fecha": "2026-12-27",
+   "titulo": "Video analiza técnicas de redacción de instrucciones utilizadas por el creador xQc",
+   "que_paso": "El creador Matthew Berman publicó un video en YouTube donde examina cómo el streamer xQc aplicó técnicas avanzadas de uso de instrucciones con inteligencia artificial.",
+   "por_que_importa": "Ofrece una perspectiva práctica sobre cómo formular peticiones efectivas a los sistemas de inteligencia artificial.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "instrucciones",
+     "explicacion": "Mensajes o indicaciones que se le dan a una inteligencia artificial para obtener un resultado."
+    }
+   ],
+   "etiquetas": [
+    "tips"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Matthew Berman",
+     "url": "https://www.youtube.com/shorts/marIaGdmOlg"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/marIaGdmOlg/hqdefault.jpg"
   }
  ]
 }
