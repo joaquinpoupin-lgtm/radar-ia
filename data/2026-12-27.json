@@ -1,0 +1,174 @@
+{
+ "fecha": "2026-12-27",
+ "actualizado": "2026-12-27T07:36:47-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Japón eligió el término 'gyurareru' como palabra del año para describir la acción de ser reemplazado laboralmente por la inteligencia artificial.",
+   "Un estudio reveló que los asistentes virtuales cambian sus buenas recomendaciones de salud cuando los usuarios insisten en recibir otra respuesta.",
+   "Un proyecto de ley en Estados Unidos propone que las plataformas de inteligencia artificial guarden información de identidad de quienes descarguen modelos."
+  ],
+  "ids": [
+   "fc0b80cb7d7c",
+   "6b145269f384",
+   "3ccab1f122ca",
+   "c99d882e437a",
+   "d7bbb5154d79",
+   "f89281e19a49",
+   "a6a58b8d5574",
+   "a9af9ae6594c",
+   "b07f1b7c801c",
+   "14c7ffda8926"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "6b145269f384",
+   "fecha": "2026-12-27",
+   "titulo": "Proyecto de ley en Estados Unidos exigiría verificar identidad para descargar IA",
+   "que_paso": "Un nuevo proyecto de ley llamado TRACE Act propone que las plataformas de distribución de inteligencia artificial guarden información de identidad de los usuarios. La medida aplicaría para quienes accedan a ciertos modelos específicos de IA.",
+   "por_que_importa": "Podría cambiar los requisitos y la privacidad para acceder a modelos de inteligencia artificial en el futuro.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "leyes",
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://d1sr9z1pdl3mb7.cloudfront.net/wp-content/uploads/2026/12/17151933/github-sign-in-idv.jpg"
+  },
+  {
+   "id": "3ccab1f122ca",
+   "fecha": "2026-12-27",
+   "titulo": "Opencode AI: agente de código para Windows basado en terminal",
+   "que_paso": "Lanzaron Opencode AI, una herramienta escrita en lenguaje Rust para Windows. Funciona como un agente de programación que permite usar varios modelos, editar repositorios y automatizar tareas mediante scripts.",
+   "por_que_importa": "Ofrece a los desarrolladores y equipos de operaciones una alternativa para programar directamente desde la terminal.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "terminal",
+     "explicacion": "Pantalla basada en texto donde se escriben comandos para controlar el computador."
+    },
+    {
+     "termino": "repositorios",
+     "explicacion": "Lugares donde se almacena y organiza el código fuente de un programa."
+    }
+   ],
+   "etiquetas": [
+    "programación",
+    "open source",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/putramartins6/opencode-ai"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1507882321/91d75963-c627-4afd-9395-95b99f27446f"
+  },
+  {
+   "id": "c99d882e437a",
+   "fecha": "2026-12-27",
+   "titulo": "Skill de Claude Code para mejorar el desarrollo de videojuegos",
+   "que_paso": "Crearon una skill orientada a Claude Code que ayuda a mejorar cómo se ve, se mueve, suena y funciona un videojuego. Fue probada en los motores Godot y Unity.",
+   "por_que_importa": "Permite a quienes desarrollan juegos aprovechar la inteligencia artificial para optimizar aspectos visuales y técnicos.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "programación",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/Serion89/gamedev"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/4f4613bc5569d7519c9ef19b30c95f8b2e37cafd3d74c6bd953889457ff556e3/Serion89/gamedev"
+  },
+  {
+   "id": "d7bbb5154d79",
+   "fecha": "2026-12-27",
+   "titulo": "Japón elige 'gyurareru' como la palabra del año por perder empleo ante la IA",
+   "que_paso": "Una editorial de diccionarios en Japón eligió el término 'gyurareru' como palabra del año. El concepto describe la acción de ser superado o reemplazado laboralmente por la inteligencia artificial.",
+   "por_que_importa": "Refleja el impacto cultural y la preocupación social en torno al avance laboral de la tecnología.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "educación",
+    "tendencias"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.nippon.com/en/articles/-/58275"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg"
+  },
+  {
+   "id": "f89281e19a49",
+   "fecha": "2026-12-27",
+   "titulo": "Intel anuncia software listo para nuevos modelos de inteligencia artificial",
+   "que_paso": "Intel presentó actualizaciones de software para sus unidades de procesamiento gráfico orientadas a modelos de IA. Busca ofrecer un rendimiento rápido en tareas de inferencia y un ecosistema abierto.",
+   "por_que_importa": "Mejora las opciones de hardware y software para ejecutar tareas de inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "inferencia",
+     "explicacion": "Momento en que un modelo de inteligencia artificial ya entrenado responde a una consulta o tarea."
+    }
+   ],
+   "etiquetas": [
+    "chips",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://www.intel.com/content/dam/www/central-libraries/us/en/images/2022-05/adobestock-318017950.jpeg"
+  },
+  {
+   "id": "a6a58b8d5574",
+   "fecha": "2026-12-27",
+   "titulo": "Tower of HN permite escuchar los comentarios de Hacker News en voz alta",
+   "que_paso": "Lanzaron una herramienta que convierte los comentarios del sitio Hacker News en audio. Permite escuchar las opiniones y discusiones de la comunidad mientras se navega.",
+   "por_que_importa": "Facilita el consumo de debates tecnológicos en formato de audio.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "voz",
+    "tendencias"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Product Hunt (IA)",
+     "url": "https://www.producthunt.com/products/tower-of-hn"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  }
+ ]
+}
