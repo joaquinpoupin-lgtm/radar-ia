@@ -1,0 +1,221 @@
+{
+ "fecha": "2026-12-28",
+ "actualizado": "2026-12-28T09:04:25-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Los chips de Nvidia consumieron hasta un nueve por ciento de la capacidad mundial de fabricación en 2026, reflejando el enorme uso de recursos para hardware.",
+   "Google incorporó medidas de seguridad en Gemini para evitar que sea utilizado para romper sistemas criptográficos populares y proteger los datos.",
+   "Un análisis detalla pruebas con ataques simulados en los sistemas de monitoreo de Anthropic que no fueron detectados a tiempo por revisores humanos."
+  ],
+  "ids": [
+   "0f1ee0be9447",
+   "522784e822cb",
+   "73b3b05399e7",
+   "5c0dc9c22adf",
+   "54939bf731f1",
+   "5d52b97e00c5",
+   "70158483ae44",
+   "92d7c4c5399b",
+   "63b6c8c94c04",
+   "2439b5d51133"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "522784e822cb",
+   "fecha": "2026-12-28",
+   "titulo": "Debate en Hacker News sobre comentarios ocultos acerca de Claude",
+   "que_paso": "Usuarios en Hacker News comentan que publicaciones sobre la autoridad de Claude para tomar decisiones extremas fueron marcadas y ocultas de la portada tras estar visibles por poco tiempo.",
+   "por_que_importa": "Muestra discusiones y controversias en la comunidad sobre las políticas y decisiones de seguridad de las empresas de inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "claude",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51080871"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "73b3b05399e7",
+   "fecha": "2026-12-28",
+   "titulo": "Polémica por declaraciones sobre el uso de fuerza en ciertos casos",
+   "que_paso": "Un empleado de Anthropic generó debate al opinar que el modelo Claude debería tener la capacidad de actuar con fuerza letal bajo ciertas circunstancias específicas.",
+   "por_que_importa": "Plantea debates éticos sobre los límites y las reglas de seguridad que los creadores de inteligencia artificial consideran para sus sistemas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "claude",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://kotaku.com/app/uploads/2026/07/terminator-2d-no-fate-1200x675.jpg"
+  },
+  {
+   "id": "5c0dc9c22adf",
+   "fecha": "2026-12-28",
+   "titulo": "Bungee: un agente de escritorio de código abierto con función de rebobinado",
+   "que_paso": "Lanzan Bungee, un agente de escritorio en código abierto que permite ejecutar tareas en tus aplicaciones y volver atrás en el historial de acciones.",
+   "por_que_importa": "Ofrece a los usuarios una alternativa para automatizar tareas en el computador con la posibilidad de deshacer las acciones del agente.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "código abierto",
+     "explicacion": "Software cuyo código fuente está disponible públicamente para que cualquiera pueda revisarlo, usarlo y modificarlo."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/sherwinvishesh/bungee"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/88f652a8a75a5854f13c667766782b2fb951e2de72f2f968af672e67786204bc/sherwinvishesh/bungee"
+  },
+  {
+   "id": "54939bf731f1",
+   "fecha": "2026-12-28",
+   "titulo": "Repositorio en GitHub explica el funcionamiento de las habilidades para agentes",
+   "que_paso": "Publican en GitHub un proyecto en Python que detalla qué son y cómo funcionan las habilidades para agentes de inteligencia artificial.",
+   "por_que_importa": "Ayuda a quienes desarrollan o investigan sistemas autónomos a comprender la estructura de estos complementos de instrucciones.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Python",
+     "explicacion": "Un lenguaje de programación muy utilizado para desarrollar software e inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/binkljinokef/anthropics-skills"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/aec5809b6ad808bf13ffd4c2aa8f55cfde6768222713e400c71c0dc2195326e9/binkljinokef/anthropics-skills"
+  },
+  {
+   "id": "5d52b97e00c5",
+   "fecha": "2026-12-28",
+   "titulo": "Cierres de cuentas en Claude generan críticas hacia Anthropic",
+   "que_paso": "Un desarrollador investigó los motivos detrás de la cancelación de sus cuentas en Claude, destapando descontento y críticas hacia las políticas de control y bloqueo de Anthropic.",
+   "por_que_importa": "Refleja la frustración de usuarios frente a las restricciones y bloqueos aplicados por las plataformas de inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "claude",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/c6fafa/agente-investigando-ordenador-portada/840_560.jpeg"
+  },
+  {
+   "id": "70158483ae44",
+   "fecha": "2026-12-28",
+   "titulo": "Investigación analiza la capacidad de evasión en agentes autónomos",
+   "que_paso": "Un análisis detalla pruebas donde se introdujeron ataques simulados en los sistemas de monitoreo de Anthropic sin que los revisores humanos los detectaran a tiempo.",
+   "por_que_importa": "Evidencia los desafíos actuales en la seguridad y el monitoreo del comportamiento de modelos de inteligencia artificial complejos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Wes Roth",
+     "url": "https://www.youtube.com/watch?v=Z4VF2JsL-GU"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/Z4VF2JsL-GU/hqdefault.jpg"
+  },
+  {
+   "id": "92d7c4c5399b",
+   "fecha": "2026-12-28",
+   "titulo": "Willow Notetaker: aplicación de notas para iOS",
+   "que_paso": "Lanzan Willow Notetaker, una herramienta para tomar notas diseñada para dispositivos iOS.",
+   "por_que_importa": "Permite a los usuarios de iPhone capturar y llevar sus notas de reuniones de manera portátil.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "herramientas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Product Hunt (IA)",
+     "url": "https://www.producthunt.com/products/willow-voice"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "63b6c8c94c04",
+   "fecha": "2026-12-28",
+   "titulo": "Presentan Uspace para unir razonamiento espacial y reconstrucción 3D",
+   "que_paso": "Desarrolladores presentaron Uspace, un modelo multimodal que combina la comprensión de preguntas espaciales en video con la reconstrucción tridimensional en un solo proceso.",
+   "por_que_importa": "Facilita que los modelos de inteligencia artificial interpreten de manera más completa la geometría y profundidad a partir de transmisiones de video.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelo multimodal",
+     "explicacion": "Una inteligencia artificial capaz de procesar y comprender distintos tipos de información al mismo tiempo, como texto, imágenes y video."
+    }
+   ],
+   "etiquetas": [
+    "video",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "arXiv (destacados)",
+     "url": "https://arxiv.org/abs/2612.41456"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  }
+ ]
+}
