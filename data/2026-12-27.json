@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-27",
- "actualizado": "2026-12-27T16:55:18-03:00",
+ "actualizado": "2026-12-27T22:27:33-03:00",
  "brief": {
   "lo_mas_importante": [
    "Japón eligió el término 'gyurareru' como palabra del año para describir la acción de ser reemplazado laboralmente por la inteligencia artificial.",
@@ -347,6 +347,83 @@
    ],
    "confirmacion": 1,
    "imagen": "https://i.ytimg.com/vi/marIaGdmOlg/hqdefault.jpg"
+  },
+  {
+   "id": "308ef73869ab",
+   "fecha": "2026-12-27",
+   "titulo": "El costo de los seguros de deuda por inteligencia artificial alcanza un récord",
+   "que_paso": "El costo asociado a los seguros de deuda relacionados con la inteligencia artificial ha subido a niveles nunca antes vistos. Esto refleja la creciente preocupación financiera en torno al sector.",
+   "por_que_importa": "Muestra que el mercado financiero está percibiendo mayores riesgos económicos en las inversiones de inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "tendencias",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "d1e1121ff2e9",
+   "fecha": "2026-12-27",
+   "titulo": "Lanzan Agno Agents, una herramienta para crear equipos de agentes de inteligencia artificial",
+   "que_paso": "Se trata de un sistema programado en lenguaje Rust para construir y ejecutar equipos de agentes que trabajan en conjunto. Incluye gestión de herramientas, memoria y una interfaz de comandos para Windows.",
+   "por_que_importa": "Permite a los desarrolladores organizar múltiples agentes para que colaboren en tareas complejas de manera estructurada.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Programas de inteligencia artificial capaces de tomar decisiones y realizar tareas de forma autónoma."
+    }
+   ],
+   "etiquetas": [
+    "herramientas",
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/masonzhou848/agno-agents"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1507830389/20ce24de-9cfd-4d0c-a30e-f5916c82f8eb"
+  },
+  {
+   "id": "d8e8d9067c21",
+   "fecha": "2026-12-27",
+   "titulo": "Trump advierte sobre los riesgos de un proyecto de ley de exportación de chips",
+   "que_paso": "Un mensaje enviado en nombre del presidente Donald Trump advirtió a los republicanos del congreso que los nuevos controles a la exportación de chips podrían generar consecuencias geopolíticas graves.",
+   "por_que_importa": "Las decisiones políticas sobre la fabricación y exportación de chips afectan directamente el desarrollo y costo global de la inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "chips",
+     "explicacion": "Circuitos integrados necesarios para procesar los cálculos complejos que requiere la inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "tendencias",
+    "chips"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
   }
  ]
 }
