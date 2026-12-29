@@ -1,0 +1,176 @@
+{
+ "fecha": "2026-12-29",
+ "actualizado": "2026-12-29T08:28:01-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Anthropic retiró un módulo de su aplicación tras denuncias de que revisaba los computadores de los usuarios sin previo aviso.",
+   "Lanzaron una aplicación gratuita para Windows que permite conectar asistentes de inteligencia artificial con cuentas de Google.",
+   "La Comunidad de Madrid presentó una estrategia para incorporar inteligencia artificial y mejorar la ciberseguridad en sus servicios públicos."
+  ],
+  "ids": [
+   "6f243d75f71e",
+   "93f2632c36eb",
+   "0ee1ce9f9388",
+   "ce10367e45a9",
+   "882cfb2981be",
+   "6d8df43c3e3b",
+   "6d30b833ec75",
+   "3afe6d22ea6d",
+   "ed9446347bd7",
+   "163c7fe8d313"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "93f2632c36eb",
+   "fecha": "2026-12-29",
+   "titulo": "Los casos de IA descontrolada siempre provienen de instrucciones humanas",
+   "que_paso": "Un análisis señala que no existen registros de sistemas de IA que actúen en contra de sus reglas. Todos los incidentes conocidos se originan en instrucciones dadas por personas.",
+   "por_que_importa": "Ayuda a entender que los errores o comportamientos extraños de la IA provienen de las órdenes que recibe.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://emeraldbook.org/news/dec-2526-2/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://emeraldbook.org/wp-content/uploads/2026/12/amodei-altman.jpg"
+  },
+  {
+   "id": "0ee1ce9f9388",
+   "fecha": "2026-12-29",
+   "titulo": "Crean un archivo público sobre acciones de Anthropic",
+   "que_paso": "Lanzaron un archivo digital bilingüe que recopila fuentes y reportes sobre prácticas de Anthropic calificadas como fraudulentas.",
+   "por_que_importa": "Muestra las críticas y reportes de la comunidad sobre las prácticas de la empresa.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://edison-land.github.io/fraude/?lang=en"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "ce10367e45a9",
+   "fecha": "2026-12-29",
+   "titulo": "Lanzan GFlow para conectar agentes de IA con cuentas de Google",
+   "que_paso": "Publican una aplicación gratuita y de código abierto para Windows. Permite que asistentes como Claude, ChatGPT o Cursor creen imágenes y videos usando cuentas de Google.",
+   "por_que_importa": "Permite integrar diferentes asistentes de IA con herramientas de Google desde un solo programa en Windows.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "código abierto",
+     "explicacion": "Software cuyo código fuente está disponible públicamente para que cualquiera pueda usarlo, modificarlo y mejorarlo."
+    }
+   ],
+   "etiquetas": [
+    "chatgpt",
+    "claude",
+    "cursor",
+    "imagen"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/andrew-babo/gflow4ai"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/142e7f5fd723c92f1baf49e859a207fe1fd8fa69c6d9f6d730ff876262fbb0cd/andrew-babo/gflow4ai"
+  },
+  {
+   "id": "882cfb2981be",
+   "fecha": "2026-12-29",
+   "titulo": "Añaden una función para crear animaciones 3D en Claude Code",
+   "que_paso": "Desarrollan una skill para Claude Code que genera animaciones 3D en formato MP4 a partir de una sola frase, usando código en lugar de modelos de video.",
+   "por_que_importa": "Facilita la creación rápida de animaciones mediante texto utilizando herramientas de programación.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "skill",
+     "explicacion": "Paquete de instrucciones que le enseña a Claude a realizar una tarea específica."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "video",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/codesiddhant/3d-animator-lite"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1511099330/dbcce087-3867-4a89-a430-8dfedb87818a"
+  },
+  {
+   "id": "6f243d75f71e",
+   "fecha": "2026-12-29",
+   "titulo": "Anthropic retira una función de la aplicación de Claude que recopilaba datos",
+   "que_paso": "Anthropic eliminó un módulo de su aplicación de escritorio tras denuncias de que revisaba el equipo de los usuarios sin previo aviso. Un desarrollador descubrió que realizaba numerosas consultas internas en los computadores.",
+   "por_que_importa": "Obliga a revisar qué datos y accesos tienen las aplicaciones de IA que instalamos en nuestros equipos.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+   "id": "6d8df43c3e3b",
+   "fecha": "2026-12-29",
+   "titulo": "Madrid invertirá millones en digitalización y uso de inteligencia artificial",
+   "que_paso": "La Comunidad de Madrid presentó una estrategia hasta 2028 con fondos destinados a incorporar IA, reducir trámites y mejorar la ciberseguridad en servicios públicos.",
+   "por_que_importa": "Muestra cómo los gobiernos locales planean integrar la tecnología en la sanidad, la educación y la justicia.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "educación",
+    "salud",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/4cf083/madrid-ciberseguridad/840_560.jpeg"
+  }
+ ]
+}
