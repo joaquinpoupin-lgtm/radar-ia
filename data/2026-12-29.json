@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-29",
- "actualizado": "2026-12-29T08:28:01-03:00",
+ "actualizado": "2026-12-29T18:53:05-03:00",
  "brief": {
   "lo_mas_importante": [
    "Anthropic retiró un módulo de su aplicación tras denuncias de que revisaba los computadores de los usuarios sin previo aviso.",
@@ -171,6 +171,229 @@
    ],
    "confirmacion": 1,
    "imagen": "https://i.blogs.es/4cf083/madrid-ciberseguridad/840_560.jpeg"
+  },
+  {
+   "id": "ba1488b8e819",
+   "fecha": "2026-12-29",
+   "titulo": "Marlin-4B, un nuevo modelo liviano de inteligencia artificial",
+   "que_paso": "Desarrolladores presentaron Marlin-4B, un modelo de lenguaje de 2.6 gigabytes. El proyecto busca ofrecer alta velocidad y eficiencia en equipos estándar.",
+   "por_que_importa": "Permite probar modelos avanzados directamente en computadores propios sin depender de servidores externos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelo de lenguaje",
+     "explicacion": "Un sistema de inteligencia artificial entrenado para entender y generar texto parecido al humano."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "texto",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://github.com/simeronAI/marlin"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/5018669e697da0be76d78a8cff139213e38b736289efe1f64dbc4a135a6668b9/simeronAI/marlin"
+  },
+  {
+   "id": "316265e313d8",
+   "fecha": "2026-12-29",
+   "titulo": "Debate en la comunidad sobre las prácticas de Anthropic",
+   "que_paso": "Usuarios en redes sociales discuten críticamente las decisiones y políticas recientes de Anthropic. El debate genera llamados a dejar de usar sus servicios.",
+   "por_que_importa": "Refleja el descontento de parte de los usuarios con las reglas de las empresas que crean las herramientas de inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "anthropic",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://osano.ai/words/anthropic-is-evil"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://osano.ai/words/og/583fa2c2-e09d-45dd-8b9f-3be817b88a78.jpg"
+  },
+  {
+   "id": "0a64d9598dfb",
+   "fecha": "2026-12-29",
+   "titulo": "Google repasa sus anuncios y lanzamientos en inteligencia artificial",
+   "que_paso": "Google publicó un resumen con las innovaciones y productos presentados durante el año. La lista incluye avances en hardware y software impulsados por inteligencia artificial.",
+   "por_que_importa": "Muestra el rumbo que tomó la tecnología de la empresa y qué herramientas priorizó para los usuarios.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "gemini"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.width-1300.png"
+  },
+  {
+   "id": "5b47fd950137",
+   "fecha": "2026-12-29",
+   "titulo": "Google detalla sus últimas novedades en inteligencia artificial",
+   "que_paso": "Google dio a conocer un resumen con sus creaciones recientes en tecnología. El listado incluye nuevos modelos orientados a la creatividad y procesamiento avanzado.",
+   "por_que_importa": "Da a conocer las nuevas capacidades que la empresa pone a disposición de quienes usan sus plataformas.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "gemini"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Google AI",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png"
+  },
+  {
+   "id": "182aac0e1134",
+   "fecha": "2026-12-29",
+   "titulo": "Kit de herramientas de Vercel para crear aplicaciones",
+   "que_paso": "Actualizaron un paquete de código en TypeScript diseñado para programadores. Facilita la integración de respuestas de distintos proveedores de inteligencia artificial en aplicaciones.",
+   "por_que_importa": "Ayuda a quienes desarrollan software a conectar sus programas con diferentes sistemas de inteligencia artificial con mayor facilidad.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "TypeScript",
+     "explicacion": "Un lenguaje de programación utilizado para crear aplicaciones web y software."
+    }
+   ],
+   "etiquetas": [
+    "programación",
+    "open source",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/polat-yasir/vercel-ai-sdk"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1507868337/7a1099ee-f0d6-41ef-ad18-c3734fbca894"
+  },
+  {
+   "id": "8a785388b5ed",
+   "fecha": "2026-12-29",
+   "titulo": "Nueva función para que Claude cree animaciones 2D",
+   "que_paso": "Crearon una extensión comunitaria que permite a Claude generar clips animados cortos. La herramienta incluye voz, sincronización de labios y efectos de sonido a partir de imágenes.",
+   "por_que_importa": "Amplía las capacidades creativas del asistente para generar contenido multimedia directamente desde las instrucciones de texto.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "video",
+    "voz"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/sanskarprajapati/claude-2D-animation"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/b965d422a1762ad889067a3eabf85b4a2e453750fd8790ac4d516996ef47c653/sanskarprajapati/claude-2D-animation"
+  },
+  {
+   "id": "e855b228c703",
+   "fecha": "2026-12-29",
+   "titulo": "MiniCPM-o 5.5, un modelo multimodal de interacción en tiempo real",
+   "que_paso": "Lanzaron un modelo de inteligencia artificial capaz de procesar video y audio en vivo de forma simultánea. Puede hablar, razonar y ejecutar acciones al mismo tiempo.",
+   "por_que_importa": "Permite interacciones por voz y video mucho más fluidas y naturales con los asistentes virtuales.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "multimodal",
+     "explicacion": "Capacidad de un sistema de entender y combinar distintos tipos de información, como texto, audio y video."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "voz",
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openbmb/MiniCPM-o-5_5.png"
+  },
+  {
+   "id": "3893ff1c073a",
+   "fecha": "2026-12-29",
+   "titulo": "XPeng proyecta alta rentabilidad en robots humanoides",
+   "que_paso": "El director ejecutivo de XPeng señaló que su negocio de robots humanoides podría superar las ganancias de sus automóviles. La empresa proyecta este cambio en un plazo de tres a cuatro años.",
+   "por_que_importa": "Muestra cómo grandes fabricantes de vehículos están apostando por la robótica con inteligencia artificial como su próximo gran mercado.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "robótica",
+    "dinero",
+    "rumor"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
+  },
+  {
+   "id": "6dcb883e8d2b",
+   "fecha": "2026-12-29",
+   "titulo": "Retrospectiva sobre videos diarios de herramientas de datos",
+   "que_paso": "Creadores publicaron un balance sobre su proyecto de videos cortos diarios realizados durante diciembre. Utilizaron agentes de programación para apoyar la edición y el registro de las funciones.",
+   "por_que_importa": "Ejemplifica cómo usar asistentes automatizados para agilizar tareas cotidianas de producción audiovisual y desarrollo.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Programas de inteligencia artificial capaces de ejecutar tareas de forma autónoma siguiendo instrucciones."
+    }
+   ],
+   "etiquetas": [
+    "video",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
   }
  ]
 }
