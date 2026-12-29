@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-28",
- "actualizado": "2026-12-28T09:04:25-03:00",
+ "actualizado": "2026-12-28T21:15:40-03:00",
  "brief": {
   "lo_mas_importante": [
    "Los chips de Nvidia consumieron hasta un nueve por ciento de la capacidad mundial de fabricación en 2026, reflejando el enorme uso de recursos para hardware.",
@@ -216,6 +216,187 @@
    ],
    "confirmacion": 1,
    "imagen": null
+  },
+  {
+   "id": "6d30b833ec75",
+   "fecha": "2026-12-28",
+   "titulo": "Herramienta permite revisar si una función oculta de Claude se ejecutó en tu equipo",
+   "que_paso": "Un proyecto permite verificar si una verificación de dispositivo oculta de Claude Desktop corrió en tu computador y si la aplicación llegó a instalarse.",
+   "por_que_importa": "Permite comprobar qué procesos ocultos de la aplicación corrieron en tu equipo.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/9e11cd2daaee534241d5ef0ad48d9f25843306f621ffa710c273949f951f34f1/LayoutXML/Umber-Finch-check"
+  },
+  {
+   "id": "3afe6d22ea6d",
+   "fecha": "2026-12-28",
+   "titulo": "Plataforma parodia la automatización ofreciendo respuestas lentas y humanas",
+   "que_paso": "Un usuario de Hacker News señala una plataforma llamada SomebodyGPT que reemplaza la inteligencia artificial por humanos que responden de manera más lenta y con más errores.",
+   "por_que_importa": "Muestra una alternativa satírica al uso masivo de la inteligencia artificial en la atención o generación de respuestas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "tendencias"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://somebodygpt.com/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://somebodygpt.com/og.png?v=2"
+  },
+  {
+   "id": "ed9446347bd7",
+   "fecha": "2026-12-28",
+   "titulo": "Nuevo agente rápido para controlar el computador mediante voz",
+   "que_paso": "Lanzaron un agente rápido escrito en Rust que permite controlar el escritorio mediante comandos de voz y cambiar de instrucción a mitad de tarea.",
+   "por_que_importa": "Ofrece una forma de automatizar tareas en el computador usando la voz de manera fluida.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Rust",
+     "explicacion": "Lenguaje de programación utilizado para crear software rápido y seguro."
+    }
+   ],
+   "etiquetas": [
+    "agentes",
+    "voz",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/AliSharjeell/BUADive"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/f2589d25b6f144d979daebaac97f771e8124245867e3fbd52e6127c9aa14dc0c/AliSharjeell/BUADive"
+  },
+  {
+   "id": "163c7fe8d313",
+   "fecha": "2026-12-28",
+   "titulo": "Skill de Claude para crear animaciones y videos cortos en indonesio",
+   "que_paso": "Creadores publicaron una skill comunitaria para Claude enfocada en producir animaciones 2.5D en idioma indonesio, abarcando desde la idea y el guion hasta el video final con subtítulos.",
+   "por_que_importa": "Permite generar proyectos audiovisuales completos directamente desde Claude utilizando instrucciones guiadas.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "video",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/fxrnands/kisalora-animation"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/16ed6b89f770074ce737ec361d9d296ee2c75dcfac8a313a6c86061186992e8d/fxrnands/kisalora-animation"
+  },
+  {
+   "id": "c9f18b4d6afc",
+   "fecha": "2026-12-28",
+   "titulo": "Especialistas debaten sobre el impacto de la inteligencia artificial en la ciberseguridad laboral",
+   "que_paso": "Un análisis señala que la inteligencia artificial no ha generado una pérdida masiva de empleos, pero presiona a los programadores junior y podría aumentar la demanda de expertos en ciberseguridad.",
+   "por_que_importa": "Muestra cómo cambian las demandas laborales y los riesgos de seguridad para quienes trabajan con tecnología.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801"
+  },
+  {
+   "id": "0b23b08d87a7",
+   "fecha": "2026-12-28",
+   "titulo": "Perplexity ofrece un sistema para medir capacidades de modelos avanzados",
+   "que_paso": "Perplexity introdujo un método basado en un juego de adivinanzas de palabras para medir con precisión las capacidades de los modelos de inteligencia artificial más avanzados.",
+   "por_que_importa": "Propone una forma distinta de evaluar el rendimiento real de los modelos de lenguaje complejos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "perplexity",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+  },
+  {
+   "id": "43a2323e90df",
+   "fecha": "2026-12-28",
+   "titulo": "Nuevo video sobre novedades de inteligencia artificial y programación asistida",
+   "que_paso": "Matt Wolfe publicó un video en YouTube para repasar noticias recientes del sector y mostrar ejemplos prácticos de desarrollo asistido por software.",
+   "por_que_importa": "Sirve para enterarse de las últimas novedades y formas de programar con ayuda de la inteligencia artificial.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Matt Wolfe",
+     "url": "https://www.youtube.com/watch?v=bEwEaXOyqTw"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/bEwEaXOyqTw/hqdefault.jpg"
+  },
+  {
+   "id": "85c63f7564c7",
+   "fecha": "2026-12-28",
+   "titulo": "Expertos comparten lecciones para fundadores de startups de inteligencia artificial",
+   "que_paso": "Ejecutivos y un inversionista publicaron recomendaciones sobre cómo competir y sobrevivir en el mercado cuando grandes empresas como OpenAI lanzan herramientas similares.",
+   "por_que_importa": "Ofrece una perspectiva de negocio sobre los riesgos de competir contra los creadores de los modelos principales.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
   }
  ]
 }
