@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-30",
- "actualizado": "2026-12-30T08:03:07-03:00",
+ "actualizado": "2026-12-30T18:32:26-03:00",
  "brief": {
   "lo_mas_importante": [
    "Sony actualizó su política de privacidad en PlayStation para usar información personal de los usuarios en el entrenamiento de inteligencia artificial, sin opción para rechazarlo.",
@@ -231,6 +231,292 @@
    ],
    "confirmacion": 1,
    "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024"
+  },
+  {
+   "id": "49c312667cd9",
+   "fecha": "2026-12-30",
+   "titulo": "SpaceX utilizó IA de Anthropic para entrenar a Grok",
+   "que_paso": "SpaceX empleó el modelo de Anthropic para entrenar su propio agente llamado Grok. La colaboración permite que el cohete mejore sus procesos de toma de decisiones.",
+   "por_que_importa": "Muestra cómo empresas de espacio adoptan IA para optimizar operaciones.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Anthropic",
+     "explicacion": "Empresa que desarrolla modelos de lenguaje avanzados."
+    },
+    {
+     "termino": "Grok",
+     "explicacion": "Agente de IA creado por SpaceX para apoyar sus misiones."
+    }
+   ],
+   "etiquetas": [
+    "spacex",
+    "ia",
+    "colaboración"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "2621724d6d3f",
+   "fecha": "2026-12-30",
+   "titulo": "Guía visual e intuitiva sobre cómo funcionan los LLM",
+   "que_paso": "Un artículo explica paso a paso el proceso de generación de texto token por token. Usa ejemplos simples como completar \"La capital de Francia es…\".",
+   "por_que_importa": "Ayuda a usuarios curiosos a entender el funcionamiento básico de los modelos de lenguaje.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "LLM",
+     "explicacion": "Modelo grande de lenguaje que predice texto."
+    },
+    {
+     "termino": "token",
+     "explicacion": "Unidad mínima de texto que procesa un modelo."
+    }
+   ],
+   "etiquetas": [
+    "llm",
+    "educación",
+    "visual"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.jonathanlhuang.com/llms/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "0202f7295877",
+   "fecha": "2026-12-30",
+   "titulo": "Claude 5.6 bloquea búsquedas genealógicas",
+   "que_paso": "La última versión de Claude añadió restricciones que impiden investigar linajes familiares o rasgos de salud. Los usuarios que usaban la IA para genealogía ya no pueden hacerlo.",
+   "por_que_importa": "Indica que los proveedores de IA pueden limitar usos considerados sensibles.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude",
+     "explicacion": "Modelo de IA de Anthropic para conversaciones."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "seguridad",
+    "genealogía"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://imgur.com/a/3YQon9a"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.imgur.com/OTNo64X.png?fb"
+  },
+  {
+   "id": "073bf38c5572",
+   "fecha": "2026-12-30",
+   "titulo": "Skill de agente para pixel art con iluminación dinámica",
+   "que_paso": "Se lanzó un skill de Claude Code y un toolkit en Python que genera pixel art con luces en tiempo real para cualquier motor de juego, incluido Godot.",
+   "por_que_importa": "Permite a creadores de juegos añadir arte pixelado con efectos de luz sin programar desde cero.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude Code",
+     "explicacion": "Entorno de desarrollo para crear habilidades de IA de Claude."
+    },
+    {
+     "termino": "Godot",
+     "explicacion": "Motor de videojuegos de código abierto."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "pixel art",
+    "herramientas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1518415022/a486aa0f-932e-4107-906a-5940236a38d5"
+  },
+  {
+   "id": "7c9b05258624",
+   "fecha": "2026-12-30",
+   "titulo": "Google elimina la función Camera Coach de Pixel",
+   "que_paso": "Google anunció que retirará la herramienta Camera Coach, que sugería cómo tomar mejores fotos, de los dispositivos Pixel 10 y 11 a finales de enero.",
+   "por_que_importa": "Los usuarios de Pixel perderán la asistencia automática para mejorar sus fotos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "google",
+    "pixel",
+    "cámara"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+  },
+  {
+   "id": "9c81be76b880",
+   "fecha": "2026-12-30",
+   "titulo": "Skill de Claude Code con 20 mecánicas de diseño de juegos",
+   "que_paso": "Se publicó en GitHub una skill que aporta 20 mecánicas de juego, extraídas de un post de @gognaa, para usar con Claude Code.",
+   "por_que_importa": "Facilita a diseñadores no programadores incorporar ideas de juego a sus proyectos mediante IA.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude Code",
+     "explicacion": "Plataforma de Anthropic para crear extensiones de IA."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "juego",
+    "skills"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/luisMDev/game-mechanics-skill"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/f51c7e54296e1f1d68a45e07ec7641e311235e2245d6ebe259137342f96c912b/luisMDev/game-mechanics-skill"
+  },
+  {
+   "id": "c23014ebce97",
+   "fecha": "2026-12-30",
+   "titulo": "Stem Fission: modelo de separación de fuentes musicales",
+   "que_paso": "Se lanzó Stem Fission, un modelo que divide una canción en voces, bajo, batería y otros instrumentos con calidad comparable a la referencia original.",
+   "por_que_importa": "Permite a músicos y productores aislar pistas sin necesidad de equipos caros.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelo de audio‑a‑audio",
+     "explicacion": "Inteligencia artificial que transforma una señal de audio en otra."
+    }
+   ],
+   "etiquetas": [
+    "stem fission",
+    "audio",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/facebook/stem-fission"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/facebook/stem-fission.png"
+  },
+  {
+   "id": "d415fc49f808",
+   "fecha": "2026-12-30",
+   "titulo": "Cómo desactivar los avisos de \"Write with Gemini\" en Google Docs",
+   "que_paso": "TechCrunch indica los pasos para eliminar los pop‑ups que sugieren usar Gemini dentro de Docs. Involucra cambiar configuraciones de la cuenta.",
+   "por_que_importa": "Ayuda a usuarios que prefieren trabajar sin interrupciones de IA.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Gemini",
+     "explicacion": "Modelo de IA de Google para generación de texto."
+    }
+   ],
+   "etiquetas": [
+    "google",
+    "docs",
+    "tips"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800"
+  },
+  {
+   "id": "3e9a145308c8",
+   "fecha": "2026-12-30",
+   "titulo": "España compite por gigafábrica de IA en Tarragona",
+   "que_paso": "El consorcio presentó su propuesta para ubicar una gran instalación de inteligencia artificial en Móra la Nova, Tarragona, antes del cierre de la convocatoria.",
+   "por_que_importa": "Podría atraer inversión y empleo tecnológico al país.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "españa",
+    "gigafábrica",
+    "ia"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/8ffbe5/mn5-jpg/840_560.jpeg"
+  },
+  {
+   "id": "c4e853704fb4",
+   "fecha": "2026-12-30",
+   "titulo": "El FBI investiga fuga de código de Gemini AI",
+   "que_paso": "Tras un ciberataque, el FBI está analizando el robo de código de los modelos Gemini 4 de Google. La empresa colabora con la agencia para contener la brecha.",
+   "por_que_importa": "Muestra riesgos de seguridad en modelos de IA de alto perfil.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [
+    {
+     "termino": "Gemini",
+     "explicacion": "Modelo de IA de Google para generación de texto y código."
+    },
+    {
+     "termino": "ciberataque",
+     "explicacion": "Acceso no autorizado a sistemas informáticos."
+    }
+   ],
+   "etiquetas": [
+    "google",
+    "gemini",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
   }
  ]
 }
