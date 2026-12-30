@@ -1,0 +1,236 @@
+{
+ "fecha": "2026-12-30",
+ "actualizado": "2026-12-30T08:03:07-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Sony actualizó su política de privacidad en PlayStation para usar información personal de los usuarios en el entrenamiento de inteligencia artificial, sin opción para rechazarlo.",
+   "Investigan a un joven de 21 años por un ciberataque contra la Dirección General de Tráfico en España que paralizó temporalmente las matriculaciones.",
+   "Analizan un reporte donde Google señala que un atacante obtuvo copias de código de Gemini 4, planteando dudas sobre la seguridad de sus sistemas."
+  ],
+  "ids": [
+   "275a1740d585",
+   "135cd9df67c8",
+   "31f5e7923c59",
+   "823efbf0f0c3",
+   "946f782617f6",
+   "e245b82c510e",
+   "fc18f52bc97f",
+   "b040620bf0b0",
+   "674dbfc108e9",
+   "ba1488b8e819"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "275a1740d585",
+   "fecha": "2026-12-30",
+   "titulo": "Sony actualiza su política de privacidad para usar datos en entrenar IA",
+   "que_paso": "Sony modificó las reglas de privacidad de PlayStation para poder usar información personal de los usuarios en entrenamiento de modelos de inteligencia artificial. La medida comenzó a regir a finales de septiembre pero se informó tres meses después, y no existe una opción para rechazarla.",
+   "por_que_importa": "Significa que tus datos de uso en PlayStation pueden ser aprovechados por Sony para entrenar sus sistemas sin que puedas evitarlo.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "sony",
+    "privacidad",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png"
+  },
+  {
+   "id": "135cd9df67c8",
+   "fecha": "2026-12-30",
+   "titulo": "Kanti TTS, un modelo de voz ultraligero y de código abierto",
+   "que_paso": "Lanzaron Kanti TTS, una serie de modelos de inteligencia artificial de conversión de texto a voz extremadamente pequeños que funcionan solo con CPU. Ya se pueden probar gratis en su sitio web.",
+   "por_que_importa": "Permite generar voz artificial de alta calidad sin necesidad de equipos potentes ni conexión en la nube.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "CPU",
+     "explicacion": "El procesador principal de un computador, el chip que se encarga de hacer la mayoría de los cálculos generales."
+    }
+   ],
+   "etiquetas": [
+    "voz",
+    "open source",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://kantiai.com/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://kantiai.com/og-image.png"
+  },
+  {
+   "id": "31f5e7923c59",
+   "fecha": "2026-12-30",
+   "titulo": "Crea videos de lanzamiento con una skill para Claude Code",
+   "que_paso": "Publicaron una herramienta en formato de skill que toma el enlace de un sitio web y genera un video de siete segundos. La función lee el logotipo, los colores, las fuentes y las capturas de pantalla de la página.",
+   "por_que_importa": "Facilita la creación automática de material audiovisual promocional directamente desde un sitio web.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "video",
+    "agentes"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/atharvamhaske/viral-hook-launch"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/933ccbb48ed49f35bd4ab2dba39270342cdebd447099be4c8aba447afe930a46/atharvamhaske/viral-hook-launch"
+  },
+  {
+   "id": "823efbf0f0c3",
+   "fecha": "2026-12-30",
+   "titulo": "Publican un paquete de skills para agentes autónomos",
+   "que_paso": "Lanzaron tres habilidades orientadas a establecer principios de diseño, metas de proyectos e investigación empírica para agentes autónomos. Es compatible con herramientas como Claude Code.",
+   "por_que_importa": "Entrega pautas estructuradas para que los agentes autónomos trabajen de forma más ordenada en proyectos.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "agentes",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/frankchu91/elemental-agent-skills"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/f69c9ff9e0b61ebb40c47cd636b0d981403e61b234ef2a498aecd7bc6a0460ee/frankchu91/elemental-agent-skills"
+  },
+  {
+   "id": "946f782617f6",
+   "fecha": "2026-12-30",
+   "titulo": "Investigan a joven de 21 años por hackeo a la DGT usando IA",
+   "que_paso": "Las autoridades investigan a un joven vinculado a un ciberataque contra la Dirección General de Tráfico en España. El incidente paralizó temporalmente las matriculaciones de vehículos nuevos.",
+   "por_que_importa": "Muestra cómo se están investigando delitos informáticos complejos en los que se habrían utilizado herramientas tecnológicas avanzadas.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad",
+    "españa"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/944ccb/dgt-rota-portada/840_560.jpeg"
+  },
+  {
+   "id": "e245b82c510e",
+   "fecha": "2026-12-30",
+   "titulo": "Analizan filtración de códigos en modelos Gemini de Google",
+   "que_paso": "Un video de YouTube analiza un reporte donde Google señala que un atacante obtuvo copias de código de Gemini 4. El creador debate si también se sustrajeron los archivos de pesos del modelo.",
+   "por_que_importa": "Plantea dudas sobre la seguridad en la protección de los componentes internos de los sistemas avanzados de Google.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "pesos",
+     "explicacion": "Los parámetros internos de un modelo de IA que determinan cómo toma decisiones y genera respuestas."
+    }
+   ],
+   "etiquetas": [
+    "gemini",
+    "seguridad",
+    "rumor"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Wes Roth",
+     "url": "https://www.youtube.com/watch?v=nawYK1_mJ4g"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/nawYK1_mJ4g/hqdefault.jpg"
+  },
+  {
+   "id": "fc18f52bc97f",
+   "fecha": "2026-12-30",
+   "titulo": "Controlan software de diseño 3D y su impresora usando voz",
+   "que_paso": "Un usuario combinó herramientas de voz para controlar por comandos hablados un programa de diseño tridimensional en su Mac. Pudo describir un objeto en voz alta para modelarlo y enviarlo directamente a imprimir.",
+   "por_que_importa": "Muestra cómo integrar control por voz en tareas de diseño y fabricación física en el computador.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "voz"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "b040620bf0b0",
+   "fecha": "2026-12-30",
+   "titulo": "Reflexiones sobre el cambio en la programación asistida por IA",
+   "que_paso": "Un desarrollador comparte su experiencia usando modelos de lenguaje para escribir software y señala que su rol pasó de programar manualmente a actuar como un inventor.",
+   "por_que_importa": "Refleja cómo la forma de crear software está cambiando hacia la dirección de proyectos y supervisión en lugar de picar código línea por línea.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "674dbfc108e9",
+   "fecha": "2026-12-30",
+   "titulo": "Diferencias entre la imagen pública y privada de Meta sobre IA",
+   "que_paso": "Un reporte señala que la visión que proyecta Meta públicamente sobre la inteligencia artificial difiere de lo que su principal responsable de IA discute en privado.",
+   "por_que_importa": "Expone debates internos en las grandes empresas tecnológicas sobre el estado real y las proyecciones de sus tecnologías.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "meta"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024"
+  }
+ ]
+}
