@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-31",
- "actualizado": "2026-12-31T08:24:14-03:00",
+ "actualizado": "2026-12-31T18:28:47-03:00",
  "brief": {
   "lo_mas_importante": [
    "El FBI investiga un ciberataque que provocó la fuga de código de los modelos Gemini de Google, colaborando con la empresa para contener la brecha.",
@@ -161,6 +161,204 @@
    ],
    "confirmacion": 1,
    "imagen": "https://i.blogs.es/d16764/elon/840_560.jpeg"
+  },
+  {
+   "id": "4ec137916908",
+   "fecha": "2026-12-31",
+   "titulo": "Aplicación de ChatGPT sube código local pese a configuraciones",
+   "que_paso": "Un análisis detectó que una versión de escritorio de ChatGPT sube fragmentos de código local. Lo hace a pesar de tener desactivadas las opciones de uso de datos para entrenamiento.",
+   "por_que_importa": "Es un problema de privacidad para quienes usan la aplicación y manejan código en su computador.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [
+    {
+     "termino": "código",
+     "explicacion": "Instrucciones escritas por humanos que las computadoras entienden para ejecutar programas."
+    }
+   ],
+   "etiquetas": [
+    "chatgpt",
+    "privacidad",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass"
+  },
+  {
+   "id": "5ad9c8e16bd3",
+   "fecha": "2026-12-31",
+   "titulo": "Nuevas herramientas conectan agentes de IA a datos abiertos",
+   "que_paso": "Lanzaron recursos para conectar asistentes automáticos con fuentes de datos abiertos en internet. Esto permite que los sistemas consulten información pública de manera directa.",
+   "por_que_importa": "Facilita que los agentes de IA accedan a datos actualizados al realizar tareas.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Sistemas de inteligencia artificial capaces de realizar tareas complejas de forma autónoma."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "datos"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/blog/agentic-resource-discovery"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif"
+  },
+  {
+   "id": "f1c446d32d64",
+   "fecha": "2026-12-31",
+   "titulo": "Bleed, herramienta de diseño y código gratuita en el navegador",
+   "que_paso": "Lanzaron una herramienta gratuita en la web para diseño, edición de fotos y programación en un mismo espacio. Funciona sin necesidad de crear una cuenta de usuario.",
+   "por_que_importa": "Permite crear y editar diseños directamente desde el navegador de forma gratuita y rápida.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "navegador",
+     "explicacion": "Programa que se usa para entrar a internet, como Chrome o Safari."
+    }
+   ],
+   "etiquetas": [
+    "gratis",
+    "diseño",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/anomalyco/bleed"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/2da4d096fa27446f6752bdf65d1122e83256704c456b6de4220690156875f2fa/anomalyco/bleed"
+  },
+  {
+   "id": "d4783cfc3bce",
+   "fecha": "2026-12-31",
+   "titulo": "Skill de Claude mejora el diseño visual de tableros de control",
+   "que_paso": "Crearon una instrucción especializada para Claude que rediseña interfaces hechas de manera rápida. Convierte tableros simples en páginas con mejor aspecto visual.",
+   "por_que_importa": "Ayuda a que los tableros creados con ayuda de IA tengan un diseño más profesional y limpio.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "skill",
+     "explicacion": "Paquete de instrucciones que le enseña a Claude a realizar una tarea específica."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "diseño",
+    "programación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/yasirnoori/unslop-dashboard"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/9a3628f0f09709c722716a18903a7a28addce048e98b50257a5d13c3e9968413/yasirnoori/unslop-dashboard"
+  },
+  {
+   "id": "c0d9030908fd",
+   "fecha": "2026-12-31",
+   "titulo": "Sistemas de inteligencia artificial generan nuevos tipos de matemáticas",
+   "que_paso": "Investigadores observaron que la inteligencia artificial está ideando conceptos matemáticos inusuales. Son ideas originales que llaman la atención de los expertos humanos en la materia.",
+   "por_que_importa": "Muestra que la tecnología empieza a proponer soluciones que escapan del conocimiento humano tradicional.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900"
+  },
+  {
+   "id": "41d836294ae9",
+   "fecha": "2026-12-31",
+   "titulo": "Lista recopila proyectos de inteligencia artificial que fracasaron",
+   "que_paso": "Un reporte reúne herramientas y aplicaciones de inteligencia artificial que cerraron o no cumplieron las expectativas. Incluye desarrollos de grandes empresas tecnológicas.",
+   "por_que_importa": "Sirve para conocer qué productos del mercado no lograron sobrevivir o funcionaron mal.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [],
+   "fuentes": [
+    {
+     "nombre": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797"
+  },
+  {
+   "id": "6623797b63b0",
+   "fecha": "2026-12-31",
+   "titulo": "Video repasa predicciones sobre inteligencia artificial para 2027",
+   "que_paso": "El creador de contenido Matt Wolfe publicó un video con sus principales pronósticos sobre el futuro de la inteligencia artificial. Analiza hacia dónde avanzará la tecnología en los próximos años.",
+   "por_que_importa": "Permite conocer opiniones sobre las tendencias que marcarán el desarrollo de la IA a corto plazo.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "video"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Matt Wolfe",
+     "url": "https://www.youtube.com/shorts/rv4Y7M4uGGs"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/rv4Y7M4uGGs/hqdefault.jpg"
+  },
+  {
+   "id": "315d4bf7f889",
+   "fecha": "2026-12-31",
+   "titulo": "Directivo de Microsoft comparte sus predicciones sobre IA para 2027",
+   "que_paso": "Mustafa Suleyman publicó una lista con quince pronósticos sobre el impacto de la inteligencia artificial. Sus proyecciones mezclan avances científicos con posibles riesgos y problemas graves.",
+   "por_que_importa": "Muestra la visión de los líderes de la industria sobre los cambios que traerá la tecnología.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "CEO",
+     "explicacion": "Director ejecutivo o máxima autoridad de una empresa."
+    }
+   ],
+   "etiquetas": [
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/9dc91e/retrato-editorial-de-mustafa-suleyman-en-azul-retro/840_560.jpeg"
   }
  ]
 }
