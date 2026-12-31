@@ -1,0 +1,166 @@
+{
+ "fecha": "2026-12-31",
+ "actualizado": "2026-12-31T08:24:14-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "El FBI investiga un ciberataque que provocó la fuga de código de los modelos Gemini de Google, colaborando con la empresa para contener la brecha.",
+   "SpaceX utilizó los modelos de Anthropic para entrenar a su agente Grok sin autorización, buscando recopilar un millón de ejemplos de programación.",
+   "California aprobó una ley que exige etiquetar las imágenes generadas por herramientas de inteligencia artificial gratuitas para evitar confusiones."
+  ],
+  "ids": [
+   "c4e853704fb4",
+   "5217b11db7ee",
+   "abf09fdc6044",
+   "bf0e71fe6ad8",
+   "49f1312d9b1a",
+   "e8394c92aba7",
+   "49c312667cd9",
+   "2621724d6d3f",
+   "0202f7295877",
+   "073bf38c5572"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "5217b11db7ee",
+   "fecha": "2026-12-31",
+   "titulo": "California prohíbe herramientas de inteligencia artificial gratuitas sin etiquetas en imágenes",
+   "que_paso": "Los legisladores aprobaron una ley que sanciona las aplicaciones de imágenes que no marquen su contenido generado. Los críticos advirtieron que un simple pantallazo puede borrar la marca o afectar a fotos reales.",
+   "por_que_importa": "Regula el uso de imágenes generadas por inteligencia artificial en California.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "imagen",
+    "leyes",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://media.reclaimthenet.org/images/2026/12/0AnYwyU09jLl.jpg"
+  },
+  {
+   "id": "abf09fdc6044",
+   "fecha": "2026-12-31",
+   "titulo": "Creado un sistema de señuelos para engañar a agentes de ataque con inteligencia artificial",
+   "que_paso": "Publicaron una herramienta de código abierto escrita en JavaScript diseñada para confundir a agentes automatizados maliciosos. Crea laberintos virtuales para atrapar ataques informáticos.",
+   "por_que_importa": "Permite proteger sistemas frente a ataques automatizados de inteligencia artificial.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "open source",
+     "explicacion": "Software cuyo código es público y puede ser usado o modificado por cualquier persona."
+    },
+    {
+     "termino": "honeypot",
+     "explicacion": "Sistema trampa diseñado para atraer y distraer a atacantes informáticos."
+    }
+   ],
+   "etiquetas": [
+    "open source",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/colombo-77/Trapman"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd"
+  },
+  {
+   "id": "bf0e71fe6ad8",
+   "fecha": "2026-12-31",
+   "titulo": "Nueva función de Claude para buscar y eliminar datos personales de intermediarios",
+   "que_paso": "Lanzaron una herramienta comunitaria para Claude que detecta sitios web de búsqueda de personas que exponen información privada. Ayuda a gestionar la baja de esos registros.",
+   "por_que_importa": "Faculta a los usuarios para proteger su privacidad en la red usando inteligencia artificial.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "claude",
+     "explicacion": "Asistente de inteligencia artificial desarrollado por la empresa Anthropic."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "privacidad",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/ghostayame/data-broker-opt-out-skill"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/6ca2559f10e1ab5b3662ac169f33aad87333053b365e022e075010ee9501f2cf/ghostayame/data-broker-opt-out-skill"
+  },
+  {
+   "id": "49f1312d9b1a",
+   "fecha": "2026-12-31",
+   "titulo": "Nuevo modelo que procesa preguntas dos veces antes de decidir",
+   "que_paso": "Presentaron un modelo en Hugging Face que revisa las preguntas pasando dos veces por sus capas intermedias. Solo después de ese doble análisis emite una respuesta.",
+   "por_que_importa": "Ofrece un método distinto de procesamiento para tareas de clasificación de texto.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "hugging face",
+     "explicacion": "Plataforma en línea donde desarrolladores comparten modelos y herramientas de inteligencia artificial."
+    },
+    {
+     "termino": "zero-shot-classification",
+     "explicacion": "Capacidad de un modelo para clasificar textos en categorías que no vio durante su entrenamiento."
+    }
+   ],
+   "etiquetas": [
+    "hugging face",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/vllm-sr/mobius-1-flash"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://huggingface.co/vllm-sr/mobius-1-flash/resolve/main/assets/social.jpg"
+  },
+  {
+   "id": "e8394c92aba7",
+   "fecha": "2026-12-31",
+   "titulo": "SpaceX usó respuestas de Claude para entrenar a Grok sin permiso",
+   "que_paso": "Ingenieros de SpaceX utilizaron los modelos de Anthropic para entrenar a Grok durante más de un año. Buscaban recopilar un millón de ejemplos de programación pero Elon Musk decidió cortar el acceso.",
+   "por_que_importa": "Muestra cómo algunas empresas utilizan la tecnología de la competencia para entrenar sus propios modelos.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "tokens",
+     "explicacion": "Fragmentos de texto que procesan los modelos de inteligencia artificial para leer y escribir."
+    }
+   ],
+   "etiquetas": [
+    "spacex",
+    "seguridad",
+    "investigación"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/d16764/elon/840_560.jpeg"
+  }
+ ]
+}
