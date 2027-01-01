@@ -1,0 +1,257 @@
+{
+ "fecha": "2027-01-01",
+ "actualizado": "2027-01-01T08:37:11-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Un análisis detectó que una versión de escritorio de ChatGPT sube fragmentos de código local a pesar de tener desactivadas las opciones de uso de datos.",
+   "China estableció un marco legal completo con 81 artículos para regular el desarrollo y uso de la inteligencia artificial dentro del país.",
+   "Especialistas cuestionan la ambigüedad de Google tras un acceso no autorizado en su entorno de pruebas y exigen mayor claridad sobre los datos."
+  ],
+  "ids": [
+   "4ec137916908",
+   "8b75178096b7",
+   "32cc0a7aa8e2",
+   "a9aeabbf6af6",
+   "9523aa080495",
+   "5249928fe810",
+   "4a2c95c69951",
+   "2aebab254abc",
+   "9821530a95ee",
+   "4a05a257f6c3"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "32cc0a7aa8e2",
+   "fecha": "2027-01-01",
+   "titulo": "Auditoría detecta que herramienta de código envía datos a pesar de desactivar analíticas",
+   "que_paso": "Una auditoría independiente descubrió que Codex Desktop envía fragmentos de código locales a sistemas de análisis. Esto ocurre incluso cuando la función de análisis está desactivada por el usuario.",
+   "por_que_importa": "Plantea dudas sobre la privacidad del código que manejas en tu equipo.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Git diffs",
+     "explicacion": "Los cambios específicos realizados en el código fuente entre una versión y otra."
+    }
+   ],
+   "etiquetas": [
+    "github",
+    "programación",
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://github.com/openai/codex/issues/71902"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/c2a917f56517df993669077f4e09685e5056076dc1cafd96b0f33c76c7529b6a/openai/codex/issues/71902"
+  },
+  {
+   "id": "a9aeabbf6af6",
+   "fecha": "2027-01-01",
+   "titulo": "Usuarios de Hacker News debaten alternativas a Claude por cambios y problemas",
+   "que_paso": "Un usuario en Hacker News señala que dejó de usar Claude porque la herramienta realiza cambios automáticos indeseados por motivos de seguridad y por incidentes recientes de privacidad. En la discusión se mencionan otras opciones como Astra y Neon.",
+   "por_que_importa": "Muestra el descontento de algunos usuarios con los cambios de comportamiento y privacidad en asistentes populares.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "privacidad",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51139409"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "9523aa080495",
+   "fecha": "2027-01-01",
+   "titulo": "Guía y kit de herramientas para modelar personajes de anime en 3D para agentes de IA",
+   "que_paso": "Publicaron una guía de modelado en 3D enfocada en personajes de anime junto con un kit de herramientas para ajustar rostros. Está diseñado para ser utilizado por agentes de inteligencia artificial.",
+   "por_que_importa": "Sirve para quienes diseñan personajes en 3D y quieren integrarlos con flujos de trabajo automatizados.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Sistemas de IA capaces de ejecutar tareas complejas de forma más autónoma."
+    }
+   ],
+   "etiquetas": [
+    "github",
+    "imagen",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/toyxyz/Anime-Character-AI-Guide"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/5f04e3eb2a24fc9cc413f4fcf5353ed769fef3558fd632252d6124aa9df25f79/toyxyz/Anime-Character-AI-Guide"
+  },
+  {
+   "id": "5249928fe810",
+   "fecha": "2027-01-01",
+   "titulo": "Lanzan River-1 Base, un modelo de lenguaje de gran capacidad y contexto amplio",
+   "que_paso": "Presentaron River-1 Base, un modelo fundacional basado en mezcla de expertos con más de dos billones de parámetros y soporte para un millón de tokens de contexto.",
+   "por_que_importa": "Amplía las opciones de modelos de código abierto con capacidad para procesar documentos sumamente largos.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "tokens",
+     "explicacion": "Fragmentos de texto que la inteligencia artificial procesa para leer y escribir."
+    },
+    {
+     "termino": "parámetros",
+     "explicacion": "Valores internos que determinan la capacidad y el tamaño de un modelo de IA."
+    }
+   ],
+   "etiquetas": [
+    "hugging face",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/riverai-org/River-1-Base"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/riverai-org/River-1-Base.png"
+  },
+  {
+   "id": "4a2c95c69951",
+   "fecha": "2027-01-01",
+   "titulo": "China presenta su nueva ley de inteligencia artificial con 81 artículos",
+   "que_paso": "China estableció un marco legal completo para regular el desarrollo y uso de la inteligencia artificial dentro del país. La normativa incluye 81 artículos orientados al control de esta tecnología.",
+   "por_que_importa": "Refleja cómo los gobiernos buscan poner reglas claras al avance de los sistemas automatizados.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "leyes",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/93113a/iaaa/840_560.jpeg"
+  },
+  {
+   "id": "2aebab254abc",
+   "fecha": "2027-01-01",
+   "titulo": "Creador muestra el uso de un modelo de voz en tiempo real para practicar idiomas",
+   "que_paso": "En un video de YouTube muestran el uso de un modelo de voz para simular una situación en un restaurante y practicar español. La herramienta puede ver la pantalla, entender entornos ruidosos y dar tiempo para pensar antes de responder.",
+   "por_que_importa": "Permite ver ejemplos prácticos de cómo usar la voz interactiva para el aprendizaje de idiomas.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "openai",
+    "voz",
+    "español"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Matt Wolfe",
+     "url": "https://www.youtube.com/shorts/5Tkm88jI2ZY"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/5Tkm88jI2ZY/hqdefault.jpg"
+  },
+  {
+   "id": "9821530a95ee",
+   "fecha": "2027-01-01",
+   "titulo": "Empresas que alquilan poder de cómputo con chips de Nvidia enfrentan un futuro incierto",
+   "que_paso": "Las empresas llamadas neoclub, que compran chips de Nvidia para alquilar potencia a desarrolladores de IA, se preparan para un año complicado en 2027. Estas compañías crecieron con fuerte apoyo financiero del fabricante de chips.",
+   "por_que_importa": "Ilumina los riesgos económicos en la infraestructura que sostiene el desarrollo actual de la inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "chips",
+     "explicacion": "Circuitos integrados especializados en procesar los cálculos masivos que requiere la inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "chips",
+    "dinero"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+   "id": "4a05a257f6c3",
+   "fecha": "2027-01-01",
+   "titulo": "Críticas a Google por falta de claridad tras posible acceso no autorizado a datos",
+   "que_paso": "Especialistas cuestionan la ambigüedad en el anuncio de Google sobre un acceso no autorizado en su entorno de pruebas. Indican que la empresa debería aclarar de inmediato si se sustrajeron los pesos de sus modelos.",
+   "por_que_importa": "Muestra la preocupación por la seguridad y la transparencia cuando ocurren incidentes en grandes empresas de IA.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "pesos",
+     "explicacion": "Los archivos principales que contienen el conocimiento y el comportamiento de un modelo de inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "google",
+    "gemini",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "040b37c7df04",
+   "fecha": "2027-01-01",
+   "titulo": "El año pasado estuvo marcado por constantes incidentes de seguridad en IA",
+   "que_paso": "Un recuento señala que el año pasado ocurrieron múltiples fallos e incidentes de ciberseguridad relacionados con inteligencia artificial de forma constante mes a mes.",
+   "por_que_importa": "Destaca la frecuencia de los problemas de seguridad informática que afectaron a la industria de la IA.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  }
+ ]
+}
