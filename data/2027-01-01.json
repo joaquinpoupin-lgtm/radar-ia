@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-01",
- "actualizado": "2027-01-01T08:37:11-03:00",
+ "actualizado": "2027-01-01T18:46:15-03:00",
  "brief": {
   "lo_mas_importante": [
    "Un análisis detectó que una versión de escritorio de ChatGPT sube fragmentos de código local a pesar de tener desactivadas las opciones de uso de datos.",
@@ -252,6 +252,164 @@
    ],
    "confirmacion": 1,
    "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+   "id": "c988cf4f6af0",
+   "fecha": "2027-01-01",
+   "titulo": "Comparan la obsesión tecnológica con la inteligencia artificial con una religión",
+   "que_paso": "Un artículo analiza cómo el entusiasmo actual por la inteligencia artificial ha generado creencias y rituales similares a los religiosos. Se mencionan deidades digitales, códigos morales y temores apocalípticos dentro del sector tecnológico.",
+   "por_que_importa": "Refleja cómo la cultura en torno a esta tecnología influye en las expectativas y debates actuales.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "tendencias",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "21f74f94fecf",
+   "fecha": "2027-01-01",
+   "titulo": "Usuarios reportan que no se puede cambiar el correo en cuentas de Anthropic",
+   "que_paso": "Un usuario de Hacker News señala que las cuentas personales de Anthropic no permiten cambiar la dirección de correo electrónico asociada. Esto genera problemas si el proveedor de correo original bloquea el acceso y se cuenta con una suscripción activa a Claude.",
+   "por_que_importa": "Es un detalle práctico a tener en cuenta sobre la gestión de cuentas y datos en el servicio.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude",
+     "explicacion": "Asistente de inteligencia artificial desarrollado por la empresa Anthropic."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "claude",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51145835"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "8f5f485533d2",
+   "fecha": "2027-01-01",
+   "titulo": "Crea videos verticales con subtítulos usando una skill para Claude Code",
+   "que_paso": "Lanzaron una skill gratuita para Claude Code y agentes de inteligencia artificial que transforma videos de tipo 'talking head' en formato vertical. Añade subtítulos en inglés y bengalí sincronizados, además de elementos visuales y música.",
+   "por_que_importa": "Permite automatizar la edición de videos directamente mediante comandos para Claude.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "Claude Code",
+     "explicacion": "Herramienta oficial de Anthropic para interactuar con Claude desde la línea de comandos."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "video",
+    "gratis",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1517055893/4796a05f-2b9b-4737-ab54-658e8ca68acc"
+  },
+  {
+   "id": "8091b7a6b484",
+   "fecha": "2027-01-01",
+   "titulo": "Plaud sufre una filtración de datos que afecta grabaciones de voz",
+   "que_paso": "La empresa Plaud anunció una brecha de seguridad en la que un hacker logró acceder a datos de usuarios. Entre la información comprometida se encuentran grabaciones de voz, transcripciones y resúmenes hechos por inteligencia artificial.",
+   "por_que_importa": "Advierte sobre los riesgos de privacidad al utilizar grabadoras de voz y herramientas de transcripción en la nube.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [],
+   "etiquetas": [
+    "voz",
+    "seguridad",
+    "privacidad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200"
+  },
+  {
+   "id": "774bc38cec7a",
+   "fecha": "2027-01-01",
+   "titulo": "Anthropic envió por error datos de chat y ubicación a una plataforma externa",
+   "que_paso": "Anthropic reconoció que, durante más de dos años, compartió títulos de chats de Claude y datos de ubicación con Sift, una plataforma de prevención de fraudes. La empresa admitió que dicha plataforma no necesitaba esa información.",
+   "por_que_importa": "Expone un fallo en el manejo de datos personales de los usuarios por parte de una de las principales empresas del sector.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [
+    {
+     "termino": "Claude",
+     "explicacion": "Asistente de inteligencia artificial desarrollado por la empresa Anthropic."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "claude",
+    "privacidad",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+   "id": "5be09833615a",
+   "fecha": "2027-01-01",
+   "titulo": "Video analiza cómo DeepSeek logró duplicar su velocidad en los mismos chips",
+   "que_paso": "El creador de contenido Matthew Berman publicó un video explicando los factores técnicos detrás del rendimiento de DeepSeek. El análisis se enfoca en cómo lograron ejecutar sus modelos casi al doble de velocidad utilizando el mismo hardware.",
+   "por_que_importa": "Muestra los avances en optimización de rendimiento que están cambiando el mercado de la infraestructura tecnológica.",
+   "seccion": "creadores",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "chips",
+     "explicacion": "Circuitos integrados o procesadores encargados de ejecutar los cálculos de la inteligencia artificial."
+    }
+   ],
+   "etiquetas": [
+    "deepseek",
+    "chips"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Matthew Berman",
+     "url": "https://www.youtube.com/shorts/8g6MZkwrD6c"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.ytimg.com/vi/8g6MZkwrD6c/hqdefault.jpg"
   }
  ]
 }
