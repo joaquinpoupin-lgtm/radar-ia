@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-31",
- "actualizado": "2026-12-31T18:28:47-03:00",
+ "actualizado": "2026-12-31T23:01:16-03:00",
  "brief": {
   "lo_mas_importante": [
    "El FBI investiga un ciberataque que provocó la fuga de código de los modelos Gemini de Google, colaborando con la empresa para contener la brecha.",
@@ -359,6 +359,127 @@
    ],
    "confirmacion": 1,
    "imagen": "https://i.blogs.es/9dc91e/retrato-editorial-de-mustafa-suleyman-en-azul-retro/840_560.jpeg"
+  },
+  {
+   "id": "8b75178096b7",
+   "fecha": "2026-12-31",
+   "titulo": "SpaceX Super Intelligence anuncia su nuevo modelo Grok 5",
+   "que_paso": "La empresa lanzó Grok 5, un modelo enfocado en programación y tareas de conocimiento. Según pruebas internas, supera a otros modelos públicos en ingeniería y empata con Gemini 4 Neon.",
+   "por_que_importa": "Es una nueva opción disponible para tareas complejas de código y análisis.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "grok",
+    "programación",
+    "modelo"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    },
+    {
+     "nombre": "Hacker News",
+     "url": "https://spacexsi.com/news/grok-5"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": "https://spacexsi.com/images/news-covers/cards/grok-5.png"
+  },
+  {
+   "id": "e73853252f5a",
+   "fecha": "2026-12-31",
+   "titulo": "Repositorio destaca herramientas gratuitas para crear imágenes y videos",
+   "que_paso": "Un proyecto en GitHub reúne herramientas gratuitas enfocadas en la generación de imágenes y videos realistas con inteligencia artificial. Cuenta con cientos de estrellas de la comunidad.",
+   "por_que_importa": "Permite encontrar opciones para crear contenido visual sin costo.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "github",
+    "imagen",
+    "video",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/destacalestari56/wan-motion-review"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://repository-images.githubusercontent.com/1519922232/8852ca9f-0173-4d22-8112-7434c7783e5d"
+  },
+  {
+   "id": "8e0339b37d25",
+   "fecha": "2026-12-31",
+   "titulo": "Nueva skill de Claude Code para crear modelos 3D de rostros",
+   "que_paso": "Crearon una instrucción para Claude Code que convierte videos de teléfonos en una cabeza 3D animada. Funciona tanto en el navegador como en el programa Blender.",
+   "por_que_importa": "Facilita la creación de modelos tridimensionales a partir de videos caseros usando Claude Code.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "claude",
+    "video",
+    "3d",
+    "python"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/f/face-3d-skill"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/b5387e9dd7aa7735017404299ea89ac737d1c0d332d0a49dac92041933381845/f/face-3d-skill"
+  },
+  {
+   "id": "a1eb48b0f7ec",
+   "fecha": "2026-12-31",
+   "titulo": "Lanzan Agnes 3.1 Flash, un modelo rápido de visión y texto",
+   "que_paso": "Publicaron Agnes 3.1 Flash, un modelo multimodelo eficiente que procesa texto, imágenes y video. Cuenta con una arquitectura mixta y está disponible bajo licencia abierta.",
+   "por_que_importa": "Ofrece una alternativa abierta y rápida para procesar múltiples tipos de contenido multimedia.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "hugging face",
+    "imagen",
+    "video",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Agnes-AI/Agnes-3.1-Flash.png"
+  },
+  {
+   "id": "79be26ee7cdf",
+   "fecha": "2026-12-31",
+   "titulo": "Planes energéticos para un centro de datos de IA en Luisiana",
+   "que_paso": "Un centro de datos de Meta en Luisiana requería una enorme cantidad de electricidad. La compañía eléctrica local planeaba construir nuevas plantas de gas para cubrir la alta demanda de este proyecto.",
+   "por_que_importa": "Muestra el gran impacto energético y la infraestructura necesaria detrás de los proyectos actuales de inteligencia artificial.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [],
+   "etiquetas": [
+    "meta",
+    "seguridad"
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Verge (IA)",
+     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
   }
  ]
 }
