@@ -1,0 +1,241 @@
+{
+ "fecha": "2027-01-02",
+ "actualizado": "2027-01-02T07:41:03-03:00",
+ "brief": {
+  "lo_mas_importante": [
+   "Anthropic confirmó que envió por error títulos de conversaciones y direcciones de páginas de usuarios de Claude a una empresa externa.",
+   "La empresa Plaud sufrió una brecha de seguridad que permitió a un hacker acceder a grabaciones de voz y transcripciones.",
+   "Un recuento señaló que durante el año pasado ocurrieron múltiples fallos de ciberseguridad relacionados con la inteligencia artificial de forma constante."
+  ],
+  "ids": [
+   "322e2a43f89c",
+   "8091b7a6b484",
+   "774bc38cec7a",
+   "ca07ed9e350d",
+   "0cd76b46ab14",
+   "d9bab66b6035",
+   "c21a117bae7a",
+   "887aa4aa5b36",
+   "b7d6206bf57c",
+   "040b37c7df04"
+  ]
+ },
+ "noticias": [
+  {
+   "id": "ca07ed9e350d",
+   "fecha": "2027-01-02",
+   "titulo": "2026: año de herramientas con bucles de IA",
+   "que_paso": "Los laboratorios de IA mostraron que los agentes son ahora una categoría útil de software. La mayor parte del código se escribe con IA, cambiando la forma de desarrollar software.",
+   "por_que_importa": "Esto muestra que usar herramientas de IA para programar es cada vez más común y práctico.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes",
+     "explicacion": "Programas que usan IA para realizar tareas de forma autónoma."
+    },
+    {
+     "termino": "bucles",
+     "explicacion": "Proceso donde la salida de la IA se vuelve a usar como entrada para mejorar resultados."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "agentes",
+    "herramientas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    }
+   ],
+   "confirmacion": 2,
+   "imagen": null
+  },
+  {
+   "id": "0cd76b46ab14",
+   "fecha": "2027-01-02",
+   "titulo": "Usuarios buscan evitar dependencia de un solo proveedor de IA",
+   "que_paso": "En Hacker News se discute que los agentes de código se han vuelto críticos para negocios y que confiar solo en un proveedor es riesgoso. Se comparten estrategias para diversificar herramientas de IA.",
+   "por_que_importa": "Ayuda a quienes usan IA en su trabajo a no depender de una sola empresa.",
+   "seccion": "tendencias",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "agentes de código",
+     "explicacion": "Herramientas que generan o modifican código usando IA."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "riesgo",
+    "herramientas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51147014"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "d9bab66b6035",
+   "fecha": "2027-01-02",
+   "titulo": "Booca-all-sports: biblioteca 3D gratuita de movimientos humanos",
+   "que_paso": "GitHub lanzó un compendio 3D con 414 deportes y 1,928 animaciones. Permite refinar los movimientos usando IA en el navegador.",
+   "por_que_importa": "Facilita a creadores y diseñadores animar personajes sin necesidad de expertos en biomecánica.",
+   "seccion": "herramientas",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "3D",
+     "explicacion": "Representación tridimensional de objetos o movimientos."
+    },
+    {
+     "termino": "IA",
+     "explicacion": "Inteligencia artificial, aquí usada para mejorar animaciones."
+    }
+   ],
+   "etiquetas": [
+    "github",
+    "animacion",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (en alza)",
+     "url": "https://github.com/marcohildebrandmh-ops/booca-all-sports"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/7342e8f8c10b28209f0f87638a546889d7d43b8f865816e5f7bbcdb1e93f0af6/marcohildebrandmh-ops/booca-all-sports"
+  },
+  {
+   "id": "c21a117bae7a",
+   "fecha": "2027-01-02",
+   "titulo": "Kit ético de genealogía para agentes de Claude y otros",
+   "que_paso": "Se publicó un plugin de código abierto que permite a Claude Code y a otros agentes buscar en archivos genealógicos respetando la privacidad. Incluye verificaciones y coordinación multi‑agente.",
+   "por_que_importa": "Permite usar IA en investigación genealógica sin comprometer datos personales.",
+   "seccion": "skills",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "plugin",
+     "explicacion": "Extensión que añade funcionalidades a un programa."
+    },
+    {
+     "termino": "multi‑agente",
+     "explicacion": "Conjunto de agentes de IA que trabajan juntos."
+    }
+   ],
+   "etiquetas": [
+    "claude",
+    "genealogia",
+    "open source"
+   ],
+   "fuentes": [
+    {
+     "nombre": "GitHub (skills de Claude)",
+     "url": "https://github.com/starl3xx/ethical-genealogy-agent-kit"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://opengraph.githubassets.com/f0d52d23495aaacb75ebf406ed378e50470ab7ae5cf4cdfd0dd21ad43d74f28f/starl3xx/ethical-genealogy-agent-kit"
+  },
+  {
+   "id": "887aa4aa5b36",
+   "fecha": "2027-01-02",
+   "titulo": "Ajax-9B: modelo pequeño y potente para búsquedas y agentes",
+   "que_paso": "Hugging Face aloja Ajax-9B, un modelo afinado sobre Qwen 3.5 de 9 mil millones de parámetros. Está optimizado para buscar en la web y tareas de agentes.",
+   "por_que_importa": "Ofrece una opción más ligera que los grandes modelos para usuarios que necesitan búsquedas inteligentes.",
+   "seccion": "modelos",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelo",
+     "explicacion": "Algoritmo de IA entrenado para generar respuestas o realizar tareas."
+    },
+    {
+     "termino": "parámetros",
+     "explicacion": "Valores internos que la IA ajusta durante el entrenamiento."
+    }
+   ],
+   "etiquetas": [
+    "huggingface",
+    "modelo",
+    "gratis"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Hugging Face (modelos)",
+     "url": "https://huggingface.co/pewdsiepie/Ajax-9B"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/pewdsiepie/Ajax-9B.png"
+  },
+  {
+   "id": "b7d6206bf57c",
+   "fecha": "2027-01-02",
+   "titulo": "Los modelos hacen trivial lo que antes no lo era",
+   "que_paso": "Simon Willison señala que los modelos de IA de alta capacidad convierten problemas antes complejos en tareas simples. Lo que antes se consideraba 'no trivial' ahora es fácil de lograr.",
+   "por_que_importa": "Indica que cada vez más tareas de programación pueden ser automatizadas con IA.",
+   "seccion": "tips",
+   "importancia": "normal",
+   "terminos": [
+    {
+     "termino": "modelos de IA",
+     "explicacion": "Sistemas entrenados para comprender y generar texto o código."
+    }
+   ],
+   "etiquetas": [
+    "simon willison",
+    "programacion",
+    "herramientas"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Simon Willison",
+     "url": "https://simonwillison.net/2027/Jan/2/trivial/"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": null
+  },
+  {
+   "id": "322e2a43f89c",
+   "fecha": "2027-01-02",
+   "titulo": "Anthropic envió datos de chats y ubicación a empresa antifraude",
+   "que_paso": "Según Xataka, Anthropic confirmó que envió por error títulos de conversaciones, proyectos y direcciones de páginas a Sift, su proveedor antifraude. La filtración incluye información sensible de usuarios.",
+   "por_que_importa": "Afecta la privacidad de quienes usan Claude, mostrando riesgos de compartir datos con terceros.",
+   "seccion": "tendencias",
+   "importancia": "alta",
+   "terminos": [
+    {
+     "termino": "antifraude",
+     "explicacion": "Servicio que detecta y previene fraudes en línea."
+    },
+    {
+     "termino": "filtración",
+     "explicacion": "Divulgación no autorizada de información confidencial."
+    }
+   ],
+   "etiquetas": [
+    "anthropic",
+    "privacidad",
+    "rumor"
+   ],
+   "fuentes": [
+    {
+     "nombre": "Xataka (IA)",
+     "url": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude"
+    }
+   ],
+   "confirmacion": 1,
+   "imagen": "https://i.blogs.es/ab92bc/candado-claude-sobre-teclado-portatil-1-/840_560.jpeg"
+  }
+ ]
+}
